@@ -1,0 +1,554 @@
+{
+  "episode": "e26",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.965,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Both [F fourteen|F-14] turbines look harmless, yet one blasts fire forward in milliseconds.",
+      "spoken": "Both F fourteen turbines look harmless, yet one blasts fire forward in milliseconds.",
+      "s": 0,
+      "e": 6.125,
+      "words": [
+        {
+          "word": "Both",
+          "spoken": "Both",
+          "s": 0,
+          "e": 0.35
+        },
+        {
+          "word": "F-14",
+          "spoken": "F fourteen",
+          "s": 0.35,
+          "e": 1.137
+        },
+        {
+          "word": "turbines",
+          "spoken": "turbines",
+          "s": 1.137,
+          "e": 1.837
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 1.837,
+          "e": 2.187
+        },
+        {
+          "word": "harmless,",
+          "spoken": "harmless,",
+          "s": 2.187,
+          "e": 2.887
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.887,
+          "e": 3.15
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 3.15,
+          "e": 3.412
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 3.412,
+          "e": 3.937
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 3.937,
+          "e": 4.287
+        },
+        {
+          "word": "forward",
+          "spoken": "forward",
+          "s": 4.287,
+          "e": 4.9
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 4.9,
+          "e": 5.075
+        },
+        {
+          "word": "milliseconds.",
+          "spoken": "milliseconds.",
+          "s": 5.075,
+          "e": 6.125
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Fire a missile, and [two thousand degree|2,000°C] exhaust chokes your intake.",
+      "spoken": "Fire a missile, and two thousand degree exhaust chokes your intake.",
+      "s": 6.17,
+      "e": 10.72,
+      "words": [
+        {
+          "word": "Fire",
+          "spoken": "Fire",
+          "s": 6.17,
+          "e": 6.495
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 6.495,
+          "e": 6.657
+        },
+        {
+          "word": "missile,",
+          "spoken": "missile,",
+          "s": 6.657,
+          "e": 7.226
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 7.226,
+          "e": 7.47
+        },
+        {
+          "word": "2,000°C",
+          "spoken": "two thousand degree",
+          "s": 7.47,
+          "e": 8.851
+        },
+        {
+          "word": "exhaust",
+          "spoken": "exhaust",
+          "s": 8.851,
+          "e": 9.42
+        },
+        {
+          "word": "chokes",
+          "spoken": "chokes",
+          "s": 9.42,
+          "e": 9.908
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.908,
+          "e": 10.232
+        },
+        {
+          "word": "intake.",
+          "spoken": "intake.",
+          "s": 10.232,
+          "e": 10.72
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Spinning blades normally squeeze cool air backward into the burner.",
+      "spoken": "Spinning blades normally squeeze cool air backward into the burner.",
+      "s": 10.765,
+      "e": 15.315,
+      "words": [
+        {
+          "word": "Spinning",
+          "spoken": "Spinning",
+          "s": 10.765,
+          "e": 11.404
+        },
+        {
+          "word": "blades",
+          "spoken": "blades",
+          "s": 11.404,
+          "e": 11.883
+        },
+        {
+          "word": "normally",
+          "spoken": "normally",
+          "s": 11.883,
+          "e": 12.521
+        },
+        {
+          "word": "squeeze",
+          "spoken": "squeeze",
+          "s": 12.521,
+          "e": 13.08
+        },
+        {
+          "word": "cool",
+          "spoken": "cool",
+          "s": 13.08,
+          "e": 13.399
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 13.399,
+          "e": 13.639
+        },
+        {
+          "word": "backward",
+          "spoken": "backward",
+          "s": 13.639,
+          "e": 14.277
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 14.277,
+          "e": 14.597
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 14.597,
+          "e": 14.836
+        },
+        {
+          "word": "burner.",
+          "spoken": "burner.",
+          "s": 14.836,
+          "e": 15.315
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Hot gas starves those blades, stalling them like tiny wings.",
+      "spoken": "Hot gas starves those blades, stalling them like tiny wings.",
+      "s": 15.36,
+      "e": 19.985,
+      "words": [
+        {
+          "word": "Hot",
+          "spoken": "Hot",
+          "s": 15.36,
+          "e": 15.643
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 15.643,
+          "e": 15.926
+        },
+        {
+          "word": "starves",
+          "spoken": "starves",
+          "s": 15.926,
+          "e": 16.587
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 16.587,
+          "e": 17.059
+        },
+        {
+          "word": "blades,",
+          "spoken": "blades,",
+          "s": 17.059,
+          "e": 17.625
+        },
+        {
+          "word": "stalling",
+          "spoken": "stalling",
+          "s": 17.625,
+          "e": 18.38
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 18.38,
+          "e": 18.758
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 18.758,
+          "e": 19.136
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 19.136,
+          "e": 19.513
+        },
+        {
+          "word": "wings.",
+          "spoken": "wings.",
+          "s": 19.513,
+          "e": 19.985
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "With pressure gone, [fifteen hundred degree|1,500°C] combustion violently reverses direction.",
+      "spoken": "With pressure gone, fifteen hundred degree combustion violently reverses direction.",
+      "s": 20.03,
+      "e": 26.08,
+      "words": [
+        {
+          "word": "With",
+          "spoken": "With",
+          "s": 20.03,
+          "e": 20.366
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 20.366,
+          "e": 21.038
+        },
+        {
+          "word": "gone,",
+          "spoken": "gone,",
+          "s": 21.038,
+          "e": 21.374
+        },
+        {
+          "word": "1,500°C",
+          "spoken": "fifteen hundred degree",
+          "s": 21.374,
+          "e": 23.055
+        },
+        {
+          "word": "combustion",
+          "spoken": "combustion",
+          "s": 23.055,
+          "e": 23.895
+        },
+        {
+          "word": "violently",
+          "spoken": "violently",
+          "s": 23.895,
+          "e": 24.652
+        },
+        {
+          "word": "reverses",
+          "spoken": "reverses",
+          "s": 24.652,
+          "e": 25.324
+        },
+        {
+          "word": "direction.",
+          "spoken": "direction.",
+          "s": 25.324,
+          "e": 26.08
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Orange shockwaves blast out the nose, killing thrust mid-air.",
+      "spoken": "Orange shockwaves blast out the nose, killing thrust mid-air.",
+      "s": 26.125,
+      "e": 30.5,
+      "words": [
+        {
+          "word": "Orange",
+          "spoken": "Orange",
+          "s": 26.125,
+          "e": 26.65
+        },
+        {
+          "word": "shockwaves",
+          "spoken": "shockwaves",
+          "s": 26.65,
+          "e": 27.525
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 27.525,
+          "e": 27.962
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 27.962,
+          "e": 28.225
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 28.225,
+          "e": 28.487
+        },
+        {
+          "word": "nose,",
+          "spoken": "nose,",
+          "s": 28.487,
+          "e": 28.837
+        },
+        {
+          "word": "killing",
+          "spoken": "killing",
+          "s": 28.837,
+          "e": 29.45
+        },
+        {
+          "word": "thrust",
+          "spoken": "thrust",
+          "s": 29.45,
+          "e": 29.975
+        },
+        {
+          "word": "mid-air.",
+          "spoken": "mid-air.",
+          "s": 29.975,
+          "e": 30.5
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Your surviving engine whips the jet toward a flat spin.",
+      "spoken": "Your surviving engine whips the jet toward a flat spin.",
+      "s": 30.545,
+      "e": 34.62,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 30.545,
+          "e": 30.899
+        },
+        {
+          "word": "surviving",
+          "spoken": "surviving",
+          "s": 30.899,
+          "e": 31.697
+        },
+        {
+          "word": "engine",
+          "spoken": "engine",
+          "s": 31.697,
+          "e": 32.228
+        },
+        {
+          "word": "whips",
+          "spoken": "whips",
+          "s": 32.228,
+          "e": 32.671
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 32.671,
+          "e": 32.937
+        },
+        {
+          "word": "jet",
+          "spoken": "jet",
+          "s": 32.937,
+          "e": 33.203
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 33.203,
+          "e": 33.734
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 33.734,
+          "e": 33.911
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 33.911,
+          "e": 34.266
+        },
+        {
+          "word": "spin.",
+          "spoken": "spin.",
+          "s": 34.266,
+          "e": 34.62
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you cut your last engine, or eject before both fail?",
+      "spoken": "Would you cut your last engine, or eject before both fail?",
+      "s": 34.665,
+      "e": 38.965,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 34.665,
+          "e": 35.132
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.132,
+          "e": 35.413
+        },
+        {
+          "word": "cut",
+          "spoken": "cut",
+          "s": 35.413,
+          "e": 35.693
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 35.693,
+          "e": 36.067
+        },
+        {
+          "word": "last",
+          "spoken": "last",
+          "s": 36.067,
+          "e": 36.441
+        },
+        {
+          "word": "engine,",
+          "spoken": "engine,",
+          "s": 36.441,
+          "e": 37.002
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 37.002,
+          "e": 37.189
+        },
+        {
+          "word": "eject",
+          "spoken": "eject",
+          "s": 37.189,
+          "e": 37.656
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 37.656,
+          "e": 38.217
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 38.217,
+          "e": 38.591
+        },
+        {
+          "word": "fail?",
+          "spoken": "fail?",
+          "s": 38.591,
+          "e": 38.965
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "episode": "e19",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 53.885,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This sliced ocean cable beats satellites — you picture a weightless cloud until steel armor locks your internet underwater forever.",
+      "spoken": "This sliced ocean cable beats satellites — you picture a weightless cloud until steel armor locks your internet underwater forever.",
+      "s": 0,
+      "e": 9.175,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.325
+        },
+        {
+          "word": "sliced",
+          "spoken": "sliced",
+          "s": 0.325,
+          "e": 0.812
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 0.812,
+          "e": 1.218
+        },
+        {
+          "word": "cable",
+          "spoken": "cable",
+          "s": 1.218,
+          "e": 1.624
+        },
+        {
+          "word": "beats",
+          "spoken": "beats",
+          "s": 1.624,
+          "e": 2.03
+        },
+        {
+          "word": "satellites",
+          "spoken": "satellites",
+          "s": 2.03,
+          "e": 2.842
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 2.842,
+          "e": 3.004
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 3.004,
+          "e": 3.248
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 3.248,
+          "e": 3.816
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 3.816,
+          "e": 3.979
+        },
+        {
+          "word": "weightless",
+          "spoken": "weightless",
+          "s": 3.979,
+          "e": 4.79
+        },
+        {
+          "word": "cloud",
+          "spoken": "cloud",
+          "s": 4.79,
+          "e": 5.196
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 5.196,
+          "e": 5.602
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 5.602,
+          "e": 6.008
+        },
+        {
+          "word": "armor",
+          "spoken": "armor",
+          "s": 6.008,
+          "e": 6.414
+        },
+        {
+          "word": "locks",
+          "spoken": "locks",
+          "s": 6.414,
+          "e": 6.82
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.82,
+          "e": 7.145
+        },
+        {
+          "word": "internet",
+          "spoken": "internet",
+          "s": 7.145,
+          "e": 7.795
+        },
+        {
+          "word": "underwater",
+          "spoken": "underwater",
+          "s": 7.795,
+          "e": 8.607
+        },
+        {
+          "word": "forever.",
+          "spoken": "forever.",
+          "s": 8.607,
+          "e": 9.175
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Inside sit hair-thin glass fibers carrying [ninety-five percent|95%] of global data as pulsing lasers.",
+      "spoken": "Inside sit hair-thin glass fibers carrying ninety-five percent of global data as pulsing lasers.",
+      "s": 9.235,
+      "e": 16.735,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 9.235,
+          "e": 9.797
+        },
+        {
+          "word": "sit",
+          "spoken": "sit",
+          "s": 9.797,
+          "e": 10.079
+        },
+        {
+          "word": "hair-thin",
+          "spoken": "hair-thin",
+          "s": 10.079,
+          "e": 10.829
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 10.829,
+          "e": 11.297
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 11.297,
+          "e": 11.86
+        },
+        {
+          "word": "carrying",
+          "spoken": "carrying",
+          "s": 11.86,
+          "e": 12.61
+        },
+        {
+          "word": "95%",
+          "spoken": "ninety-five percent",
+          "s": 12.61,
+          "e": 14.204
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 14.204,
+          "e": 14.391
+        },
+        {
+          "word": "global",
+          "spoken": "global",
+          "s": 14.391,
+          "e": 14.954
+        },
+        {
+          "word": "data",
+          "spoken": "data",
+          "s": 14.954,
+          "e": 15.329
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 15.329,
+          "e": 15.516
+        },
+        {
+          "word": "pulsing",
+          "spoken": "pulsing",
+          "s": 15.516,
+          "e": 16.172
+        },
+        {
+          "word": "lasers.",
+          "spoken": "lasers.",
+          "s": 16.172,
+          "e": 16.735
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "But glass dims light every [fifty to eighty kilometers|50-80 km].",
+      "spoken": "But glass dims light every fifty to eighty kilometers.",
+      "s": 16.865,
+      "e": 21.115,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 16.865,
+          "e": 17.136
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 17.136,
+          "e": 17.588
+        },
+        {
+          "word": "dims",
+          "spoken": "dims",
+          "s": 17.588,
+          "e": 17.95
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 17.95,
+          "e": 18.402
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 18.402,
+          "e": 18.854
+        },
+        {
+          "word": "50-80 km",
+          "spoken": "fifty to eighty kilometers",
+          "s": 18.854,
+          "e": 20.934
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 20.934,
+          "e": 21.115
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "So shore stations pump [ten thousand volts|10,000V] of [D C|DC] power through a copper sleeve around the glass.",
+      "spoken": "So shore stations pump ten thousand volts of D C power through a copper sleeve around the glass.",
+      "s": 21.245,
+      "e": 28.195,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 21.245,
+          "e": 21.421
+        },
+        {
+          "word": "shore",
+          "spoken": "shore",
+          "s": 21.421,
+          "e": 21.861
+        },
+        {
+          "word": "stations",
+          "spoken": "stations",
+          "s": 21.861,
+          "e": 22.565
+        },
+        {
+          "word": "pump",
+          "spoken": "pump",
+          "s": 22.565,
+          "e": 22.917
+        },
+        {
+          "word": "10,000V",
+          "spoken": "ten thousand volts",
+          "s": 22.917,
+          "e": 24.324
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 24.324,
+          "e": 24.5
+        },
+        {
+          "word": "DC",
+          "spoken": "D C",
+          "s": 24.5,
+          "e": 24.676
+        },
+        {
+          "word": "power",
+          "spoken": "power",
+          "s": 24.676,
+          "e": 25.116
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 25.116,
+          "e": 25.732
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 25.732,
+          "e": 25.908
+        },
+        {
+          "word": "copper",
+          "spoken": "copper",
+          "s": 25.908,
+          "e": 26.436
+        },
+        {
+          "word": "sleeve",
+          "spoken": "sleeve",
+          "s": 26.436,
+          "e": 26.963
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 26.963,
+          "e": 27.491
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.491,
+          "e": 27.755
+        },
+        {
+          "word": "glass.",
+          "spoken": "glass.",
+          "s": 27.755,
+          "e": 28.195
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Steady [D C|DC] power surges through the cable into torpedo-shaped titanium repeaters.",
+      "spoken": "Steady D C power surges through the cable into torpedo-shaped titanium repeaters.",
+      "s": 28.255,
+      "e": 34.755,
+      "words": [
+        {
+          "word": "Steady",
+          "spoken": "Steady",
+          "s": 28.255,
+          "e": 28.829
+        },
+        {
+          "word": "DC",
+          "spoken": "D C",
+          "s": 28.829,
+          "e": 29.02
+        },
+        {
+          "word": "power",
+          "spoken": "power",
+          "s": 29.02,
+          "e": 29.498
+        },
+        {
+          "word": "surges",
+          "spoken": "surges",
+          "s": 29.498,
+          "e": 30.071
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 30.071,
+          "e": 30.74
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.74,
+          "e": 31.027
+        },
+        {
+          "word": "cable",
+          "spoken": "cable",
+          "s": 31.027,
+          "e": 31.505
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 31.505,
+          "e": 31.887
+        },
+        {
+          "word": "torpedo-shaped",
+          "spoken": "torpedo-shaped",
+          "s": 31.887,
+          "e": 33.13
+        },
+        {
+          "word": "titanium",
+          "spoken": "titanium",
+          "s": 33.13,
+          "e": 33.895
+        },
+        {
+          "word": "repeaters.",
+          "spoken": "repeaters.",
+          "s": 33.895,
+          "e": 34.755
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Inside each titanium shell, powered amplifiers blast fading lasers back to full strength.",
+      "spoken": "Inside each titanium shell, powered amplifiers blast fading lasers back to full strength.",
+      "s": 34.815,
+      "e": 41.69,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 34.815,
+          "e": 35.365
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 35.365,
+          "e": 35.732
+        },
+        {
+          "word": "titanium",
+          "spoken": "titanium",
+          "s": 35.732,
+          "e": 36.465
+        },
+        {
+          "word": "shell,",
+          "spoken": "shell,",
+          "s": 36.465,
+          "e": 36.923
+        },
+        {
+          "word": "powered",
+          "spoken": "powered",
+          "s": 36.923,
+          "e": 37.565
+        },
+        {
+          "word": "amplifiers",
+          "spoken": "amplifiers",
+          "s": 37.565,
+          "e": 38.482
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 38.482,
+          "e": 38.94
+        },
+        {
+          "word": "fading",
+          "spoken": "fading",
+          "s": 38.94,
+          "e": 39.49
+        },
+        {
+          "word": "lasers",
+          "spoken": "lasers",
+          "s": 39.49,
+          "e": 40.04
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 40.04,
+          "e": 40.407
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 40.407,
+          "e": 40.59
+        },
+        {
+          "word": "full",
+          "spoken": "full",
+          "s": 40.59,
+          "e": 40.957
+        },
+        {
+          "word": "strength.",
+          "spoken": "strength.",
+          "s": 40.957,
+          "e": 41.69
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "No return wire exists — seawater itself completes the circuit back to land.",
+      "spoken": "No return wire exists — seawater itself completes the circuit back to land.",
+      "s": 41.75,
+      "e": 47.575,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 41.75,
+          "e": 41.935
+        },
+        {
+          "word": "return",
+          "spoken": "return",
+          "s": 41.935,
+          "e": 42.49
+        },
+        {
+          "word": "wire",
+          "spoken": "wire",
+          "s": 42.49,
+          "e": 42.86
+        },
+        {
+          "word": "exists",
+          "spoken": "exists",
+          "s": 42.86,
+          "e": 43.414
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 43.414,
+          "e": 43.599
+        },
+        {
+          "word": "seawater",
+          "spoken": "seawater",
+          "s": 43.599,
+          "e": 44.339
+        },
+        {
+          "word": "itself",
+          "spoken": "itself",
+          "s": 44.339,
+          "e": 44.894
+        },
+        {
+          "word": "completes",
+          "spoken": "completes",
+          "s": 44.894,
+          "e": 45.726
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 45.726,
+          "e": 46.003
+        },
+        {
+          "word": "circuit",
+          "spoken": "circuit",
+          "s": 46.003,
+          "e": 46.65
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 46.65,
+          "e": 47.02
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 47.02,
+          "e": 47.205
+        },
+        {
+          "word": "land.",
+          "spoken": "land.",
+          "s": 47.205,
+          "e": 47.575
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Every tap rides this live ocean hose — would you trust satellites or [ten thousand volts|10,000V]?",
+      "spoken": "Every tap rides this live ocean hose — would you trust satellites or ten thousand volts?",
+      "s": 47.635,
+      "e": 53.885,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 47.635,
+          "e": 48.052
+        },
+        {
+          "word": "tap",
+          "spoken": "tap",
+          "s": 48.052,
+          "e": 48.302
+        },
+        {
+          "word": "rides",
+          "spoken": "rides",
+          "s": 48.302,
+          "e": 48.718
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 48.718,
+          "e": 49.052
+        },
+        {
+          "word": "live",
+          "spoken": "live",
+          "s": 49.052,
+          "e": 49.385
+        },
+        {
+          "word": "ocean",
+          "spoken": "ocean",
+          "s": 49.385,
+          "e": 49.802
+        },
+        {
+          "word": "hose",
+          "spoken": "hose",
+          "s": 49.802,
+          "e": 50.135
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 50.135,
+          "e": 50.302
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 50.302,
+          "e": 50.718
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 50.718,
+          "e": 50.968
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 50.968,
+          "e": 51.385
+        },
+        {
+          "word": "satellites",
+          "spoken": "satellites",
+          "s": 51.385,
+          "e": 52.218
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 52.218,
+          "e": 52.385
+        },
+        {
+          "word": "10,000V",
+          "spoken": "ten thousand volts",
+          "s": 52.385,
+          "e": 53.718
+        },
+        {
+          "word": "?",
+          "spoken": "?",
+          "s": 53.718,
+          "e": 53.885
+        }
+      ]
+    }
+  ]
+}

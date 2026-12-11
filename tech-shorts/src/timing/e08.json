@@ -1,0 +1,1031 @@
+{
+  "episode": "e08",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 72.11,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You probably picture a tiny needle carving this Nvidia [A I|AI] chip, until you see the melted tin.",
+      "spoken": "You probably picture a tiny needle carving this Nvidia A I chip, until you see the melted tin.",
+      "s": 0,
+      "e": 7.25,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.286
+        },
+        {
+          "word": "probably",
+          "spoken": "probably",
+          "s": 0.286,
+          "e": 1.049
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 1.049,
+          "e": 1.717
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.717,
+          "e": 1.908
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 1.908,
+          "e": 2.289
+        },
+        {
+          "word": "needle",
+          "spoken": "needle",
+          "s": 2.289,
+          "e": 2.862
+        },
+        {
+          "word": "carving",
+          "spoken": "carving",
+          "s": 2.862,
+          "e": 3.53
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 3.53,
+          "e": 3.911
+        },
+        {
+          "word": "Nvidia",
+          "spoken": "Nvidia",
+          "s": 3.911,
+          "e": 4.484
+        },
+        {
+          "word": "AI",
+          "spoken": "A I",
+          "s": 4.484,
+          "e": 4.674
+        },
+        {
+          "word": "chip,",
+          "spoken": "chip,",
+          "s": 4.674,
+          "e": 5.056
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 5.056,
+          "e": 5.533
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 5.533,
+          "e": 5.819
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 5.819,
+          "e": 6.105
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 6.105,
+          "e": 6.391
+        },
+        {
+          "word": "melted",
+          "spoken": "melted",
+          "s": 6.391,
+          "e": 6.964
+        },
+        {
+          "word": "tin.",
+          "spoken": "tin.",
+          "s": 6.964,
+          "e": 7.25
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "No blade touches that silicon.",
+      "spoken": "No blade touches that silicon.",
+      "s": 7.31,
+      "e": 10.135,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 7.31,
+          "e": 7.536
+        },
+        {
+          "word": "blade",
+          "spoken": "blade",
+          "s": 7.536,
+          "e": 8.101
+        },
+        {
+          "word": "touches",
+          "spoken": "touches",
+          "s": 8.101,
+          "e": 8.892
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 8.892,
+          "e": 9.344
+        },
+        {
+          "word": "silicon.",
+          "spoken": "silicon.",
+          "s": 9.344,
+          "e": 10.135
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Instead, you step inside a [two hundred million dollar|$200M] vacuum chamber.",
+      "spoken": "Instead, you step inside a two hundred million dollar vacuum chamber.",
+      "s": 10.195,
+      "e": 15.17,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 10.195,
+          "e": 10.795
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 10.795,
+          "e": 11.053
+        },
+        {
+          "word": "step",
+          "spoken": "step",
+          "s": 11.053,
+          "e": 11.396
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 11.396,
+          "e": 11.911
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 11.911,
+          "e": 12.082
+        },
+        {
+          "word": "$200M",
+          "spoken": "two hundred million dollar",
+          "s": 12.082,
+          "e": 14.055
+        },
+        {
+          "word": "vacuum",
+          "spoken": "vacuum",
+          "s": 14.055,
+          "e": 14.57
+        },
+        {
+          "word": "chamber.",
+          "spoken": "chamber.",
+          "s": 14.57,
+          "e": 15.17
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "You drop [fifty thousand|50,000] microscopic beads of liquid tin every single second.",
+      "spoken": "You drop fifty thousand microscopic beads of liquid tin every single second.",
+      "s": 15.23,
+      "e": 21.33,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 15.23,
+          "e": 15.516
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 15.516,
+          "e": 15.897
+        },
+        {
+          "word": "50,000",
+          "spoken": "fifty thousand",
+          "s": 15.897,
+          "e": 17.136
+        },
+        {
+          "word": "microscopic",
+          "spoken": "microscopic",
+          "s": 17.136,
+          "e": 18.185
+        },
+        {
+          "word": "beads",
+          "spoken": "beads",
+          "s": 18.185,
+          "e": 18.661
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 18.661,
+          "e": 18.852
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 18.852,
+          "e": 19.424
+        },
+        {
+          "word": "tin",
+          "spoken": "tin",
+          "s": 19.424,
+          "e": 19.71
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 19.71,
+          "e": 20.186
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 20.186,
+          "e": 20.758
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 20.758,
+          "e": 21.33
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "As each bead falls, you blast it with a laser to flatten it into a pancake.",
+      "spoken": "As each bead falls, you blast it with a laser to flatten it into a pancake.",
+      "s": 21.39,
+      "e": 26.915,
+      "words": [
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 21.39,
+          "e": 21.574
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 21.574,
+          "e": 21.942
+        },
+        {
+          "word": "bead",
+          "spoken": "bead",
+          "s": 21.942,
+          "e": 22.311
+        },
+        {
+          "word": "falls,",
+          "spoken": "falls,",
+          "s": 22.311,
+          "e": 22.771
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 22.771,
+          "e": 23.047
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 23.047,
+          "e": 23.508
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 23.508,
+          "e": 23.692
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 23.692,
+          "e": 24.06
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 24.06,
+          "e": 24.245
+        },
+        {
+          "word": "laser",
+          "spoken": "laser",
+          "s": 24.245,
+          "e": 24.705
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 24.705,
+          "e": 24.889
+        },
+        {
+          "word": "flatten",
+          "spoken": "flatten",
+          "s": 24.889,
+          "e": 25.534
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 25.534,
+          "e": 25.718
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 25.718,
+          "e": 26.086
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 26.086,
+          "e": 26.27
+        },
+        {
+          "word": "pancake.",
+          "spoken": "pancake.",
+          "s": 26.27,
+          "e": 26.915
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Microseconds later, a second laser vaporizes that tin into a blinding ball of plasma.",
+      "spoken": "Microseconds later, a second laser vaporizes that tin into a blinding ball of plasma.",
+      "s": 26.975,
+      "e": 33.825,
+      "words": [
+        {
+          "word": "Microseconds",
+          "spoken": "Microseconds",
+          "s": 26.975,
+          "e": 28.117
+        },
+        {
+          "word": "later,",
+          "spoken": "later,",
+          "s": 28.117,
+          "e": 28.592
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 28.592,
+          "e": 28.783
+        },
+        {
+          "word": "second",
+          "spoken": "second",
+          "s": 28.783,
+          "e": 29.353
+        },
+        {
+          "word": "laser",
+          "spoken": "laser",
+          "s": 29.353,
+          "e": 29.829
+        },
+        {
+          "word": "vaporizes",
+          "spoken": "vaporizes",
+          "s": 29.829,
+          "e": 30.685
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 30.685,
+          "e": 31.066
+        },
+        {
+          "word": "tin",
+          "spoken": "tin",
+          "s": 31.066,
+          "e": 31.351
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 31.351,
+          "e": 31.732
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 31.732,
+          "e": 31.922
+        },
+        {
+          "word": "blinding",
+          "spoken": "blinding",
+          "s": 31.922,
+          "e": 32.683
+        },
+        {
+          "word": "ball",
+          "spoken": "ball",
+          "s": 32.683,
+          "e": 33.064
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 33.064,
+          "e": 33.254
+        },
+        {
+          "word": "plasma.",
+          "spoken": "plasma.",
+          "s": 33.254,
+          "e": 33.825
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "[Fifty thousand|50,000] explosions a second.",
+      "spoken": "Fifty thousand explosions a second.",
+      "s": 33.885,
+      "e": 37.01,
+      "words": [
+        {
+          "word": "50,000",
+          "spoken": "Fifty thousand",
+          "s": 33.885,
+          "e": 35.195
+        },
+        {
+          "word": "explosions",
+          "spoken": "explosions",
+          "s": 35.195,
+          "e": 36.204
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 36.204,
+          "e": 36.405
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 36.405,
+          "e": 37.01
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "That plasma flashes with ultraviolet light just [thirteen point five|13.5] nanometers wide.",
+      "spoken": "That plasma flashes with ultraviolet light just thirteen point five nanometers wide.",
+      "s": 37.07,
+      "e": 43.645,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 37.07,
+          "e": 37.435
+        },
+        {
+          "word": "plasma",
+          "spoken": "plasma",
+          "s": 37.435,
+          "e": 37.983
+        },
+        {
+          "word": "flashes",
+          "spoken": "flashes",
+          "s": 37.983,
+          "e": 38.622
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 38.622,
+          "e": 38.988
+        },
+        {
+          "word": "ultraviolet",
+          "spoken": "ultraviolet",
+          "s": 38.988,
+          "e": 39.992
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 39.992,
+          "e": 40.449
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 40.449,
+          "e": 40.814
+        },
+        {
+          "word": "13.5",
+          "spoken": "thirteen point five",
+          "s": 40.814,
+          "e": 42.367
+        },
+        {
+          "word": "nanometers",
+          "spoken": "nanometers",
+          "s": 42.367,
+          "e": 43.28
+        },
+        {
+          "word": "wide.",
+          "spoken": "wide.",
+          "s": 43.28,
+          "e": 43.645
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Normal glass swallows this light whole, so you bounce it off mirrors inside a vacuum.",
+      "spoken": "Normal glass swallows this light whole, so you bounce it off mirrors inside a vacuum.",
+      "s": 43.705,
+      "e": 49.88,
+      "words": [
+        {
+          "word": "Normal",
+          "spoken": "Normal",
+          "s": 43.705,
+          "e": 44.234
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 44.234,
+          "e": 44.675
+        },
+        {
+          "word": "swallows",
+          "spoken": "swallows",
+          "s": 44.675,
+          "e": 45.381
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 45.381,
+          "e": 45.734
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 45.734,
+          "e": 46.175
+        },
+        {
+          "word": "whole,",
+          "spoken": "whole,",
+          "s": 46.175,
+          "e": 46.616
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 46.616,
+          "e": 46.792
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 46.792,
+          "e": 47.057
+        },
+        {
+          "word": "bounce",
+          "spoken": "bounce",
+          "s": 47.057,
+          "e": 47.586
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 47.586,
+          "e": 47.763
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 47.763,
+          "e": 48.027
+        },
+        {
+          "word": "mirrors",
+          "spoken": "mirrors",
+          "s": 48.027,
+          "e": 48.645
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 48.645,
+          "e": 49.174
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 49.174,
+          "e": 49.351
+        },
+        {
+          "word": "vacuum.",
+          "spoken": "vacuum.",
+          "s": 49.351,
+          "e": 49.88
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Wait — here's the twist.",
+      "spoken": "Wait — here's the twist.",
+      "s": 50.01,
+      "e": 52.085,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 50.01,
+          "e": 50.447
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 50.447,
+          "e": 50.665
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 50.665,
+          "e": 51.211
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 51.211,
+          "e": 51.539
+        },
+        {
+          "word": "twist.",
+          "spoken": "twist.",
+          "s": 51.539,
+          "e": 52.085
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "You aren't carving the chip; you are photo-printing circuits onto it with liquid-metal plasma.",
+      "spoken": "You aren't carving the chip; you are photo-printing circuits onto it with liquid-metal plasma.",
+      "s": 52.145,
+      "e": 58.37,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 52.145,
+          "e": 52.391
+        },
+        {
+          "word": "aren't",
+          "spoken": "aren't",
+          "s": 52.391,
+          "e": 52.8
+        },
+        {
+          "word": "carving",
+          "spoken": "carving",
+          "s": 52.8,
+          "e": 53.374
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 53.374,
+          "e": 53.619
+        },
+        {
+          "word": "chip;",
+          "spoken": "chip;",
+          "s": 53.619,
+          "e": 53.947
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 53.947,
+          "e": 54.193
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 54.193,
+          "e": 54.438
+        },
+        {
+          "word": "photo-printing",
+          "spoken": "photo-printing",
+          "s": 54.438,
+          "e": 55.503
+        },
+        {
+          "word": "circuits",
+          "spoken": "circuits",
+          "s": 55.503,
+          "e": 56.158
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 56.158,
+          "e": 56.486
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 56.486,
+          "e": 56.65
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 56.65,
+          "e": 56.978
+        },
+        {
+          "word": "liquid-metal",
+          "spoken": "liquid-metal",
+          "s": 56.978,
+          "e": 57.879
+        },
+        {
+          "word": "plasma.",
+          "spoken": "plasma.",
+          "s": 57.879,
+          "e": 58.37
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Every flash stamps wires thinner than a virus across the silicon.",
+      "spoken": "Every flash stamps wires thinner than a virus across the silicon.",
+      "s": 58.43,
+      "e": 63.33,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 58.43,
+          "e": 58.875
+        },
+        {
+          "word": "flash",
+          "spoken": "flash",
+          "s": 58.875,
+          "e": 59.321
+        },
+        {
+          "word": "stamps",
+          "spoken": "stamps",
+          "s": 59.321,
+          "e": 59.855
+        },
+        {
+          "word": "wires",
+          "spoken": "wires",
+          "s": 59.855,
+          "e": 60.301
+        },
+        {
+          "word": "thinner",
+          "spoken": "thinner",
+          "s": 60.301,
+          "e": 60.925
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 60.925,
+          "e": 61.281
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 61.281,
+          "e": 61.459
+        },
+        {
+          "word": "virus",
+          "spoken": "virus",
+          "s": 61.459,
+          "e": 61.905
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 61.905,
+          "e": 62.439
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 62.439,
+          "e": 62.706
+        },
+        {
+          "word": "silicon.",
+          "spoken": "silicon.",
+          "s": 62.706,
+          "e": 63.33
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Billions of switches lock into place.",
+      "spoken": "Billions of switches lock into place.",
+      "s": 63.39,
+      "e": 66.465,
+      "words": [
+        {
+          "word": "Billions",
+          "spoken": "Billions",
+          "s": 63.39,
+          "e": 64.184
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 64.184,
+          "e": 64.382
+        },
+        {
+          "word": "switches",
+          "spoken": "switches",
+          "s": 64.382,
+          "e": 65.175
+        },
+        {
+          "word": "lock",
+          "spoken": "lock",
+          "s": 65.175,
+          "e": 65.572
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 65.572,
+          "e": 65.969
+        },
+        {
+          "word": "place.",
+          "spoken": "place.",
+          "s": 65.969,
+          "e": 66.465
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Your [A I|AI] isn't carved by a needle.",
+      "spoken": "Your A I isn't carved by a needle.",
+      "s": 66.525,
+      "e": 69.375,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 66.525,
+          "e": 66.963
+        },
+        {
+          "word": "AI",
+          "spoken": "A I",
+          "s": 66.963,
+          "e": 67.183
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 67.183,
+          "e": 67.621
+        },
+        {
+          "word": "carved",
+          "spoken": "carved",
+          "s": 67.621,
+          "e": 68.279
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 68.279,
+          "e": 68.498
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 68.498,
+          "e": 68.717
+        },
+        {
+          "word": "needle.",
+          "spoken": "needle.",
+          "s": 68.717,
+          "e": 69.375
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "It's printed by exploding tin.",
+      "spoken": "It's printed by exploding tin.",
+      "s": 69.435,
+      "e": 72.11,
+      "words": [
+        {
+          "word": "It's",
+          "spoken": "It's",
+          "s": 69.435,
+          "e": 69.769
+        },
+        {
+          "word": "printed",
+          "spoken": "printed",
+          "s": 69.769,
+          "e": 70.55
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 70.55,
+          "e": 70.772
+        },
+        {
+          "word": "exploding",
+          "spoken": "exploding",
+          "s": 70.772,
+          "e": 71.776
+        },
+        {
+          "word": "tin.",
+          "spoken": "tin.",
+          "s": 71.776,
+          "e": 72.11
+        }
+      ]
+    }
+  ]
+}

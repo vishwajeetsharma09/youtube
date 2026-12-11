@@ -1,0 +1,692 @@
+{
+  "episode": "e21",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 49.47,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This airliner's turbofan looks like it reverses on touchdown, except its fan physically can't spin backward.",
+      "spoken": "This airliner's turbofan looks like it reverses on touchdown, except its fan physically can't spin backward.",
+      "s": 0,
+      "e": 7.575,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.34
+        },
+        {
+          "word": "airliner's",
+          "spoken": "airliner's",
+          "s": 0.34,
+          "e": 1.106
+        },
+        {
+          "word": "turbofan",
+          "spoken": "turbofan",
+          "s": 1.106,
+          "e": 1.787
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 1.787,
+          "e": 2.213
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 2.213,
+          "e": 2.553
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 2.553,
+          "e": 2.724
+        },
+        {
+          "word": "reverses",
+          "spoken": "reverses",
+          "s": 2.724,
+          "e": 3.404
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 3.404,
+          "e": 3.575
+        },
+        {
+          "word": "touchdown,",
+          "spoken": "touchdown,",
+          "s": 3.575,
+          "e": 4.341
+        },
+        {
+          "word": "except",
+          "spoken": "except",
+          "s": 4.341,
+          "e": 4.851
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 4.851,
+          "e": 5.107
+        },
+        {
+          "word": "fan",
+          "spoken": "fan",
+          "s": 5.107,
+          "e": 5.362
+        },
+        {
+          "word": "physically",
+          "spoken": "physically",
+          "s": 5.362,
+          "e": 6.213
+        },
+        {
+          "word": "can't",
+          "spoken": "can't",
+          "s": 6.213,
+          "e": 6.554
+        },
+        {
+          "word": "spin",
+          "spoken": "spin",
+          "s": 6.554,
+          "e": 6.894
+        },
+        {
+          "word": "backward.",
+          "spoken": "backward.",
+          "s": 6.894,
+          "e": 7.575
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Instead, at [one hundred sixty miles per hour|160 mph], an outer metal sleeve slides open.",
+      "spoken": "Instead, at one hundred sixty miles per hour, an outer metal sleeve slides open.",
+      "s": 7.635,
+      "e": 13.785,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 7.635,
+          "e": 8.287
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 8.287,
+          "e": 8.474
+        },
+        {
+          "word": "160 mph",
+          "spoken": "one hundred sixty miles per hour",
+          "s": 8.474,
+          "e": 10.99
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 10.99,
+          "e": 11.176
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 11.176,
+          "e": 11.362
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 11.362,
+          "e": 11.828
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 11.828,
+          "e": 12.294
+        },
+        {
+          "word": "sleeve",
+          "spoken": "sleeve",
+          "s": 12.294,
+          "e": 12.853
+        },
+        {
+          "word": "slides",
+          "spoken": "slides",
+          "s": 12.853,
+          "e": 13.412
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 13.412,
+          "e": 13.785
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside, hydraulic blocker doors slam shut across the bypass duct.",
+      "spoken": "Inside, hydraulic blocker doors slam shut across the bypass duct.",
+      "s": 13.845,
+      "e": 18.77,
+      "words": [
+        {
+          "word": "Inside,",
+          "spoken": "Inside,",
+          "s": 13.845,
+          "e": 14.392
+        },
+        {
+          "word": "hydraulic",
+          "spoken": "hydraulic",
+          "s": 14.392,
+          "e": 15.213
+        },
+        {
+          "word": "blocker",
+          "spoken": "blocker",
+          "s": 15.213,
+          "e": 15.851
+        },
+        {
+          "word": "doors",
+          "spoken": "doors",
+          "s": 15.851,
+          "e": 16.308
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 16.308,
+          "e": 16.672
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 16.672,
+          "e": 17.037
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 17.037,
+          "e": 17.584
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 17.584,
+          "e": 17.858
+        },
+        {
+          "word": "bypass",
+          "spoken": "bypass",
+          "s": 17.858,
+          "e": 18.405
+        },
+        {
+          "word": "duct.",
+          "spoken": "duct.",
+          "s": 18.405,
+          "e": 18.77
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "That traps the cold fan air—[eighty percent|80%] of your thrust—with nowhere to escape.",
+      "spoken": "That traps the cold fan air—eighty percent of your thrust—with nowhere to escape.",
+      "s": 18.83,
+      "e": 24.53,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 18.83,
+          "e": 19.175
+        },
+        {
+          "word": "traps",
+          "spoken": "traps",
+          "s": 19.175,
+          "e": 19.607
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 19.607,
+          "e": 19.866
+        },
+        {
+          "word": "cold",
+          "spoken": "cold",
+          "s": 19.866,
+          "e": 20.212
+        },
+        {
+          "word": "fan",
+          "spoken": "fan",
+          "s": 20.212,
+          "e": 20.471
+        },
+        {
+          "word": "air—",
+          "spoken": "air—",
+          "s": 20.471,
+          "e": 20.73
+        },
+        {
+          "word": "80%",
+          "spoken": "eighty percent",
+          "s": 20.73,
+          "e": 21.853
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 21.853,
+          "e": 22.025
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 22.025,
+          "e": 22.371
+        },
+        {
+          "word": "thrust—with",
+          "spoken": "thrust—with",
+          "s": 22.371,
+          "e": 23.235
+        },
+        {
+          "word": "nowhere",
+          "spoken": "nowhere",
+          "s": 23.235,
+          "e": 23.839
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 23.839,
+          "e": 24.012
+        },
+        {
+          "word": "escape.",
+          "spoken": "escape.",
+          "s": 24.012,
+          "e": 24.53
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Pressurized air hits angled cascade vanes, deflecting [forty-five degrees|45°] toward the cockpit.",
+      "spoken": "Pressurized air hits angled cascade vanes, deflecting forty-five degrees toward the cockpit.",
+      "s": 24.59,
+      "e": 31.39,
+      "words": [
+        {
+          "word": "Pressurized",
+          "spoken": "Pressurized",
+          "s": 24.59,
+          "e": 25.549
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 25.549,
+          "e": 25.811
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 25.811,
+          "e": 26.159
+        },
+        {
+          "word": "angled",
+          "spoken": "angled",
+          "s": 26.159,
+          "e": 26.682
+        },
+        {
+          "word": "cascade",
+          "spoken": "cascade",
+          "s": 26.682,
+          "e": 27.293
+        },
+        {
+          "word": "vanes,",
+          "spoken": "vanes,",
+          "s": 27.293,
+          "e": 27.728
+        },
+        {
+          "word": "deflecting",
+          "spoken": "deflecting",
+          "s": 27.728,
+          "e": 28.6
+        },
+        {
+          "word": "45°",
+          "spoken": "forty-five degrees",
+          "s": 28.6,
+          "e": 29.995
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 29.995,
+          "e": 30.518
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.518,
+          "e": 30.78
+        },
+        {
+          "word": "cockpit.",
+          "spoken": "cockpit.",
+          "s": 30.78,
+          "e": 31.39
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Your core still pushes ahead, yet that redirected blast brakes a [four hundred ton|400-ton] jet.",
+      "spoken": "Your core still pushes ahead, yet that redirected blast brakes a four hundred ton jet.",
+      "s": 31.45,
+      "e": 37.775,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 31.45,
+          "e": 31.806
+        },
+        {
+          "word": "core",
+          "spoken": "core",
+          "s": 31.806,
+          "e": 32.163
+        },
+        {
+          "word": "still",
+          "spoken": "still",
+          "s": 32.163,
+          "e": 32.608
+        },
+        {
+          "word": "pushes",
+          "spoken": "pushes",
+          "s": 32.608,
+          "e": 33.143
+        },
+        {
+          "word": "ahead,",
+          "spoken": "ahead,",
+          "s": 33.143,
+          "e": 33.588
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 33.588,
+          "e": 33.855
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 33.855,
+          "e": 34.212
+        },
+        {
+          "word": "redirected",
+          "spoken": "redirected",
+          "s": 34.212,
+          "e": 35.102
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 35.102,
+          "e": 35.548
+        },
+        {
+          "word": "brakes",
+          "spoken": "brakes",
+          "s": 35.548,
+          "e": 36.082
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 36.082,
+          "e": 36.261
+        },
+        {
+          "word": "400-ton",
+          "spoken": "four hundred ton",
+          "s": 36.261,
+          "e": 37.508
+        },
+        {
+          "word": "jet.",
+          "spoken": "jet.",
+          "s": 37.508,
+          "e": 37.775
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Runway spray blasts forward as that wall of air scrubs off speed.",
+      "spoken": "Runway spray blasts forward as that wall of air scrubs off speed.",
+      "s": 37.835,
+      "e": 42.735,
+      "words": [
+        {
+          "word": "Runway",
+          "spoken": "Runway",
+          "s": 37.835,
+          "e": 38.39
+        },
+        {
+          "word": "spray",
+          "spoken": "spray",
+          "s": 38.39,
+          "e": 38.852
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 38.852,
+          "e": 39.407
+        },
+        {
+          "word": "forward",
+          "spoken": "forward",
+          "s": 39.407,
+          "e": 40.054
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 40.054,
+          "e": 40.239
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 40.239,
+          "e": 40.609
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 40.609,
+          "e": 40.978
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 40.978,
+          "e": 41.163
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 41.163,
+          "e": 41.441
+        },
+        {
+          "word": "scrubs",
+          "spoken": "scrubs",
+          "s": 41.441,
+          "e": 41.995
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 41.995,
+          "e": 42.273
+        },
+        {
+          "word": "speed.",
+          "spoken": "speed.",
+          "s": 42.273,
+          "e": 42.735
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "On a wet runway, would you trust red-hot wheel brakes or redirected air to stop this turbofan?",
+      "spoken": "On a wet runway, would you trust red-hot wheel brakes or redirected air to stop this turbofan?",
+      "s": 42.795,
+      "e": 49.47,
+      "words": [
+        {
+          "word": "On",
+          "spoken": "On",
+          "s": 42.795,
+          "e": 42.971
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 42.971,
+          "e": 43.146
+        },
+        {
+          "word": "wet",
+          "spoken": "wet",
+          "s": 43.146,
+          "e": 43.41
+        },
+        {
+          "word": "runway,",
+          "spoken": "runway,",
+          "s": 43.41,
+          "e": 43.937
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 43.937,
+          "e": 44.376
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 44.376,
+          "e": 44.639
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 44.639,
+          "e": 45.079
+        },
+        {
+          "word": "red-hot",
+          "spoken": "red-hot",
+          "s": 45.079,
+          "e": 45.606
+        },
+        {
+          "word": "wheel",
+          "spoken": "wheel",
+          "s": 45.606,
+          "e": 46.045
+        },
+        {
+          "word": "brakes",
+          "spoken": "brakes",
+          "s": 46.045,
+          "e": 46.572
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 46.572,
+          "e": 46.747
+        },
+        {
+          "word": "redirected",
+          "spoken": "redirected",
+          "s": 46.747,
+          "e": 47.626
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 47.626,
+          "e": 47.889
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 47.889,
+          "e": 48.065
+        },
+        {
+          "word": "stop",
+          "spoken": "stop",
+          "s": 48.065,
+          "e": 48.416
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 48.416,
+          "e": 48.767
+        },
+        {
+          "word": "turbofan?",
+          "spoken": "turbofan?",
+          "s": 48.767,
+          "e": 49.47
+        }
+      ]
+    }
+  ]
+}

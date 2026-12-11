@@ -1,0 +1,193 @@
+{
+  "channel": "Tech Shorts Automation",
+  "myChannel": "@your-channel-handle",
+  "niche": "trending technology, AI updates, and hidden reasons behind everyday tech — explained fast with punchy hooks for everyday people",
+  "audience": "curious English-speaking viewers 16-35 who use smartphones, AI, and tech daily",
+  "research": {
+    "mode": "browser",
+    "_mode": "browser = Playwright Chrome extraction + Antigravity analysis (no YouTube API key needed). api = YouTube Data API (needs YT_API_KEY).",
+    "showBrowser": false,
+    "_showBrowser": "true = show Chrome window during research; false = headless Chrome",
+    "trending": true,
+    "_trending": "true = pull today's live trending tech topics & trending Shorts before selecting a topic",
+    "_note": "Channels to always check. Leave empty and the agent discovers channels from searches (saved in data/discovered-channels.json).",
+    "channels": [
+      "@thingsopened",
+      "@justblamephysics",
+      "@moodieanim",
+      "@BranchEducation",
+      "@JaredOwen",
+      "@ZackDFilms",
+      "@animagraffs",
+      "@TheActionLab",
+      "@ElectroBOOM",
+      "@SciShow",
+      "@AsapSCIENCE",
+      "@TechLinked",
+      "@ShortCircuit",
+      "@HalfAsInteresting",
+      "@styropyro",
+      "@Computerphile",
+      "@Mrwhosetheboss",
+      "@mkbhd",
+      "@CleoAbram",
+      "@Fireship",
+      "@LinusTechTips",
+      "@veritasium",
+      "@MarkRober",
+      "@RealEngineering",
+      "@minutephysics",
+      "@NetworkChuck",
+      "@MatthewBerman",
+      "@twominutepapers",
+      "@Dave2D",
+      "@jerryrigeverything",
+      "@kurzgesagt",
+      "@StuffMadeHere",
+      "@EngineeringMindset",
+      "@WesRoth",
+      "@MattVidPro",
+      "@FactTechz",
+      "@TechBurner",
+      "@BeebomCo",
+      "@TechWiser",
+      "@TrakinTech",
+      "@GyanTherapy",
+      "@TechBar",
+      "@TechnicalGuruji",
+      "@PrimalSpace",
+      "@Lesics",
+      "@SmarterEveryDay",
+      "@SteveMould",
+      "@3blue1brown",
+      "@BenEater",
+      "@CoreDumped",
+      "@SebastianLague",
+      "@NileRed",
+      "@BeAmazed",
+      "@DesignTheory",
+      "@RealScience",
+      "@Posy",
+      "@TechnologyConnections"
+    ],
+    "channelsPerRun": 14,
+    "_channelsPerRun": "Rotates across all seeded + discovered foreign and Indian channels each run while reserving budget for trending searches.",
+    "searches": [
+      "things opened 3d animation how cables chips work",
+      "blame physics phone battery science shorts",
+      "moodie 3d engineering how it works shorts",
+      "branch education microchip gpu 3d shorts",
+      "jared owen 3d inside gadget electronics shorts",
+      "zack d films physics tech 3d animation shorts",
+      "why smartphones do this hidden tech 3d shorts",
+      "how everyday tech secretly works physics shorts",
+      "trending AI innovation breakthrough today shorts",
+      "crazy micro engineering physics curiosity shorts"
+    ],
+    "maxDiscover": 6,
+    "maxPages": 28,
+    "lastN": 30,
+    "shortsOnly": true,
+    "maxSeconds": 180,
+    "outlierMultiple": 2.5
+  },
+  "script": {
+    "language": "English (vivid, physical 2nd-person storytelling like Things Opened & Blame Physics)",
+    "targetSeconds": 28,
+    "minWords": 65,
+    "maxWords": 88,
+    "maxRewrites": 2
+  },
+  "styles": [
+    {
+      "name": "box-world",
+      "flags": {}
+    },
+    {
+      "name": "box-world neon",
+      "flags": {
+        "neon": true
+      }
+    },
+    {
+      "name": "box-world chapters",
+      "flags": {
+        "progress": true,
+        "chapters": true
+      }
+    }
+  ],
+  "video": {
+    "project": "./tech-shorts",
+    "voice": "am_michael",
+    "ttsEngine": "kokoro",
+    "language": "en",
+    "speed": 1.12,
+    "bgmVolume": 0.26,
+    "sfxVolume": 0.52,
+    "maxFixRounds": 1
+  },
+  "publish": {
+    "enabled": false,
+    "_enabled": "Global config lock for publishing. Also requires BITSLOGIC_ALLOW_PUBLISH=true in .env.",
+    "platforms": [
+      "youtube"
+    ],
+    "immediate": false,
+    "_immediate": "true = upload and publish immediately right when the pipeline finishes; false = schedule each video into the next free postTimes slot starting from notBefore.",
+    "privacyStatus": "public",
+    "_privacyStatus": "Visibility when immediate=true: 'public', 'unlisted', or 'private'.",
+    "postTime": "12:00",
+    "postTimes": [
+      "12:00",
+      "18:00"
+    ],
+    "_postTimes": "Local times videos go public each day when immediate=false. Each video takes the next free slot (at least 30 min ahead, never on top of an already scheduled video). Overrides postTime.",
+    "videosPerRun": 6,
+    "_videosPerRun": "How many videos one 'run' (dashboard Run button / node agent.mjs run) makes back to back. 6 with two postTimes = 3 days of videos.",
+    "notBefore": "",
+    "_notBefore": "Optional earliest YYYY-MM-DD date when immediate=false. Empty = next available day.",
+    "_postTime": "Legacy single daily time, used only when postTimes is empty.",
+    "madeForKids": false,
+    "requireApproval": true
+  },
+  "reply": {
+    "autoPost": false,
+    "_autoPost": "false = replies are drafted into data/reply-drafts.json for review; true requires publishing unlock",
+    "guideKeyword": "AGENT",
+    "guideLink": "",
+    "voiceSample": "Friendly, sharp, a bit nerdy, conversational English. Lowercase is fine. Never salesy. Max 2 sentences."
+  },
+  "analytics": {
+    "checkAfterDays": 3,
+    "normalOverLast": 10,
+    "hitMultiple": 3,
+    "hitMinViews": 100000,
+    "flopMultiple": 0.95
+  },
+  "models": {
+    "text": "gemini-4-hydrogen-low",
+    "research": "gemini-4-hydrogen-low",
+    "hooks": "gemini-4-hydrogen-low",
+    "strategy": "gemini-4-hydrogen-medium",
+    "script": "gemini-4-hydrogen-medium",
+    "factcheck": "gemini-4-hydrogen-low",
+    "cover": "gemini-4-hydrogen-low",
+    "video": "gemini-4-hydrogen-medium",
+    "framecheck": "gemini-4-hydrogen-low",
+    "analyticsReport": "gemini-4-hydrogen-medium",
+    "effort": {
+      "text": "low",
+      "research": "low",
+      "hooks": "low",
+      "strategy": "medium",
+      "script": "medium",
+      "factcheck": "low",
+      "cover": "low",
+      "video": "medium",
+      "framecheck": "low",
+      "analyticsReport": "medium"
+    }
+  },
+  "_models": "Antigravity CLI (agy) token-saver profile: creative stages (strategy, script, analyticsReport, video) use gemini-4-hydrogen-medium, while routine stages (research, hooks, factcheck, cover, framecheck, text) use gemini-4-hydrogen-low with low effort."
+}

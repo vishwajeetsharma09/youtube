@@ -1,0 +1,1001 @@
+{
+  "episode": "e01",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "duration": 58.315,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your phone says thirty percent, you step outside in winter, and it dies instantly. Why?",
+      "spoken": "Your phone says thirty percent, you step outside in winter, and it dies instantly. Why?",
+      "s": 0,
+      "e": 6.075,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.352
+        },
+        {
+          "word": "phone",
+          "spoken": "phone",
+          "s": 0.352,
+          "e": 0.792
+        },
+        {
+          "word": "says",
+          "spoken": "says",
+          "s": 0.792,
+          "e": 1.145
+        },
+        {
+          "word": "thirty",
+          "spoken": "thirty",
+          "s": 1.145,
+          "e": 1.673
+        },
+        {
+          "word": "percent,",
+          "spoken": "percent,",
+          "s": 1.673,
+          "e": 2.289
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 2.289,
+          "e": 2.553
+        },
+        {
+          "word": "step",
+          "spoken": "step",
+          "s": 2.553,
+          "e": 2.905
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 2.905,
+          "e": 3.522
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 3.522,
+          "e": 3.698
+        },
+        {
+          "word": "winter,",
+          "spoken": "winter,",
+          "s": 3.698,
+          "e": 4.226
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 4.226,
+          "e": 4.49
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 4.49,
+          "e": 4.666
+        },
+        {
+          "word": "dies",
+          "spoken": "dies",
+          "s": 4.666,
+          "e": 5.018
+        },
+        {
+          "word": "instantly.",
+          "spoken": "instantly.",
+          "s": 5.018,
+          "e": 5.811
+        },
+        {
+          "word": "Why?",
+          "spoken": "Why?",
+          "s": 5.811,
+          "e": 6.075
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Inside your pocket, the battery sits warm and steady.",
+      "spoken": "Inside your pocket, the battery sits warm and steady.",
+      "s": 6.195,
+      "e": 9.97,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 6.195,
+          "e": 6.722
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.722,
+          "e": 7.073
+        },
+        {
+          "word": "pocket,",
+          "spoken": "pocket,",
+          "s": 7.073,
+          "e": 7.6
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 7.6,
+          "e": 7.863
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 7.863,
+          "e": 8.478
+        },
+        {
+          "word": "sits",
+          "spoken": "sits",
+          "s": 8.478,
+          "e": 8.829
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 8.829,
+          "e": 9.18
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.18,
+          "e": 9.443
+        },
+        {
+          "word": "steady.",
+          "spoken": "steady.",
+          "s": 9.443,
+          "e": 9.97
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "The second freezing air hits the case, the chemistry slows down.",
+      "spoken": "The second freezing air hits the case, the chemistry slows down.",
+      "s": 10.09,
+      "e": 14.415,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 10.09,
+          "e": 10.34
+        },
+        {
+          "word": "second",
+          "spoken": "second",
+          "s": 10.34,
+          "e": 10.839
+        },
+        {
+          "word": "freezing",
+          "spoken": "freezing",
+          "s": 10.839,
+          "e": 11.504
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 11.504,
+          "e": 11.753
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 11.753,
+          "e": 12.086
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 12.086,
+          "e": 12.336
+        },
+        {
+          "word": "case,",
+          "spoken": "case,",
+          "s": 12.336,
+          "e": 12.668
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 12.668,
+          "e": 12.918
+        },
+        {
+          "word": "chemistry",
+          "spoken": "chemistry",
+          "s": 12.918,
+          "e": 13.666
+        },
+        {
+          "word": "slows",
+          "spoken": "slows",
+          "s": 13.666,
+          "e": 14.082
+        },
+        {
+          "word": "down.",
+          "spoken": "down.",
+          "s": 14.082,
+          "e": 14.415
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Lithium ions have to swim through liquid electrolyte from one side to the other.",
+      "spoken": "Lithium ions have to swim through liquid electrolyte from one side to the other.",
+      "s": 14.535,
+      "e": 20.21,
+      "words": [
+        {
+          "word": "Lithium",
+          "spoken": "Lithium",
+          "s": 14.535,
+          "e": 15.137
+        },
+        {
+          "word": "ions",
+          "spoken": "ions",
+          "s": 15.137,
+          "e": 15.481
+        },
+        {
+          "word": "have",
+          "spoken": "have",
+          "s": 15.481,
+          "e": 15.825
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 15.825,
+          "e": 15.997
+        },
+        {
+          "word": "swim",
+          "spoken": "swim",
+          "s": 15.997,
+          "e": 16.341
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 16.341,
+          "e": 16.943
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 16.943,
+          "e": 17.458
+        },
+        {
+          "word": "electrolyte",
+          "spoken": "electrolyte",
+          "s": 17.458,
+          "e": 18.404
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 18.404,
+          "e": 18.748
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 18.748,
+          "e": 19.006
+        },
+        {
+          "word": "side",
+          "spoken": "side",
+          "s": 19.006,
+          "e": 19.35
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 19.35,
+          "e": 19.522
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 19.522,
+          "e": 19.78
+        },
+        {
+          "word": "other.",
+          "spoken": "other.",
+          "s": 19.78,
+          "e": 20.21
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Cold turns that liquid sluggish, like honey straight out of a fridge.",
+      "spoken": "Cold turns that liquid sluggish, like honey straight out of a fridge.",
+      "s": 20.33,
+      "e": 24.705,
+      "words": [
+        {
+          "word": "Cold",
+          "spoken": "Cold",
+          "s": 20.33,
+          "e": 20.637
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 20.637,
+          "e": 21.021
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 21.021,
+          "e": 21.328
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 21.328,
+          "e": 21.788
+        },
+        {
+          "word": "sluggish,",
+          "spoken": "sluggish,",
+          "s": 21.788,
+          "e": 22.402
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 22.402,
+          "e": 22.709
+        },
+        {
+          "word": "honey",
+          "spoken": "honey",
+          "s": 22.709,
+          "e": 23.093
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 23.093,
+          "e": 23.707
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 23.707,
+          "e": 23.937
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 23.937,
+          "e": 24.091
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 24.091,
+          "e": 24.244
+        },
+        {
+          "word": "fridge.",
+          "spoken": "fridge.",
+          "s": 24.244,
+          "e": 24.705
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Because ions arrive slowly, internal resistance shoots up fast.",
+      "spoken": "Because ions arrive slowly, internal resistance shoots up fast.",
+      "s": 24.825,
+      "e": 29.475,
+      "words": [
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 24.825,
+          "e": 25.439
+        },
+        {
+          "word": "ions",
+          "spoken": "ions",
+          "s": 25.439,
+          "e": 25.79
+        },
+        {
+          "word": "arrive",
+          "spoken": "arrive",
+          "s": 25.79,
+          "e": 26.317
+        },
+        {
+          "word": "slowly,",
+          "spoken": "slowly,",
+          "s": 26.317,
+          "e": 26.843
+        },
+        {
+          "word": "internal",
+          "spoken": "internal",
+          "s": 26.843,
+          "e": 27.545
+        },
+        {
+          "word": "resistance",
+          "spoken": "resistance",
+          "s": 27.545,
+          "e": 28.422
+        },
+        {
+          "word": "shoots",
+          "spoken": "shoots",
+          "s": 28.422,
+          "e": 28.949
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 28.949,
+          "e": 29.124
+        },
+        {
+          "word": "fast.",
+          "spoken": "fast.",
+          "s": 29.124,
+          "e": 29.475
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "That extra resistance makes the voltage sag below the chip's safe cutoff.",
+      "spoken": "That extra resistance makes the voltage sag below the chip's safe cutoff.",
+      "s": 29.595,
+      "e": 34.745,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 29.595,
+          "e": 29.938
+        },
+        {
+          "word": "extra",
+          "spoken": "extra",
+          "s": 29.938,
+          "e": 30.367
+        },
+        {
+          "word": "resistance",
+          "spoken": "resistance",
+          "s": 30.367,
+          "e": 31.226
+        },
+        {
+          "word": "makes",
+          "spoken": "makes",
+          "s": 31.226,
+          "e": 31.655
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 31.655,
+          "e": 31.913
+        },
+        {
+          "word": "voltage",
+          "spoken": "voltage",
+          "s": 31.913,
+          "e": 32.513
+        },
+        {
+          "word": "sag",
+          "spoken": "sag",
+          "s": 32.513,
+          "e": 32.771
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 32.771,
+          "e": 33.2
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 33.2,
+          "e": 33.458
+        },
+        {
+          "word": "chip's",
+          "spoken": "chip's",
+          "s": 33.458,
+          "e": 33.887
+        },
+        {
+          "word": "safe",
+          "spoken": "safe",
+          "s": 33.887,
+          "e": 34.23
+        },
+        {
+          "word": "cutoff.",
+          "spoken": "cutoff.",
+          "s": 34.23,
+          "e": 34.745
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "The phone panics and shuts off to protect the battery from damage.",
+      "spoken": "The phone panics and shuts off to protect the battery from damage.",
+      "s": 34.865,
+      "e": 39.14,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 34.865,
+          "e": 35.102
+        },
+        {
+          "word": "phone",
+          "spoken": "phone",
+          "s": 35.102,
+          "e": 35.498
+        },
+        {
+          "word": "panics",
+          "spoken": "panics",
+          "s": 35.498,
+          "e": 35.973
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 35.973,
+          "e": 36.211
+        },
+        {
+          "word": "shuts",
+          "spoken": "shuts",
+          "s": 36.211,
+          "e": 36.607
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 36.607,
+          "e": 36.844
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 36.844,
+          "e": 37.002
+        },
+        {
+          "word": "protect",
+          "spoken": "protect",
+          "s": 37.002,
+          "e": 37.557
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 37.557,
+          "e": 37.794
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 37.794,
+          "e": 38.348
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 38.348,
+          "e": 38.665
+        },
+        {
+          "word": "damage.",
+          "spoken": "damage.",
+          "s": 38.665,
+          "e": 39.14
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "But here is the part everybody gets wrong.",
+      "spoken": "But here is the part everybody gets wrong.",
+      "s": 39.26,
+      "e": 42.285,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 39.26,
+          "e": 39.527
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 39.527,
+          "e": 39.883
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 39.883,
+          "e": 40.061
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 40.061,
+          "e": 40.328
+        },
+        {
+          "word": "part",
+          "spoken": "part",
+          "s": 40.328,
+          "e": 40.684
+        },
+        {
+          "word": "everybody",
+          "spoken": "everybody",
+          "s": 40.684,
+          "e": 41.484
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 41.484,
+          "e": 41.84
+        },
+        {
+          "word": "wrong.",
+          "spoken": "wrong.",
+          "s": 41.84,
+          "e": 42.285
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "The battery is not actually empty.",
+      "spoken": "The battery is not actually empty.",
+      "s": 42.405,
+      "e": 45.105,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 42.405,
+          "e": 42.694
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 42.694,
+          "e": 43.369
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 43.369,
+          "e": 43.562
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 43.562,
+          "e": 43.851
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 43.851,
+          "e": 44.623
+        },
+        {
+          "word": "empty.",
+          "spoken": "empty.",
+          "s": 44.623,
+          "e": 45.105
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Warm it back up in your hand, and those trapped ions move freely again.",
+      "spoken": "Warm it back up in your hand, and those trapped ions move freely again.",
+      "s": 45.225,
+      "e": 49.9,
+      "words": [
+        {
+          "word": "Warm",
+          "spoken": "Warm",
+          "s": 45.225,
+          "e": 45.559
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 45.559,
+          "e": 45.726
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 45.726,
+          "e": 46.06
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 46.06,
+          "e": 46.227
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 46.227,
+          "e": 46.394
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 46.394,
+          "e": 46.728
+        },
+        {
+          "word": "hand,",
+          "spoken": "hand,",
+          "s": 46.728,
+          "e": 47.062
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 47.062,
+          "e": 47.312
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 47.312,
+          "e": 47.729
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 47.729,
+          "e": 48.314
+        },
+        {
+          "word": "ions",
+          "spoken": "ions",
+          "s": 48.314,
+          "e": 48.648
+        },
+        {
+          "word": "move",
+          "spoken": "move",
+          "s": 48.648,
+          "e": 48.982
+        },
+        {
+          "word": "freely",
+          "spoken": "freely",
+          "s": 48.982,
+          "e": 49.483
+        },
+        {
+          "word": "again.",
+          "spoken": "again.",
+          "s": 49.483,
+          "e": 49.9
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Plug it in for one second and it jumps straight back to thirty percent.",
+      "spoken": "Plug it in for one second and it jumps straight back to thirty percent.",
+      "s": 50.02,
+      "e": 54.295,
+      "words": [
+        {
+          "word": "Plug",
+          "spoken": "Plug",
+          "s": 50.02,
+          "e": 50.32
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 50.32,
+          "e": 50.47
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 50.47,
+          "e": 50.62
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 50.62,
+          "e": 50.845
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 50.845,
+          "e": 51.07
+        },
+        {
+          "word": "second",
+          "spoken": "second",
+          "s": 51.07,
+          "e": 51.52
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 51.52,
+          "e": 51.745
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 51.745,
+          "e": 51.895
+        },
+        {
+          "word": "jumps",
+          "spoken": "jumps",
+          "s": 51.895,
+          "e": 52.27
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 52.27,
+          "e": 52.87
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 52.87,
+          "e": 53.17
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 53.17,
+          "e": 53.32
+        },
+        {
+          "word": "thirty",
+          "spoken": "thirty",
+          "s": 53.32,
+          "e": 53.77
+        },
+        {
+          "word": "percent.",
+          "spoken": "percent.",
+          "s": 53.77,
+          "e": 54.295
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Wait — that same cold slowdown happens even faster when",
+      "spoken": "Wait — that same cold slowdown happens even faster when",
+      "s": 54.415,
+      "e": 58.315,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 54.415,
+          "e": 54.747
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 54.747,
+          "e": 54.913
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 54.913,
+          "e": 55.245
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 55.245,
+          "e": 55.577
+        },
+        {
+          "word": "cold",
+          "spoken": "cold",
+          "s": 55.577,
+          "e": 55.909
+        },
+        {
+          "word": "slowdown",
+          "spoken": "slowdown",
+          "s": 55.909,
+          "e": 56.572
+        },
+        {
+          "word": "happens",
+          "spoken": "happens",
+          "s": 56.572,
+          "e": 57.153
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 57.153,
+          "e": 57.485
+        },
+        {
+          "word": "faster",
+          "spoken": "faster",
+          "s": 57.485,
+          "e": 57.983
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 57.983,
+          "e": 58.315
+        }
+      ]
+    }
+  ]
+}

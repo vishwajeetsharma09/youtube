@@ -1,0 +1,1151 @@
+{
+  "episode": "e10",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 70.755,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture a [one thousand ton|1,000-ton] tunnel drill backing out like a car when the dig is done — except it physically can't reverse.",
+      "spoken": "You picture a one thousand ton tunnel drill backing out like a car when the dig is done — except it physically can't reverse.",
+      "s": 0,
+      "e": 8.4,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.245
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.245,
+          "e": 0.816
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 0.816,
+          "e": 0.979
+        },
+        {
+          "word": "1,000-ton",
+          "spoken": "one thousand ton",
+          "s": 0.979,
+          "e": 2.12
+        },
+        {
+          "word": "tunnel",
+          "spoken": "tunnel",
+          "s": 2.12,
+          "e": 2.61
+        },
+        {
+          "word": "drill",
+          "spoken": "drill",
+          "s": 2.61,
+          "e": 3.017
+        },
+        {
+          "word": "backing",
+          "spoken": "backing",
+          "s": 3.017,
+          "e": 3.588
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 3.588,
+          "e": 3.833
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 3.833,
+          "e": 4.159
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 4.159,
+          "e": 4.322
+        },
+        {
+          "word": "car",
+          "spoken": "car",
+          "s": 4.322,
+          "e": 4.567
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 4.567,
+          "e": 4.893
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 4.893,
+          "e": 5.138
+        },
+        {
+          "word": "dig",
+          "spoken": "dig",
+          "s": 5.138,
+          "e": 5.383
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 5.383,
+          "e": 5.546
+        },
+        {
+          "word": "done",
+          "spoken": "done",
+          "s": 5.546,
+          "e": 5.872
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 5.872,
+          "e": 6.035
+        },
+        {
+          "word": "except",
+          "spoken": "except",
+          "s": 6.035,
+          "e": 6.524
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 6.524,
+          "e": 6.687
+        },
+        {
+          "word": "physically",
+          "spoken": "physically",
+          "s": 6.687,
+          "e": 7.503
+        },
+        {
+          "word": "can't",
+          "spoken": "can't",
+          "s": 7.503,
+          "e": 7.829
+        },
+        {
+          "word": "reverse.",
+          "spoken": "reverse.",
+          "s": 7.829,
+          "e": 8.4
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Look behind the spinning cutterhead.",
+      "spoken": "Look behind the spinning cutterhead.",
+      "s": 8.46,
+      "e": 11.185,
+      "words": [
+        {
+          "word": "Look",
+          "spoken": "Look",
+          "s": 8.46,
+          "e": 8.812
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 8.812,
+          "e": 9.339
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 9.339,
+          "e": 9.603
+        },
+        {
+          "word": "spinning",
+          "spoken": "spinning",
+          "s": 9.603,
+          "e": 10.306
+        },
+        {
+          "word": "cutterhead.",
+          "spoken": "cutterhead.",
+          "s": 10.306,
+          "e": 11.185
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "You're staring at a [three hundred foot|300-foot] steel factory wedged tight inside solid rock.",
+      "spoken": "You're staring at a three hundred foot steel factory wedged tight inside solid rock.",
+      "s": 11.245,
+      "e": 17.52,
+      "words": [
+        {
+          "word": "You're",
+          "spoken": "You're",
+          "s": 11.245,
+          "e": 11.693
+        },
+        {
+          "word": "staring",
+          "spoken": "staring",
+          "s": 11.693,
+          "e": 12.321
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 12.321,
+          "e": 12.5
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 12.5,
+          "e": 12.679
+        },
+        {
+          "word": "300-foot",
+          "spoken": "three hundred foot",
+          "s": 12.679,
+          "e": 14.114
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 14.114,
+          "e": 14.562
+        },
+        {
+          "word": "factory",
+          "spoken": "factory",
+          "s": 14.562,
+          "e": 15.189
+        },
+        {
+          "word": "wedged",
+          "spoken": "wedged",
+          "s": 15.189,
+          "e": 15.727
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 15.727,
+          "e": 16.175
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 16.175,
+          "e": 16.713
+        },
+        {
+          "word": "solid",
+          "spoken": "solid",
+          "s": 16.713,
+          "e": 17.161
+        },
+        {
+          "word": "rock.",
+          "spoken": "rock.",
+          "s": 17.161,
+          "e": 17.52
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "As you chew forward, massive hydraulic jacks push off concrete wall rings behind you.",
+      "spoken": "As you chew forward, massive hydraulic jacks push off concrete wall rings behind you.",
+      "s": 17.58,
+      "e": 23.905,
+      "words": [
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 17.58,
+          "e": 17.761
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 17.761,
+          "e": 18.032
+        },
+        {
+          "word": "chew",
+          "spoken": "chew",
+          "s": 18.032,
+          "e": 18.393
+        },
+        {
+          "word": "forward,",
+          "spoken": "forward,",
+          "s": 18.393,
+          "e": 19.026
+        },
+        {
+          "word": "massive",
+          "spoken": "massive",
+          "s": 19.026,
+          "e": 19.658
+        },
+        {
+          "word": "hydraulic",
+          "spoken": "hydraulic",
+          "s": 19.658,
+          "e": 20.471
+        },
+        {
+          "word": "jacks",
+          "spoken": "jacks",
+          "s": 20.471,
+          "e": 20.923
+        },
+        {
+          "word": "push",
+          "spoken": "push",
+          "s": 20.923,
+          "e": 21.285
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 21.285,
+          "e": 21.556
+        },
+        {
+          "word": "concrete",
+          "spoken": "concrete",
+          "s": 21.556,
+          "e": 22.279
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 22.279,
+          "e": 22.64
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 22.64,
+          "e": 23.092
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 23.092,
+          "e": 23.634
+        },
+        {
+          "word": "you.",
+          "spoken": "you.",
+          "s": 23.634,
+          "e": 23.905
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Each ring locks the tunnel smaller than the drill's own steel shield.",
+      "spoken": "Each ring locks the tunnel smaller than the drill's own steel shield.",
+      "s": 23.965,
+      "e": 28.615,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 23.965,
+          "e": 24.297
+        },
+        {
+          "word": "ring",
+          "spoken": "ring",
+          "s": 24.297,
+          "e": 24.629
+        },
+        {
+          "word": "locks",
+          "spoken": "locks",
+          "s": 24.629,
+          "e": 25.044
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 25.044,
+          "e": 25.294
+        },
+        {
+          "word": "tunnel",
+          "spoken": "tunnel",
+          "s": 25.294,
+          "e": 25.792
+        },
+        {
+          "word": "smaller",
+          "spoken": "smaller",
+          "s": 25.792,
+          "e": 26.373
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 26.373,
+          "e": 26.705
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 26.705,
+          "e": 26.954
+        },
+        {
+          "word": "drill's",
+          "spoken": "drill's",
+          "s": 26.954,
+          "e": 27.452
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 27.452,
+          "e": 27.702
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 27.702,
+          "e": 28.117
+        },
+        {
+          "word": "shield.",
+          "spoken": "shield.",
+          "s": 28.117,
+          "e": 28.615
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "No reverse gear.",
+      "spoken": "No reverse gear.",
+      "s": 28.675,
+      "e": 30.6,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 28.675,
+          "e": 28.971
+        },
+        {
+          "word": "reverse",
+          "spoken": "reverse",
+          "s": 28.971,
+          "e": 30.008
+        },
+        {
+          "word": "gear.",
+          "spoken": "gear.",
+          "s": 30.008,
+          "e": 30.6
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "No room to turn [one eighty|180] degrees.",
+      "spoken": "No room to turn one eighty degrees.",
+      "s": 30.66,
+      "e": 33.71,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 30.66,
+          "e": 30.878
+        },
+        {
+          "word": "room",
+          "spoken": "room",
+          "s": 30.878,
+          "e": 31.314
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 31.314,
+          "e": 31.531
+        },
+        {
+          "word": "turn",
+          "spoken": "turn",
+          "s": 31.531,
+          "e": 31.967
+        },
+        {
+          "word": "180",
+          "spoken": "one eighty",
+          "s": 31.967,
+          "e": 32.947
+        },
+        {
+          "word": "degrees.",
+          "spoken": "degrees.",
+          "s": 32.947,
+          "e": 33.71
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "If you tried dragging it back [five miles|5 miles], you'd rip the new subway apart.",
+      "spoken": "If you tried dragging it back five miles, you'd rip the new subway apart.",
+      "s": 33.77,
+      "e": 38.995,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 33.77,
+          "e": 33.947
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 33.947,
+          "e": 34.213
+        },
+        {
+          "word": "tried",
+          "spoken": "tried",
+          "s": 34.213,
+          "e": 34.656
+        },
+        {
+          "word": "dragging",
+          "spoken": "dragging",
+          "s": 34.656,
+          "e": 35.364
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 35.364,
+          "e": 35.541
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 35.541,
+          "e": 35.895
+        },
+        {
+          "word": "5 miles",
+          "spoken": "five miles",
+          "s": 35.895,
+          "e": 36.692
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 36.692,
+          "e": 36.87
+        },
+        {
+          "word": "you'd",
+          "spoken": "you'd",
+          "s": 36.87,
+          "e": 37.224
+        },
+        {
+          "word": "rip",
+          "spoken": "rip",
+          "s": 37.224,
+          "e": 37.489
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 37.489,
+          "e": 37.755
+        },
+        {
+          "word": "new",
+          "spoken": "new",
+          "s": 37.755,
+          "e": 38.021
+        },
+        {
+          "word": "subway",
+          "spoken": "subway",
+          "s": 38.021,
+          "e": 38.552
+        },
+        {
+          "word": "apart.",
+          "spoken": "apart.",
+          "s": 38.552,
+          "e": 38.995
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "So how do you get a [thirty foot|30-foot] monster out of the ground?",
+      "spoken": "So how do you get a thirty foot monster out of the ground?",
+      "s": 39.125,
+      "e": 43.1,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 39.125,
+          "e": 39.298
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 39.298,
+          "e": 39.557
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 39.557,
+          "e": 39.73
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 39.73,
+          "e": 39.989
+        },
+        {
+          "word": "get",
+          "spoken": "get",
+          "s": 39.989,
+          "e": 40.248
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 40.248,
+          "e": 40.421
+        },
+        {
+          "word": "30-foot",
+          "spoken": "thirty foot",
+          "s": 40.421,
+          "e": 41.285
+        },
+        {
+          "word": "monster",
+          "spoken": "monster",
+          "s": 41.285,
+          "e": 41.89
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 41.89,
+          "e": 42.149
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 42.149,
+          "e": 42.322
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 42.322,
+          "e": 42.582
+        },
+        {
+          "word": "ground?",
+          "spoken": "ground?",
+          "s": 42.582,
+          "e": 43.1
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Here's the twist — when there's no exit shaft, you don't.",
+      "spoken": "Here's the twist — when there's no exit shaft, you don't.",
+      "s": 43.23,
+      "e": 47.03,
+      "words": [
+        {
+          "word": "Here's",
+          "spoken": "Here's",
+          "s": 43.23,
+          "e": 43.672
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 43.672,
+          "e": 43.937
+        },
+        {
+          "word": "twist",
+          "spoken": "twist",
+          "s": 43.937,
+          "e": 44.379
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 44.379,
+          "e": 44.556
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 44.556,
+          "e": 44.909
+        },
+        {
+          "word": "there's",
+          "spoken": "there's",
+          "s": 44.909,
+          "e": 45.439
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 45.439,
+          "e": 45.616
+        },
+        {
+          "word": "exit",
+          "spoken": "exit",
+          "s": 45.616,
+          "e": 45.97
+        },
+        {
+          "word": "shaft,",
+          "spoken": "shaft,",
+          "s": 45.97,
+          "e": 46.411
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 46.411,
+          "e": 46.677
+        },
+        {
+          "word": "don't.",
+          "spoken": "don't.",
+          "s": 46.677,
+          "e": 47.03
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Crews with torches strip out salvageable motors, pumps, and wiring.",
+      "spoken": "Crews with torches strip out salvageable motors, pumps, and wiring.",
+      "s": 47.09,
+      "e": 52.215,
+      "words": [
+        {
+          "word": "Crews",
+          "spoken": "Crews",
+          "s": 47.09,
+          "e": 47.556
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 47.556,
+          "e": 47.929
+        },
+        {
+          "word": "torches",
+          "spoken": "torches",
+          "s": 47.929,
+          "e": 48.581
+        },
+        {
+          "word": "strip",
+          "spoken": "strip",
+          "s": 48.581,
+          "e": 49.047
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 49.047,
+          "e": 49.326
+        },
+        {
+          "word": "salvageable",
+          "spoken": "salvageable",
+          "s": 49.326,
+          "e": 50.351
+        },
+        {
+          "word": "motors,",
+          "spoken": "motors,",
+          "s": 50.351,
+          "e": 50.91
+        },
+        {
+          "word": "pumps,",
+          "spoken": "pumps,",
+          "s": 50.91,
+          "e": 51.376
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 51.376,
+          "e": 51.656
+        },
+        {
+          "word": "wiring.",
+          "spoken": "wiring.",
+          "s": 51.656,
+          "e": 52.215
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "They haul the guts out through the finished tunnel on rail cars.",
+      "spoken": "They haul the guts out through the finished tunnel on rail cars.",
+      "s": 52.275,
+      "e": 56.475,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 52.275,
+          "e": 52.598
+        },
+        {
+          "word": "haul",
+          "spoken": "haul",
+          "s": 52.598,
+          "e": 52.921
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 52.921,
+          "e": 53.163
+        },
+        {
+          "word": "guts",
+          "spoken": "guts",
+          "s": 53.163,
+          "e": 53.487
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 53.487,
+          "e": 53.729
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 53.729,
+          "e": 54.294
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 54.294,
+          "e": 54.537
+        },
+        {
+          "word": "finished",
+          "spoken": "finished",
+          "s": 54.537,
+          "e": 55.183
+        },
+        {
+          "word": "tunnel",
+          "spoken": "tunnel",
+          "s": 55.183,
+          "e": 55.667
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 55.667,
+          "e": 55.829
+        },
+        {
+          "word": "rail",
+          "spoken": "rail",
+          "s": 55.829,
+          "e": 56.152
+        },
+        {
+          "word": "cars.",
+          "spoken": "cars.",
+          "s": 56.152,
+          "e": 56.475
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Before stripping it, operators steer the drill slightly off-path into raw rock.",
+      "spoken": "Before stripping it, operators steer the drill slightly off-path into raw rock.",
+      "s": 56.535,
+      "e": 61.91,
+      "words": [
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 56.535,
+          "e": 57.031
+        },
+        {
+          "word": "stripping",
+          "spoken": "stripping",
+          "s": 57.031,
+          "e": 57.775
+        },
+        {
+          "word": "it,",
+          "spoken": "it,",
+          "s": 57.775,
+          "e": 57.941
+        },
+        {
+          "word": "operators",
+          "spoken": "operators",
+          "s": 57.941,
+          "e": 58.685
+        },
+        {
+          "word": "steer",
+          "spoken": "steer",
+          "s": 58.685,
+          "e": 59.098
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 59.098,
+          "e": 59.347
+        },
+        {
+          "word": "drill",
+          "spoken": "drill",
+          "s": 59.347,
+          "e": 59.76
+        },
+        {
+          "word": "slightly",
+          "spoken": "slightly",
+          "s": 59.76,
+          "e": 60.422
+        },
+        {
+          "word": "off-path",
+          "spoken": "off-path",
+          "s": 60.422,
+          "e": 61
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 61,
+          "e": 61.331
+        },
+        {
+          "word": "raw",
+          "spoken": "raw",
+          "s": 61.331,
+          "e": 61.579
+        },
+        {
+          "word": "rock.",
+          "spoken": "rock.",
+          "s": 61.579,
+          "e": 61.91
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "They pump it full of concrete and seal the wall shut.",
+      "spoken": "They pump it full of concrete and seal the wall shut.",
+      "s": 61.97,
+      "e": 65.82,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 61.97,
+          "e": 62.337
+        },
+        {
+          "word": "pump",
+          "spoken": "pump",
+          "s": 62.337,
+          "e": 62.703
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 62.703,
+          "e": 62.887
+        },
+        {
+          "word": "full",
+          "spoken": "full",
+          "s": 62.887,
+          "e": 63.253
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 63.253,
+          "e": 63.437
+        },
+        {
+          "word": "concrete",
+          "spoken": "concrete",
+          "s": 63.437,
+          "e": 64.17
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 64.17,
+          "e": 64.445
+        },
+        {
+          "word": "seal",
+          "spoken": "seal",
+          "s": 64.445,
+          "e": 64.812
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 64.812,
+          "e": 65.087
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 65.087,
+          "e": 65.453
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 65.453,
+          "e": 65.82
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Next time you ride the subway, you're rolling right past its grave.",
+      "spoken": "Next time you ride the subway, you're rolling right past its grave.",
+      "s": 65.88,
+      "e": 70.755,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 65.88,
+          "e": 66.248
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 66.248,
+          "e": 66.616
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 66.616,
+          "e": 66.892
+        },
+        {
+          "word": "ride",
+          "spoken": "ride",
+          "s": 66.892,
+          "e": 67.26
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 67.26,
+          "e": 67.536
+        },
+        {
+          "word": "subway,",
+          "spoken": "subway,",
+          "s": 67.536,
+          "e": 68.088
+        },
+        {
+          "word": "you're",
+          "spoken": "you're",
+          "s": 68.088,
+          "e": 68.547
+        },
+        {
+          "word": "rolling",
+          "spoken": "rolling",
+          "s": 68.547,
+          "e": 69.191
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 69.191,
+          "e": 69.651
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 69.651,
+          "e": 70.019
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 70.019,
+          "e": 70.295
+        },
+        {
+          "word": "grave.",
+          "spoken": "grave.",
+          "s": 70.295,
+          "e": 70.755
+        }
+      ]
+    }
+  ]
+}

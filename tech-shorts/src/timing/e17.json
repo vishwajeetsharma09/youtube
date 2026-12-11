@@ -1,0 +1,929 @@
+{
+  "episode": "e17",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 61.08,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture this tiny glass bead snapping under a lead bullet — until the bullet explodes on impact instead.",
+      "spoken": "You picture this tiny glass bead snapping under a lead bullet — until the bullet explodes on impact instead.",
+      "s": 0,
+      "e": 7.625,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.251
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.251,
+          "e": 0.838
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 0.838,
+          "e": 1.173
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 1.173,
+          "e": 1.508
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 1.508,
+          "e": 1.927
+        },
+        {
+          "word": "bead",
+          "spoken": "bead",
+          "s": 1.927,
+          "e": 2.262
+        },
+        {
+          "word": "snapping",
+          "spoken": "snapping",
+          "s": 2.262,
+          "e": 2.933
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 2.933,
+          "e": 3.352
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 3.352,
+          "e": 3.519
+        },
+        {
+          "word": "lead",
+          "spoken": "lead",
+          "s": 3.519,
+          "e": 3.854
+        },
+        {
+          "word": "bullet",
+          "spoken": "bullet",
+          "s": 3.854,
+          "e": 4.357
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 4.357,
+          "e": 4.525
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 4.525,
+          "e": 4.944
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 4.944,
+          "e": 5.195
+        },
+        {
+          "word": "bullet",
+          "spoken": "bullet",
+          "s": 5.195,
+          "e": 5.698
+        },
+        {
+          "word": "explodes",
+          "spoken": "explodes",
+          "s": 5.698,
+          "e": 6.368
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 6.368,
+          "e": 6.536
+        },
+        {
+          "word": "impact",
+          "spoken": "impact",
+          "s": 6.536,
+          "e": 7.038
+        },
+        {
+          "word": "instead.",
+          "spoken": "instead.",
+          "s": 7.038,
+          "e": 7.625
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Yet pinch its hair-thin tail with two fingers, and the entire teardrop detonates into powder.",
+      "spoken": "Yet pinch its hair-thin tail with two fingers, and the entire teardrop detonates into powder.",
+      "s": 7.685,
+      "e": 14.285,
+      "words": [
+        {
+          "word": "Yet",
+          "spoken": "Yet",
+          "s": 7.685,
+          "e": 7.946
+        },
+        {
+          "word": "pinch",
+          "spoken": "pinch",
+          "s": 7.946,
+          "e": 8.38
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 8.38,
+          "e": 8.64
+        },
+        {
+          "word": "hair-thin",
+          "spoken": "hair-thin",
+          "s": 8.64,
+          "e": 9.335
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 9.335,
+          "e": 9.682
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 9.682,
+          "e": 10.03
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 10.03,
+          "e": 10.29
+        },
+        {
+          "word": "fingers,",
+          "spoken": "fingers,",
+          "s": 10.29,
+          "e": 10.898
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 10.898,
+          "e": 11.159
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.159,
+          "e": 11.419
+        },
+        {
+          "word": "entire",
+          "spoken": "entire",
+          "s": 11.419,
+          "e": 11.94
+        },
+        {
+          "word": "teardrop",
+          "spoken": "teardrop",
+          "s": 11.94,
+          "e": 12.635
+        },
+        {
+          "word": "detonates",
+          "spoken": "detonates",
+          "s": 12.635,
+          "e": 13.417
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 13.417,
+          "e": 13.764
+        },
+        {
+          "word": "powder.",
+          "spoken": "powder.",
+          "s": 13.764,
+          "e": 14.285
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Molten glass drips straight into freezing water at over 1,000 degrees.",
+      "spoken": "Molten glass drips straight into freezing water at over 1,000 degrees.",
+      "s": 14.345,
+      "e": 19.845,
+      "words": [
+        {
+          "word": "Molten",
+          "spoken": "Molten",
+          "s": 14.345,
+          "e": 14.914
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 14.914,
+          "e": 15.388
+        },
+        {
+          "word": "drips",
+          "spoken": "drips",
+          "s": 15.388,
+          "e": 15.862
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 15.862,
+          "e": 16.621
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 16.621,
+          "e": 17
+        },
+        {
+          "word": "freezing",
+          "spoken": "freezing",
+          "s": 17,
+          "e": 17.759
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 17.759,
+          "e": 18.233
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 18.233,
+          "e": 18.423
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 18.423,
+          "e": 18.802
+        },
+        {
+          "word": "1,000",
+          "spoken": "1,000",
+          "s": 18.802,
+          "e": 19.181
+        },
+        {
+          "word": "degrees.",
+          "spoken": "degrees.",
+          "s": 19.181,
+          "e": 19.845
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "The outside freezes instantly, locking into a rigid, compressed shell.",
+      "spoken": "The outside freezes instantly, locking into a rigid, compressed shell.",
+      "s": 19.905,
+      "e": 25.105,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 19.905,
+          "e": 20.169
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 20.169,
+          "e": 20.786
+        },
+        {
+          "word": "freezes",
+          "spoken": "freezes",
+          "s": 20.786,
+          "e": 21.403
+        },
+        {
+          "word": "instantly,",
+          "spoken": "instantly,",
+          "s": 21.403,
+          "e": 22.197
+        },
+        {
+          "word": "locking",
+          "spoken": "locking",
+          "s": 22.197,
+          "e": 22.813
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 22.813,
+          "e": 23.166
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 23.166,
+          "e": 23.342
+        },
+        {
+          "word": "rigid,",
+          "spoken": "rigid,",
+          "s": 23.342,
+          "e": 23.783
+        },
+        {
+          "word": "compressed",
+          "spoken": "compressed",
+          "s": 23.783,
+          "e": 24.664
+        },
+        {
+          "word": "shell.",
+          "spoken": "shell.",
+          "s": 24.664,
+          "e": 25.105
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Meanwhile, the red-hot core cools slowly and shrinks, pulling inward against that frozen armor.",
+      "spoken": "Meanwhile, the red-hot core cools slowly and shrinks, pulling inward against that frozen armor.",
+      "s": 25.165,
+      "e": 31.915,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "spoken": "Meanwhile,",
+          "s": 25.165,
+          "e": 25.944
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 25.944,
+          "e": 26.203
+        },
+        {
+          "word": "red-hot",
+          "spoken": "red-hot",
+          "s": 26.203,
+          "e": 26.723
+        },
+        {
+          "word": "core",
+          "spoken": "core",
+          "s": 26.723,
+          "e": 27.069
+        },
+        {
+          "word": "cools",
+          "spoken": "cools",
+          "s": 27.069,
+          "e": 27.502
+        },
+        {
+          "word": "slowly",
+          "spoken": "slowly",
+          "s": 27.502,
+          "e": 28.021
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 28.021,
+          "e": 28.28
+        },
+        {
+          "word": "shrinks,",
+          "spoken": "shrinks,",
+          "s": 28.28,
+          "e": 28.886
+        },
+        {
+          "word": "pulling",
+          "spoken": "pulling",
+          "s": 28.886,
+          "e": 29.492
+        },
+        {
+          "word": "inward",
+          "spoken": "inward",
+          "s": 29.492,
+          "e": 30.011
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 30.011,
+          "e": 30.617
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 30.617,
+          "e": 30.963
+        },
+        {
+          "word": "frozen",
+          "spoken": "frozen",
+          "s": 30.963,
+          "e": 31.482
+        },
+        {
+          "word": "armor.",
+          "spoken": "armor.",
+          "s": 31.482,
+          "e": 31.915
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Two opposite forces get trapped inside one piece: an outer shield squeezed tight, and a stretched core ready to snap.",
+      "spoken": "Two opposite forces get trapped inside one piece: an outer shield squeezed tight, and a stretched core ready to snap.",
+      "s": 31.975,
+      "e": 40.2,
+      "words": [
+        {
+          "word": "Two",
+          "spoken": "Two",
+          "s": 31.975,
+          "e": 32.232
+        },
+        {
+          "word": "opposite",
+          "spoken": "opposite",
+          "s": 32.232,
+          "e": 32.917
+        },
+        {
+          "word": "forces",
+          "spoken": "forces",
+          "s": 32.917,
+          "e": 33.432
+        },
+        {
+          "word": "get",
+          "spoken": "get",
+          "s": 33.432,
+          "e": 33.689
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 33.689,
+          "e": 34.288
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 34.288,
+          "e": 34.802
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 34.802,
+          "e": 35.059
+        },
+        {
+          "word": "piece:",
+          "spoken": "piece:",
+          "s": 35.059,
+          "e": 35.488
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 35.488,
+          "e": 35.659
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 35.659,
+          "e": 36.087
+        },
+        {
+          "word": "shield",
+          "spoken": "shield",
+          "s": 36.087,
+          "e": 36.602
+        },
+        {
+          "word": "squeezed",
+          "spoken": "squeezed",
+          "s": 36.602,
+          "e": 37.287
+        },
+        {
+          "word": "tight,",
+          "spoken": "tight,",
+          "s": 37.287,
+          "e": 37.715
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 37.715,
+          "e": 37.972
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 37.972,
+          "e": 38.144
+        },
+        {
+          "word": "stretched",
+          "spoken": "stretched",
+          "s": 38.144,
+          "e": 38.915
+        },
+        {
+          "word": "core",
+          "spoken": "core",
+          "s": 38.915,
+          "e": 39.258
+        },
+        {
+          "word": "ready",
+          "spoken": "ready",
+          "s": 39.258,
+          "e": 39.686
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 39.686,
+          "e": 39.857
+        },
+        {
+          "word": "snap.",
+          "spoken": "snap.",
+          "s": 39.857,
+          "e": 40.2
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "When a bullet slams the thick head, that outer compression absorbs the shock and crushes the lead.",
+      "spoken": "When a bullet slams the thick head, that outer compression absorbs the shock and crushes the lead.",
+      "s": 40.26,
+      "e": 46.735,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 40.26,
+          "e": 40.58
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 40.58,
+          "e": 40.74
+        },
+        {
+          "word": "bullet",
+          "spoken": "bullet",
+          "s": 40.74,
+          "e": 41.219
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 41.219,
+          "e": 41.619
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 41.619,
+          "e": 41.859
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 41.859,
+          "e": 42.258
+        },
+        {
+          "word": "head,",
+          "spoken": "head,",
+          "s": 42.258,
+          "e": 42.578
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 42.578,
+          "e": 42.898
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 42.898,
+          "e": 43.298
+        },
+        {
+          "word": "compression",
+          "spoken": "compression",
+          "s": 43.298,
+          "e": 44.177
+        },
+        {
+          "word": "absorbs",
+          "spoken": "absorbs",
+          "s": 44.177,
+          "e": 44.737
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 44.737,
+          "e": 44.976
+        },
+        {
+          "word": "shock",
+          "spoken": "shock",
+          "s": 44.976,
+          "e": 45.376
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 45.376,
+          "e": 45.616
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 45.616,
+          "e": 46.175
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 46.175,
+          "e": 46.415
+        },
+        {
+          "word": "lead.",
+          "spoken": "lead.",
+          "s": 46.415,
+          "e": 46.735
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Nick the thin tail, and a crack races through the stretched core at over 1,400 meters per second.",
+      "spoken": "Nick the thin tail, and a crack races through the stretched core at over 1,400 meters per second.",
+      "s": 46.795,
+      "e": 54.32,
+      "words": [
+        {
+          "word": "Nick",
+          "spoken": "Nick",
+          "s": 46.795,
+          "e": 47.181
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 47.181,
+          "e": 47.47
+        },
+        {
+          "word": "thin",
+          "spoken": "thin",
+          "s": 47.47,
+          "e": 47.856
+        },
+        {
+          "word": "tail,",
+          "spoken": "tail,",
+          "s": 47.856,
+          "e": 48.242
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 48.242,
+          "e": 48.532
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 48.532,
+          "e": 48.724
+        },
+        {
+          "word": "crack",
+          "spoken": "crack",
+          "s": 48.724,
+          "e": 49.207
+        },
+        {
+          "word": "races",
+          "spoken": "races",
+          "s": 49.207,
+          "e": 49.689
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 49.689,
+          "e": 50.365
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 50.365,
+          "e": 50.654
+        },
+        {
+          "word": "stretched",
+          "spoken": "stretched",
+          "s": 50.654,
+          "e": 51.522
+        },
+        {
+          "word": "core",
+          "spoken": "core",
+          "s": 51.522,
+          "e": 51.908
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 51.908,
+          "e": 52.101
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 52.101,
+          "e": 52.487
+        },
+        {
+          "word": "1,400",
+          "spoken": "1,400",
+          "s": 52.487,
+          "e": 52.873
+        },
+        {
+          "word": "meters",
+          "spoken": "meters",
+          "s": 52.873,
+          "e": 53.452
+        },
+        {
+          "word": "per",
+          "spoken": "per",
+          "s": 53.452,
+          "e": 53.741
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 53.741,
+          "e": 54.32
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "The trapped energy rips the drop apart from the inside out, turning bulletproof glass into dust.",
+      "spoken": "The trapped energy rips the drop apart from the inside out, turning bulletproof glass into dust.",
+      "s": 54.38,
+      "e": 61.08,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 54.38,
+          "e": 54.634
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 54.634,
+          "e": 55.228
+        },
+        {
+          "word": "energy",
+          "spoken": "energy",
+          "s": 55.228,
+          "e": 55.737
+        },
+        {
+          "word": "rips",
+          "spoken": "rips",
+          "s": 55.737,
+          "e": 56.076
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 56.076,
+          "e": 56.331
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 56.331,
+          "e": 56.67
+        },
+        {
+          "word": "apart",
+          "spoken": "apart",
+          "s": 56.67,
+          "e": 57.094
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 57.094,
+          "e": 57.433
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 57.433,
+          "e": 57.688
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 57.688,
+          "e": 58.196
+        },
+        {
+          "word": "out,",
+          "spoken": "out,",
+          "s": 58.196,
+          "e": 58.451
+        },
+        {
+          "word": "turning",
+          "spoken": "turning",
+          "s": 58.451,
+          "e": 59.045
+        },
+        {
+          "word": "bulletproof",
+          "spoken": "bulletproof",
+          "s": 59.045,
+          "e": 59.977
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 59.977,
+          "e": 60.402
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 60.402,
+          "e": 60.741
+        },
+        {
+          "word": "dust.",
+          "spoken": "dust.",
+          "s": 60.741,
+          "e": 61.08
+        }
+      ]
+    }
+  ]
+}

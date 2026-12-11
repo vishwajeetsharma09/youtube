@@ -1,0 +1,1133 @@
+{
+  "episode": "e11",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 72.5,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture space as a perfect vacuum. Then this satellite takes a breath.",
+      "spoken": "You picture space as a perfect vacuum. Then this satellite takes a breath.",
+      "s": 0,
+      "e": 5.25,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.254
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.254,
+          "e": 0.847
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 0.847,
+          "e": 1.27
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 1.27,
+          "e": 1.44
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.44,
+          "e": 1.609
+        },
+        {
+          "word": "perfect",
+          "spoken": "perfect",
+          "s": 1.609,
+          "e": 2.202
+        },
+        {
+          "word": "vacuum.",
+          "spoken": "vacuum.",
+          "s": 2.202,
+          "e": 2.71
+        },
+        {
+          "word": "Then",
+          "spoken": "Then",
+          "s": 2.71,
+          "e": 3.048
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 3.048,
+          "e": 3.387
+        },
+        {
+          "word": "satellite",
+          "spoken": "satellite",
+          "s": 3.387,
+          "e": 4.149
+        },
+        {
+          "word": "takes",
+          "spoken": "takes",
+          "s": 4.149,
+          "e": 4.573
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 4.573,
+          "e": 4.742
+        },
+        {
+          "word": "breath.",
+          "spoken": "breath.",
+          "s": 4.742,
+          "e": 5.25
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Park it next to a jet engine, and its funnel-shaped mouth looks almost identical.",
+      "spoken": "Park it next to a jet engine, and its funnel-shaped mouth looks almost identical.",
+      "s": 5.31,
+      "e": 11.135,
+      "words": [
+        {
+          "word": "Park",
+          "spoken": "Park",
+          "s": 5.31,
+          "e": 5.663
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 5.663,
+          "e": 5.84
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 5.84,
+          "e": 6.193
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 6.193,
+          "e": 6.369
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 6.369,
+          "e": 6.546
+        },
+        {
+          "word": "jet",
+          "spoken": "jet",
+          "s": 6.546,
+          "e": 6.81
+        },
+        {
+          "word": "engine,",
+          "spoken": "engine,",
+          "s": 6.81,
+          "e": 7.34
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 7.34,
+          "e": 7.605
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 7.605,
+          "e": 7.869
+        },
+        {
+          "word": "funnel-shaped",
+          "spoken": "funnel-shaped",
+          "s": 7.869,
+          "e": 8.929
+        },
+        {
+          "word": "mouth",
+          "spoken": "mouth",
+          "s": 8.929,
+          "e": 9.37
+        },
+        {
+          "word": "looks",
+          "spoken": "looks",
+          "s": 9.37,
+          "e": 9.811
+        },
+        {
+          "word": "almost",
+          "spoken": "almost",
+          "s": 9.811,
+          "e": 10.341
+        },
+        {
+          "word": "identical.",
+          "spoken": "identical.",
+          "s": 10.341,
+          "e": 11.135
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Now zoom inside: stray nitrogen and oxygen molecules come rattling down that funnel.",
+      "spoken": "Now zoom inside: stray nitrogen and oxygen molecules come rattling down that funnel.",
+      "s": 11.195,
+      "e": 18.145,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 11.195,
+          "e": 11.493
+        },
+        {
+          "word": "zoom",
+          "spoken": "zoom",
+          "s": 11.493,
+          "e": 11.89
+        },
+        {
+          "word": "inside:",
+          "spoken": "inside:",
+          "s": 11.89,
+          "e": 12.486
+        },
+        {
+          "word": "stray",
+          "spoken": "stray",
+          "s": 12.486,
+          "e": 12.982
+        },
+        {
+          "word": "nitrogen",
+          "spoken": "nitrogen",
+          "s": 12.982,
+          "e": 13.776
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 13.776,
+          "e": 14.074
+        },
+        {
+          "word": "oxygen",
+          "spoken": "oxygen",
+          "s": 14.074,
+          "e": 14.67
+        },
+        {
+          "word": "molecules",
+          "spoken": "molecules",
+          "s": 14.67,
+          "e": 15.564
+        },
+        {
+          "word": "come",
+          "spoken": "come",
+          "s": 15.564,
+          "e": 15.961
+        },
+        {
+          "word": "rattling",
+          "spoken": "rattling",
+          "s": 15.961,
+          "e": 16.755
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 16.755,
+          "e": 17.152
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 17.152,
+          "e": 17.549
+        },
+        {
+          "word": "funnel.",
+          "spoken": "funnel.",
+          "s": 17.549,
+          "e": 18.145
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "An electric charge rips electrons off them, turning the trapped air into glowing plasma.",
+      "spoken": "An electric charge rips electrons off them, turning the trapped air into glowing plasma.",
+      "s": 18.205,
+      "e": 24.505,
+      "words": [
+        {
+          "word": "An",
+          "spoken": "An",
+          "s": 18.205,
+          "e": 18.378
+        },
+        {
+          "word": "electric",
+          "spoken": "electric",
+          "s": 18.378,
+          "e": 19.068
+        },
+        {
+          "word": "charge",
+          "spoken": "charge",
+          "s": 19.068,
+          "e": 19.586
+        },
+        {
+          "word": "rips",
+          "spoken": "rips",
+          "s": 19.586,
+          "e": 19.931
+        },
+        {
+          "word": "electrons",
+          "spoken": "electrons",
+          "s": 19.931,
+          "e": 20.708
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 20.708,
+          "e": 20.967
+        },
+        {
+          "word": "them,",
+          "spoken": "them,",
+          "s": 20.967,
+          "e": 21.312
+        },
+        {
+          "word": "turning",
+          "spoken": "turning",
+          "s": 21.312,
+          "e": 21.916
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 21.916,
+          "e": 22.175
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 22.175,
+          "e": 22.779
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 22.779,
+          "e": 23.038
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 23.038,
+          "e": 23.383
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 23.383,
+          "e": 23.987
+        },
+        {
+          "word": "plasma.",
+          "spoken": "plasma.",
+          "s": 23.987,
+          "e": 24.505
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Then an electric field flings those charged atoms out the back.",
+      "spoken": "Then an electric field flings those charged atoms out the back.",
+      "s": 24.565,
+      "e": 29.015,
+      "words": [
+        {
+          "word": "Then",
+          "spoken": "Then",
+          "s": 24.565,
+          "e": 24.907
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 24.907,
+          "e": 25.078
+        },
+        {
+          "word": "electric",
+          "spoken": "electric",
+          "s": 25.078,
+          "e": 25.763
+        },
+        {
+          "word": "field",
+          "spoken": "field",
+          "s": 25.763,
+          "e": 26.191
+        },
+        {
+          "word": "flings",
+          "spoken": "flings",
+          "s": 26.191,
+          "e": 26.704
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 26.704,
+          "e": 27.132
+        },
+        {
+          "word": "charged",
+          "spoken": "charged",
+          "s": 27.132,
+          "e": 27.731
+        },
+        {
+          "word": "atoms",
+          "spoken": "atoms",
+          "s": 27.731,
+          "e": 28.159
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 28.159,
+          "e": 28.416
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 28.416,
+          "e": 28.673
+        },
+        {
+          "word": "back.",
+          "spoken": "back.",
+          "s": 28.673,
+          "e": 29.015
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Push. A tiny shove, with no fuel tank.",
+      "spoken": "Push. A tiny shove, with no fuel tank.",
+      "s": 29.075,
+      "e": 32.45,
+      "words": [
+        {
+          "word": "Push.",
+          "spoken": "Push.",
+          "s": 29.075,
+          "e": 29.541
+        },
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 29.541,
+          "e": 29.773
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 29.773,
+          "e": 30.239
+        },
+        {
+          "word": "shove,",
+          "spoken": "shove,",
+          "s": 30.239,
+          "e": 30.821
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 30.821,
+          "e": 31.286
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 31.286,
+          "e": 31.519
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 31.519,
+          "e": 31.984
+        },
+        {
+          "word": "tank.",
+          "spoken": "tank.",
+          "s": 31.984,
+          "e": 32.45
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Except there is one massive problem.",
+      "spoken": "Except there is one massive problem.",
+      "s": 32.51,
+      "e": 35.535,
+      "words": [
+        {
+          "word": "Except",
+          "spoken": "Except",
+          "s": 32.51,
+          "e": 33.115
+        },
+        {
+          "word": "there",
+          "spoken": "there",
+          "s": 33.115,
+          "e": 33.619
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 33.619,
+          "e": 33.821
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 33.821,
+          "e": 34.123
+        },
+        {
+          "word": "massive",
+          "spoken": "massive",
+          "s": 34.123,
+          "e": 34.829
+        },
+        {
+          "word": "problem.",
+          "spoken": "problem.",
+          "s": 34.829,
+          "e": 35.535
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "At [two hundred kilometers|200 km], the air is roughly [five billion|5 billion] times thinner than at sea level.",
+      "spoken": "At two hundred kilometers, the air is roughly five billion times thinner than at sea level.",
+      "s": 35.595,
+      "e": 41.895,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 35.595,
+          "e": 35.761
+        },
+        {
+          "word": "200 km",
+          "spoken": "two hundred kilometers",
+          "s": 35.761,
+          "e": 37.419
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 37.419,
+          "e": 37.584
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 37.584,
+          "e": 37.833
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 37.833,
+          "e": 38.082
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 38.082,
+          "e": 38.248
+        },
+        {
+          "word": "roughly",
+          "spoken": "roughly",
+          "s": 38.248,
+          "e": 38.828
+        },
+        {
+          "word": "5 billion",
+          "spoken": "five billion",
+          "s": 38.828,
+          "e": 39.74
+        },
+        {
+          "word": "times",
+          "spoken": "times",
+          "s": 39.74,
+          "e": 40.154
+        },
+        {
+          "word": "thinner",
+          "spoken": "thinner",
+          "s": 40.154,
+          "e": 40.734
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 40.734,
+          "e": 41.066
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 41.066,
+          "e": 41.232
+        },
+        {
+          "word": "sea",
+          "spoken": "sea",
+          "s": 41.232,
+          "e": 41.481
+        },
+        {
+          "word": "level.",
+          "spoken": "level.",
+          "s": 41.481,
+          "e": 41.895
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "But you're slamming through it at nearly [eight kilometers|8 km] every second.",
+      "spoken": "But you're slamming through it at nearly eight kilometers every second.",
+      "s": 42.025,
+      "e": 46.7,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 42.025,
+          "e": 42.263
+        },
+        {
+          "word": "you're",
+          "spoken": "you're",
+          "s": 42.263,
+          "e": 42.659
+        },
+        {
+          "word": "slamming",
+          "spoken": "slamming",
+          "s": 42.659,
+          "e": 43.293
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 43.293,
+          "e": 43.847
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 43.847,
+          "e": 44.006
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 44.006,
+          "e": 44.164
+        },
+        {
+          "word": "nearly",
+          "spoken": "nearly",
+          "s": 44.164,
+          "e": 44.64
+        },
+        {
+          "word": "8 km",
+          "spoken": "eight kilometers",
+          "s": 44.64,
+          "e": 45.828
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 45.828,
+          "e": 46.225
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 46.225,
+          "e": 46.7
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Every molecule smacks your front face and bleeds off a little speed.",
+      "spoken": "Every molecule smacks your front face and bleeds off a little speed.",
+      "s": 46.76,
+      "e": 51.785,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 46.76,
+          "e": 47.201
+        },
+        {
+          "word": "molecule",
+          "spoken": "molecule",
+          "s": 47.201,
+          "e": 47.906
+        },
+        {
+          "word": "smacks",
+          "spoken": "smacks",
+          "s": 47.906,
+          "e": 48.435
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 48.435,
+          "e": 48.788
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 48.788,
+          "e": 49.228
+        },
+        {
+          "word": "face",
+          "spoken": "face",
+          "s": 49.228,
+          "e": 49.581
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 49.581,
+          "e": 49.846
+        },
+        {
+          "word": "bleeds",
+          "spoken": "bleeds",
+          "s": 49.846,
+          "e": 50.374
+        },
+        {
+          "word": "off",
+          "spoken": "off",
+          "s": 50.374,
+          "e": 50.639
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 50.639,
+          "e": 50.815
+        },
+        {
+          "word": "little",
+          "spoken": "little",
+          "s": 50.815,
+          "e": 51.344
+        },
+        {
+          "word": "speed.",
+          "spoken": "speed.",
+          "s": 51.344,
+          "e": 51.785
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "A normal satellite down here sinks, then burns up within days or weeks.",
+      "spoken": "A normal satellite down here sinks, then burns up within days or weeks.",
+      "s": 51.845,
+      "e": 57.295,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 51.845,
+          "e": 52.033
+        },
+        {
+          "word": "normal",
+          "spoken": "normal",
+          "s": 52.033,
+          "e": 52.597
+        },
+        {
+          "word": "satellite",
+          "spoken": "satellite",
+          "s": 52.597,
+          "e": 53.442
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 53.442,
+          "e": 53.818
+        },
+        {
+          "word": "here",
+          "spoken": "here",
+          "s": 53.818,
+          "e": 54.194
+        },
+        {
+          "word": "sinks,",
+          "spoken": "sinks,",
+          "s": 54.194,
+          "e": 54.664
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 54.664,
+          "e": 55.04
+        },
+        {
+          "word": "burns",
+          "spoken": "burns",
+          "s": 55.04,
+          "e": 55.51
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 55.51,
+          "e": 55.698
+        },
+        {
+          "word": "within",
+          "spoken": "within",
+          "s": 55.698,
+          "e": 56.261
+        },
+        {
+          "word": "days",
+          "spoken": "days",
+          "s": 56.261,
+          "e": 56.637
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 56.637,
+          "e": 56.825
+        },
+        {
+          "word": "weeks.",
+          "spoken": "weeks.",
+          "s": 56.825,
+          "e": 57.295
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "But here's the twist.",
+      "spoken": "But here's the twist.",
+      "s": 57.425,
+      "e": 59.35,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 57.425,
+          "e": 57.786
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 57.786,
+          "e": 58.387
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 58.387,
+          "e": 58.748
+        },
+        {
+          "word": "twist.",
+          "spoken": "twist.",
+          "s": 58.748,
+          "e": 59.35
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "The same air dragging you down is the only fuel you need.",
+      "spoken": "The same air dragging you down is the only fuel you need.",
+      "s": 59.41,
+      "e": 63.81,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 59.41,
+          "e": 59.703
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 59.703,
+          "e": 60.094
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 60.094,
+          "e": 60.388
+        },
+        {
+          "word": "dragging",
+          "spoken": "dragging",
+          "s": 60.388,
+          "e": 61.17
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 61.17,
+          "e": 61.463
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 61.463,
+          "e": 61.854
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 61.854,
+          "e": 62.05
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 62.05,
+          "e": 62.343
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 62.343,
+          "e": 62.734
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 62.734,
+          "e": 63.126
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 63.126,
+          "e": 63.419
+        },
+        {
+          "word": "need.",
+          "spoken": "need.",
+          "s": 63.419,
+          "e": 63.81
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "So the engine has to swallow enough air to out-push its own drag.",
+      "spoken": "So the engine has to swallow enough air to out-push its own drag.",
+      "s": 63.94,
+      "e": 68.515,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 63.94,
+          "e": 64.119
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 64.119,
+          "e": 64.389
+        },
+        {
+          "word": "engine",
+          "spoken": "engine",
+          "s": 64.389,
+          "e": 64.927
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 64.927,
+          "e": 65.196
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 65.196,
+          "e": 65.375
+        },
+        {
+          "word": "swallow",
+          "spoken": "swallow",
+          "s": 65.375,
+          "e": 66.003
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 66.003,
+          "e": 66.541
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 66.541,
+          "e": 66.811
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 66.811,
+          "e": 66.99
+        },
+        {
+          "word": "out-push",
+          "spoken": "out-push",
+          "s": 66.99,
+          "e": 67.618
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 67.618,
+          "e": 67.887
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 67.887,
+          "e": 68.156
+        },
+        {
+          "word": "drag.",
+          "spoken": "drag.",
+          "s": 68.156,
+          "e": 68.515
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Space was never empty. You just needed lungs.",
+      "spoken": "Space was never empty. You just needed lungs.",
+      "s": 68.575,
+      "e": 72.5,
+      "words": [
+        {
+          "word": "Space",
+          "spoken": "Space",
+          "s": 68.575,
+          "e": 69.12
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 69.12,
+          "e": 69.447
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 69.447,
+          "e": 69.992
+        },
+        {
+          "word": "empty.",
+          "spoken": "empty.",
+          "s": 69.992,
+          "e": 70.537
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 70.537,
+          "e": 70.865
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 70.865,
+          "e": 71.301
+        },
+        {
+          "word": "needed",
+          "spoken": "needed",
+          "s": 71.301,
+          "e": 71.955
+        },
+        {
+          "word": "lungs.",
+          "spoken": "lungs.",
+          "s": 71.955,
+          "e": 72.5
+        }
+      ]
+    }
+  ]
+}

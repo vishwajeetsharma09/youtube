@@ -1,0 +1,737 @@
+{
+  "episode": "e20",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 49.45,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This orbital rocket can't leave the pad without drowning—yet fire isn't what shatters it.",
+      "spoken": "This orbital rocket can't leave the pad without drowning—yet fire isn't what shatters it.",
+      "s": 0,
+      "e": 6.175,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.343
+        },
+        {
+          "word": "orbital",
+          "spoken": "orbital",
+          "s": 0.343,
+          "e": 0.943
+        },
+        {
+          "word": "rocket",
+          "spoken": "rocket",
+          "s": 0.943,
+          "e": 1.458
+        },
+        {
+          "word": "can't",
+          "spoken": "can't",
+          "s": 1.458,
+          "e": 1.801
+        },
+        {
+          "word": "leave",
+          "spoken": "leave",
+          "s": 1.801,
+          "e": 2.23
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 2.23,
+          "e": 2.487
+        },
+        {
+          "word": "pad",
+          "spoken": "pad",
+          "s": 2.487,
+          "e": 2.744
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 2.744,
+          "e": 3.345
+        },
+        {
+          "word": "drowning—yet",
+          "spoken": "drowning—yet",
+          "s": 3.345,
+          "e": 4.288
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 4.288,
+          "e": 4.631
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 4.631,
+          "e": 4.974
+        },
+        {
+          "word": "what",
+          "spoken": "what",
+          "s": 4.974,
+          "e": 5.317
+        },
+        {
+          "word": "shatters",
+          "spoken": "shatters",
+          "s": 5.317,
+          "e": 6.003
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 6.003,
+          "e": 6.175
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Before ignition, [three hundred thousand gallons|300,000 gal] of water erupt across the concrete.",
+      "spoken": "Before ignition, three hundred thousand gallons of water erupt across the concrete.",
+      "s": 6.235,
+      "e": 12.26,
+      "words": [
+        {
+          "word": "Before",
+          "spoken": "Before",
+          "s": 6.235,
+          "e": 6.751
+        },
+        {
+          "word": "ignition,",
+          "spoken": "ignition,",
+          "s": 6.751,
+          "e": 7.44
+        },
+        {
+          "word": "300,000 gal",
+          "spoken": "three hundred thousand gallons",
+          "s": 7.44,
+          "e": 9.764
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 9.764,
+          "e": 9.936
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 9.936,
+          "e": 10.366
+        },
+        {
+          "word": "erupt",
+          "spoken": "erupt",
+          "s": 10.366,
+          "e": 10.797
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 10.797,
+          "e": 11.313
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.313,
+          "e": 11.571
+        },
+        {
+          "word": "concrete.",
+          "spoken": "concrete.",
+          "s": 11.571,
+          "e": 12.26
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Peel under the boosters and you see why: exhaust blasts at [two hundred decibels|200 dB].",
+      "spoken": "Peel under the boosters and you see why: exhaust blasts at two hundred decibels.",
+      "s": 12.32,
+      "e": 18.22,
+      "words": [
+        {
+          "word": "Peel",
+          "spoken": "Peel",
+          "s": 12.32,
+          "e": 12.672
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 12.672,
+          "e": 13.113
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 13.113,
+          "e": 13.377
+        },
+        {
+          "word": "boosters",
+          "spoken": "boosters",
+          "s": 13.377,
+          "e": 14.081
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 14.081,
+          "e": 14.345
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 14.345,
+          "e": 14.61
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 14.61,
+          "e": 14.874
+        },
+        {
+          "word": "why:",
+          "spoken": "why:",
+          "s": 14.874,
+          "e": 15.138
+        },
+        {
+          "word": "exhaust",
+          "spoken": "exhaust",
+          "s": 15.138,
+          "e": 15.754
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 15.754,
+          "e": 16.283
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 16.283,
+          "e": 16.459
+        },
+        {
+          "word": "200 dB",
+          "spoken": "two hundred decibels",
+          "s": 16.459,
+          "e": 18.044
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 18.044,
+          "e": 18.22
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "On dry concrete, those shockwaves bounce straight back into the rocket hull.",
+      "spoken": "On dry concrete, those shockwaves bounce straight back into the rocket hull.",
+      "s": 18.28,
+      "e": 23.555,
+      "words": [
+        {
+          "word": "On",
+          "spoken": "On",
+          "s": 18.28,
+          "e": 18.447
+        },
+        {
+          "word": "dry",
+          "spoken": "dry",
+          "s": 18.447,
+          "e": 18.699
+        },
+        {
+          "word": "concrete,",
+          "spoken": "concrete,",
+          "s": 18.699,
+          "e": 19.368
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 19.368,
+          "e": 19.787
+        },
+        {
+          "word": "shockwaves",
+          "spoken": "shockwaves",
+          "s": 19.787,
+          "e": 20.624
+        },
+        {
+          "word": "bounce",
+          "spoken": "bounce",
+          "s": 20.624,
+          "e": 21.127
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 21.127,
+          "e": 21.797
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 21.797,
+          "e": 22.132
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 22.132,
+          "e": 22.467
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 22.467,
+          "e": 22.718
+        },
+        {
+          "word": "rocket",
+          "spoken": "rocket",
+          "s": 22.718,
+          "e": 23.22
+        },
+        {
+          "word": "hull.",
+          "spoken": "hull.",
+          "s": 23.22,
+          "e": 23.555
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "That reflected roar hits hard enough to rip metal and crush satellites.",
+      "spoken": "That reflected roar hits hard enough to rip metal and crush satellites.",
+      "s": 23.615,
+      "e": 28.265,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 23.615,
+          "e": 23.93
+        },
+        {
+          "word": "reflected",
+          "spoken": "reflected",
+          "s": 23.93,
+          "e": 24.64
+        },
+        {
+          "word": "roar",
+          "spoken": "roar",
+          "s": 24.64,
+          "e": 24.955
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 24.955,
+          "e": 25.27
+        },
+        {
+          "word": "hard",
+          "spoken": "hard",
+          "s": 25.27,
+          "e": 25.585
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 25.585,
+          "e": 26.058
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 26.058,
+          "e": 26.216
+        },
+        {
+          "word": "rip",
+          "spoken": "rip",
+          "s": 26.216,
+          "e": 26.452
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 26.452,
+          "e": 26.846
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 26.846,
+          "e": 27.083
+        },
+        {
+          "word": "crush",
+          "spoken": "crush",
+          "s": 27.083,
+          "e": 27.477
+        },
+        {
+          "word": "satellites.",
+          "spoken": "satellites.",
+          "s": 27.477,
+          "e": 28.265
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "So those jets aren't fighting fire—they're building an acoustic shield.",
+      "spoken": "So those jets aren't fighting fire—they're building an acoustic shield.",
+      "s": 28.395,
+      "e": 33.27,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 28.395,
+          "e": 28.563
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 28.563,
+          "e": 28.983
+        },
+        {
+          "word": "jets",
+          "spoken": "jets",
+          "s": 28.983,
+          "e": 29.32
+        },
+        {
+          "word": "aren't",
+          "spoken": "aren't",
+          "s": 29.32,
+          "e": 29.74
+        },
+        {
+          "word": "fighting",
+          "spoken": "fighting",
+          "s": 29.74,
+          "e": 30.412
+        },
+        {
+          "word": "fire—they're",
+          "spoken": "fire—they're",
+          "s": 30.412,
+          "e": 31.253
+        },
+        {
+          "word": "building",
+          "spoken": "building",
+          "s": 31.253,
+          "e": 31.925
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 31.925,
+          "e": 32.093
+        },
+        {
+          "word": "acoustic",
+          "spoken": "acoustic",
+          "s": 32.093,
+          "e": 32.766
+        },
+        {
+          "word": "shield.",
+          "spoken": "shield.",
+          "s": 32.766,
+          "e": 33.27
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "As pressure arcs slam the water curtain, the liquid absorbs the sound.",
+      "spoken": "As pressure arcs slam the water curtain, the liquid absorbs the sound.",
+      "s": 33.33,
+      "e": 38.455,
+      "words": [
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 33.33,
+          "e": 33.51
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 33.51,
+          "e": 34.229
+        },
+        {
+          "word": "arcs",
+          "spoken": "arcs",
+          "s": 34.229,
+          "e": 34.589
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 34.589,
+          "e": 34.948
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 34.948,
+          "e": 35.218
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 35.218,
+          "e": 35.668
+        },
+        {
+          "word": "curtain,",
+          "spoken": "curtain,",
+          "s": 35.668,
+          "e": 36.297
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 36.297,
+          "e": 36.567
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 36.567,
+          "e": 37.106
+        },
+        {
+          "word": "absorbs",
+          "spoken": "absorbs",
+          "s": 37.106,
+          "e": 37.736
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 37.736,
+          "e": 38.005
+        },
+        {
+          "word": "sound.",
+          "spoken": "sound.",
+          "s": 38.005,
+          "e": 38.455
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Instead of tearing the hull apart, that energy flashes into white steam.",
+      "spoken": "Instead of tearing the hull apart, that energy flashes into white steam.",
+      "s": 38.515,
+      "e": 43.69,
+      "words": [
+        {
+          "word": "Instead",
+          "spoken": "Instead",
+          "s": 38.515,
+          "e": 39.129
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 39.129,
+          "e": 39.304
+        },
+        {
+          "word": "tearing",
+          "spoken": "tearing",
+          "s": 39.304,
+          "e": 39.918
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 39.918,
+          "e": 40.182
+        },
+        {
+          "word": "hull",
+          "spoken": "hull",
+          "s": 40.182,
+          "e": 40.532
+        },
+        {
+          "word": "apart,",
+          "spoken": "apart,",
+          "s": 40.532,
+          "e": 40.971
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 40.971,
+          "e": 41.322
+        },
+        {
+          "word": "energy",
+          "spoken": "energy",
+          "s": 41.322,
+          "e": 41.848
+        },
+        {
+          "word": "flashes",
+          "spoken": "flashes",
+          "s": 41.848,
+          "e": 42.462
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 42.462,
+          "e": 42.813
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 42.813,
+          "e": 43.251
+        },
+        {
+          "word": "steam.",
+          "spoken": "steam.",
+          "s": 43.251,
+          "e": 43.69
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Watching that pad flood before liftoff, which is deadlier: the flame, or the echo?",
+      "spoken": "Watching that pad flood before liftoff, which is deadlier: the flame, or the echo?",
+      "s": 43.75,
+      "e": 49.45,
+      "words": [
+        {
+          "word": "Watching",
+          "spoken": "Watching",
+          "s": 43.75,
+          "e": 44.452
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 44.452,
+          "e": 44.802
+        },
+        {
+          "word": "pad",
+          "spoken": "pad",
+          "s": 44.802,
+          "e": 45.065
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 45.065,
+          "e": 45.504
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 45.504,
+          "e": 46.03
+        },
+        {
+          "word": "liftoff,",
+          "spoken": "liftoff,",
+          "s": 46.03,
+          "e": 46.644
+        },
+        {
+          "word": "which",
+          "spoken": "which",
+          "s": 46.644,
+          "e": 47.082
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 47.082,
+          "e": 47.258
+        },
+        {
+          "word": "deadlier:",
+          "spoken": "deadlier:",
+          "s": 47.258,
+          "e": 47.959
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 47.959,
+          "e": 48.222
+        },
+        {
+          "word": "flame,",
+          "spoken": "flame,",
+          "s": 48.222,
+          "e": 48.661
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 48.661,
+          "e": 48.836
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 48.836,
+          "e": 49.099
+        },
+        {
+          "word": "echo?",
+          "spoken": "echo?",
+          "s": 49.099,
+          "e": 49.45
+        }
+      ]
+    }
+  ]
+}

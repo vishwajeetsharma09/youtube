@@ -1,0 +1,1151 @@
+{
+  "episode": "e12",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 73.98,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This diamond slices through an ice cube using only room heat.",
+      "spoken": "This diamond slices through an ice cube using only room heat.",
+      "s": 0,
+      "e": 4.775,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.382
+        },
+        {
+          "word": "diamond",
+          "spoken": "diamond",
+          "s": 0.382,
+          "e": 1.051
+        },
+        {
+          "word": "slices",
+          "spoken": "slices",
+          "s": 1.051,
+          "e": 1.624
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 1.624,
+          "e": 2.292
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 2.292,
+          "e": 2.483
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 2.483,
+          "e": 2.77
+        },
+        {
+          "word": "cube",
+          "spoken": "cube",
+          "s": 2.77,
+          "e": 3.152
+        },
+        {
+          "word": "using",
+          "spoken": "using",
+          "s": 3.152,
+          "e": 3.629
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 3.629,
+          "e": 4.011
+        },
+        {
+          "word": "room",
+          "spoken": "room",
+          "s": 4.011,
+          "e": 4.393
+        },
+        {
+          "word": "heat.",
+          "spoken": "heat.",
+          "s": 4.393,
+          "e": 4.775
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Beside it, a plastic plate the same size just sits there.",
+      "spoken": "Beside it, a plastic plate the same size just sits there.",
+      "s": 4.835,
+      "e": 9.085,
+      "words": [
+        {
+          "word": "Beside",
+          "spoken": "Beside",
+          "s": 4.835,
+          "e": 5.389
+        },
+        {
+          "word": "it,",
+          "spoken": "it,",
+          "s": 5.389,
+          "e": 5.574
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 5.574,
+          "e": 5.759
+        },
+        {
+          "word": "plastic",
+          "spoken": "plastic",
+          "s": 5.759,
+          "e": 6.406
+        },
+        {
+          "word": "plate",
+          "spoken": "plate",
+          "s": 6.406,
+          "e": 6.868
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 6.868,
+          "e": 7.145
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 7.145,
+          "e": 7.514
+        },
+        {
+          "word": "size",
+          "spoken": "size",
+          "s": 7.514,
+          "e": 7.884
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 7.884,
+          "e": 8.253
+        },
+        {
+          "word": "sits",
+          "spoken": "sits",
+          "s": 8.253,
+          "e": 8.623
+        },
+        {
+          "word": "there.",
+          "spoken": "there.",
+          "s": 8.623,
+          "e": 9.085
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Press your fingertip on the diamond, and it feels like ice.",
+      "spoken": "Press your fingertip on the diamond, and it feels like ice.",
+      "s": 9.145,
+      "e": 13.445,
+      "words": [
+        {
+          "word": "Press",
+          "spoken": "Press",
+          "s": 9.145,
+          "e": 9.602
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.602,
+          "e": 9.968
+        },
+        {
+          "word": "fingertip",
+          "spoken": "fingertip",
+          "s": 9.968,
+          "e": 10.792
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 10.792,
+          "e": 10.975
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 10.975,
+          "e": 11.249
+        },
+        {
+          "word": "diamond,",
+          "spoken": "diamond,",
+          "s": 11.249,
+          "e": 11.89
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 11.89,
+          "e": 12.164
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 12.164,
+          "e": 12.347
+        },
+        {
+          "word": "feels",
+          "spoken": "feels",
+          "s": 12.347,
+          "e": 12.805
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 12.805,
+          "e": 13.171
+        },
+        {
+          "word": "ice.",
+          "spoken": "ice.",
+          "s": 13.171,
+          "e": 13.445
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Zoom inside: every carbon atom is locked to four neighbors in a stiff lattice.",
+      "spoken": "Zoom inside: every carbon atom is locked to four neighbors in a stiff lattice.",
+      "s": 13.505,
+      "e": 19.38,
+      "words": [
+        {
+          "word": "Zoom",
+          "spoken": "Zoom",
+          "s": 13.505,
+          "e": 13.872
+        },
+        {
+          "word": "inside:",
+          "spoken": "inside:",
+          "s": 13.872,
+          "e": 14.423
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 14.423,
+          "e": 14.882
+        },
+        {
+          "word": "carbon",
+          "spoken": "carbon",
+          "s": 14.882,
+          "e": 15.433
+        },
+        {
+          "word": "atom",
+          "spoken": "atom",
+          "s": 15.433,
+          "e": 15.8
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 15.8,
+          "e": 15.984
+        },
+        {
+          "word": "locked",
+          "spoken": "locked",
+          "s": 15.984,
+          "e": 16.534
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 16.534,
+          "e": 16.718
+        },
+        {
+          "word": "four",
+          "spoken": "four",
+          "s": 16.718,
+          "e": 17.085
+        },
+        {
+          "word": "neighbors",
+          "spoken": "neighbors",
+          "s": 17.085,
+          "e": 17.911
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 17.911,
+          "e": 18.095
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 18.095,
+          "e": 18.278
+        },
+        {
+          "word": "stiff",
+          "spoken": "stiff",
+          "s": 18.278,
+          "e": 18.737
+        },
+        {
+          "word": "lattice.",
+          "spoken": "lattice.",
+          "s": 18.737,
+          "e": 19.38
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Shake one atom, and the vibration races through the grid like a struck bell.",
+      "spoken": "Shake one atom, and the vibration races through the grid like a struck bell.",
+      "s": 19.44,
+      "e": 24.84,
+      "words": [
+        {
+          "word": "Shake",
+          "spoken": "Shake",
+          "s": 19.44,
+          "e": 19.875
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 19.875,
+          "e": 20.137
+        },
+        {
+          "word": "atom,",
+          "spoken": "atom,",
+          "s": 20.137,
+          "e": 20.485
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 20.485,
+          "e": 20.746
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 20.746,
+          "e": 21.008
+        },
+        {
+          "word": "vibration",
+          "spoken": "vibration",
+          "s": 21.008,
+          "e": 21.792
+        },
+        {
+          "word": "races",
+          "spoken": "races",
+          "s": 21.792,
+          "e": 22.227
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 22.227,
+          "e": 22.837
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 22.837,
+          "e": 23.098
+        },
+        {
+          "word": "grid",
+          "spoken": "grid",
+          "s": 23.098,
+          "e": 23.446
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 23.446,
+          "e": 23.795
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 23.795,
+          "e": 23.969
+        },
+        {
+          "word": "struck",
+          "spoken": "struck",
+          "s": 23.969,
+          "e": 24.492
+        },
+        {
+          "word": "bell.",
+          "spoken": "bell.",
+          "s": 24.492,
+          "e": 24.84
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "No free electrons needed — the heat rides the atoms themselves.",
+      "spoken": "No free electrons needed — the heat rides the atoms themselves.",
+      "s": 24.9,
+      "e": 29.875,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 24.9,
+          "e": 25.088
+        },
+        {
+          "word": "free",
+          "spoken": "free",
+          "s": 25.088,
+          "e": 25.463
+        },
+        {
+          "word": "electrons",
+          "spoken": "electrons",
+          "s": 25.463,
+          "e": 26.308
+        },
+        {
+          "word": "needed",
+          "spoken": "needed",
+          "s": 26.308,
+          "e": 26.871
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 26.871,
+          "e": 27.059
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.059,
+          "e": 27.341
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 27.341,
+          "e": 27.716
+        },
+        {
+          "word": "rides",
+          "spoken": "rides",
+          "s": 27.716,
+          "e": 28.185
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 28.185,
+          "e": 28.467
+        },
+        {
+          "word": "atoms",
+          "spoken": "atoms",
+          "s": 28.467,
+          "e": 28.936
+        },
+        {
+          "word": "themselves.",
+          "spoken": "themselves.",
+          "s": 28.936,
+          "e": 29.875
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Copper scores [four hundred|400 W/m·K]. Diamond scores [two thousand|2,000 W/m·K].",
+      "spoken": "Copper scores four hundred. Diamond scores two thousand.",
+      "s": 29.935,
+      "e": 34.41,
+      "words": [
+        {
+          "word": "Copper",
+          "spoken": "Copper",
+          "s": 29.935,
+          "e": 30.461
+        },
+        {
+          "word": "scores",
+          "spoken": "scores",
+          "s": 30.461,
+          "e": 30.988
+        },
+        {
+          "word": "400 W/m·K",
+          "spoken": "four hundred",
+          "s": 30.988,
+          "e": 31.953
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 31.953,
+          "e": 32.129
+        },
+        {
+          "word": "Diamond",
+          "spoken": "Diamond",
+          "s": 32.129,
+          "e": 32.743
+        },
+        {
+          "word": "scores",
+          "spoken": "scores",
+          "s": 32.743,
+          "e": 33.269
+        },
+        {
+          "word": "2,000 W/m·K",
+          "spoken": "two thousand",
+          "s": 33.269,
+          "e": 34.235
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 34.235,
+          "e": 34.41
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "But here's the twist: that diamond was never cold.",
+      "spoken": "But here's the twist: that diamond was never cold.",
+      "s": 34.54,
+      "e": 38.565,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 34.54,
+          "e": 34.85
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 34.85,
+          "e": 35.366
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 35.366,
+          "e": 35.675
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 35.675,
+          "e": 36.191
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 36.191,
+          "e": 36.604
+        },
+        {
+          "word": "diamond",
+          "spoken": "diamond",
+          "s": 36.604,
+          "e": 37.327
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 37.327,
+          "e": 37.636
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 37.636,
+          "e": 38.152
+        },
+        {
+          "word": "cold.",
+          "spoken": "cold.",
+          "s": 38.152,
+          "e": 38.565
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "It's room temperature — it just yanks heat from your skin.",
+      "spoken": "It's room temperature — it just yanks heat from your skin.",
+      "s": 38.625,
+      "e": 42.675,
+      "words": [
+        {
+          "word": "It's",
+          "spoken": "It's",
+          "s": 38.625,
+          "e": 38.884
+        },
+        {
+          "word": "room",
+          "spoken": "room",
+          "s": 38.884,
+          "e": 39.228
+        },
+        {
+          "word": "temperature",
+          "spoken": "temperature",
+          "s": 39.228,
+          "e": 40.176
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 40.176,
+          "e": 40.348
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 40.348,
+          "e": 40.521
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 40.521,
+          "e": 40.865
+        },
+        {
+          "word": "yanks",
+          "spoken": "yanks",
+          "s": 40.865,
+          "e": 41.296
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 41.296,
+          "e": 41.641
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 41.641,
+          "e": 41.986
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 41.986,
+          "e": 42.33
+        },
+        {
+          "word": "skin.",
+          "spoken": "skin.",
+          "s": 42.33,
+          "e": 42.675
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Now someone finally built an [A I G P U|AI GPU] that pulls [a thousand watts|1,000 W] — except there's one massive problem.",
+      "spoken": "Now someone finally built an A I G P U that pulls a thousand watts — except there's one massive problem.",
+      "s": 42.735,
+      "e": 51.06,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 42.735,
+          "e": 43.036
+        },
+        {
+          "word": "someone",
+          "spoken": "someone",
+          "s": 43.036,
+          "e": 43.738
+        },
+        {
+          "word": "finally",
+          "spoken": "finally",
+          "s": 43.738,
+          "e": 44.44
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 44.44,
+          "e": 44.942
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 44.942,
+          "e": 45.142
+        },
+        {
+          "word": "AI GPU",
+          "spoken": "A I G P U",
+          "s": 45.142,
+          "e": 45.644
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 45.644,
+          "e": 46.045
+        },
+        {
+          "word": "pulls",
+          "spoken": "pulls",
+          "s": 46.045,
+          "e": 46.546
+        },
+        {
+          "word": "1,000 W",
+          "spoken": "a thousand watts",
+          "s": 46.546,
+          "e": 47.951
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 47.951,
+          "e": 48.151
+        },
+        {
+          "word": "except",
+          "spoken": "except",
+          "s": 48.151,
+          "e": 48.753
+        },
+        {
+          "word": "there's",
+          "spoken": "there's",
+          "s": 48.753,
+          "e": 49.355
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 49.355,
+          "e": 49.656
+        },
+        {
+          "word": "massive",
+          "spoken": "massive",
+          "s": 49.656,
+          "e": 50.358
+        },
+        {
+          "word": "problem.",
+          "spoken": "problem.",
+          "s": 50.358,
+          "e": 51.06
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "That heat piles into tiny hot spots glowing hotter than the silicon around them.",
+      "spoken": "That heat piles into tiny hot spots glowing hotter than the silicon around them.",
+      "s": 51.12,
+      "e": 56.845,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 51.12,
+          "e": 51.467
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 51.467,
+          "e": 51.814
+        },
+        {
+          "word": "piles",
+          "spoken": "piles",
+          "s": 51.814,
+          "e": 52.248
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 52.248,
+          "e": 52.595
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 52.595,
+          "e": 52.942
+        },
+        {
+          "word": "hot",
+          "spoken": "hot",
+          "s": 52.942,
+          "e": 53.202
+        },
+        {
+          "word": "spots",
+          "spoken": "spots",
+          "s": 53.202,
+          "e": 53.636
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 53.636,
+          "e": 54.243
+        },
+        {
+          "word": "hotter",
+          "spoken": "hotter",
+          "s": 54.243,
+          "e": 54.763
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 54.763,
+          "e": 55.11
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 55.11,
+          "e": 55.37
+        },
+        {
+          "word": "silicon",
+          "spoken": "silicon",
+          "s": 55.37,
+          "e": 55.978
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 55.978,
+          "e": 56.498
+        },
+        {
+          "word": "them.",
+          "spoken": "them.",
+          "s": 56.498,
+          "e": 56.845
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Silicon can't spread it fast enough, so the chip throttles itself.",
+      "spoken": "Silicon can't spread it fast enough, so the chip throttles itself.",
+      "s": 56.905,
+      "e": 61.405,
+      "words": [
+        {
+          "word": "Silicon",
+          "spoken": "Silicon",
+          "s": 56.905,
+          "e": 57.499
+        },
+        {
+          "word": "can't",
+          "spoken": "can't",
+          "s": 57.499,
+          "e": 57.839
+        },
+        {
+          "word": "spread",
+          "spoken": "spread",
+          "s": 57.839,
+          "e": 58.348
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 58.348,
+          "e": 58.518
+        },
+        {
+          "word": "fast",
+          "spoken": "fast",
+          "s": 58.518,
+          "e": 58.858
+        },
+        {
+          "word": "enough,",
+          "spoken": "enough,",
+          "s": 58.858,
+          "e": 59.367
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 59.367,
+          "e": 59.537
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 59.537,
+          "e": 59.792
+        },
+        {
+          "word": "chip",
+          "spoken": "chip",
+          "s": 59.792,
+          "e": 60.131
+        },
+        {
+          "word": "throttles",
+          "spoken": "throttles",
+          "s": 60.131,
+          "e": 60.896
+        },
+        {
+          "word": "itself.",
+          "spoken": "itself.",
+          "s": 60.896,
+          "e": 61.405
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "So engineers bond a thin diamond layer straight onto the chip.",
+      "spoken": "So engineers bond a thin diamond layer straight onto the chip.",
+      "s": 61.535,
+      "e": 66.16,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 61.535,
+          "e": 61.713
+        },
+        {
+          "word": "engineers",
+          "spoken": "engineers",
+          "s": 61.713,
+          "e": 62.513
+        },
+        {
+          "word": "bond",
+          "spoken": "bond",
+          "s": 62.513,
+          "e": 62.869
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 62.869,
+          "e": 63.047
+        },
+        {
+          "word": "thin",
+          "spoken": "thin",
+          "s": 63.047,
+          "e": 63.403
+        },
+        {
+          "word": "diamond",
+          "spoken": "diamond",
+          "s": 63.403,
+          "e": 64.025
+        },
+        {
+          "word": "layer",
+          "spoken": "layer",
+          "s": 64.025,
+          "e": 64.47
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 64.47,
+          "e": 65.182
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 65.182,
+          "e": 65.537
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 65.537,
+          "e": 65.804
+        },
+        {
+          "word": "chip.",
+          "spoken": "chip.",
+          "s": 65.804,
+          "e": 66.16
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Watch the glowing spot bleed out sideways and fade.",
+      "spoken": "Watch the glowing spot bleed out sideways and fade.",
+      "s": 66.22,
+      "e": 70.12,
+      "words": [
+        {
+          "word": "Watch",
+          "spoken": "Watch",
+          "s": 66.22,
+          "e": 66.684
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 66.684,
+          "e": 66.963
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 66.963,
+          "e": 67.613
+        },
+        {
+          "word": "spot",
+          "spoken": "spot",
+          "s": 67.613,
+          "e": 67.984
+        },
+        {
+          "word": "bleed",
+          "spoken": "bleed",
+          "s": 67.984,
+          "e": 68.449
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 68.449,
+          "e": 68.727
+        },
+        {
+          "word": "sideways",
+          "spoken": "sideways",
+          "s": 68.727,
+          "e": 69.47
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 69.47,
+          "e": 69.749
+        },
+        {
+          "word": "fade.",
+          "spoken": "fade.",
+          "s": 69.749,
+          "e": 70.12
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Meanwhile, that diamond is already through the ice.",
+      "spoken": "Meanwhile, that diamond is already through the ice.",
+      "s": 70.18,
+      "e": 73.98,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "spoken": "Meanwhile,",
+          "s": 70.18,
+          "e": 70.994
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 70.994,
+          "e": 71.356
+        },
+        {
+          "word": "diamond",
+          "spoken": "diamond",
+          "s": 71.356,
+          "e": 71.99
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 71.99,
+          "e": 72.17
+        },
+        {
+          "word": "already",
+          "spoken": "already",
+          "s": 72.17,
+          "e": 72.804
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 72.804,
+          "e": 73.437
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 73.437,
+          "e": 73.709
+        },
+        {
+          "word": "ice.",
+          "spoken": "ice.",
+          "s": 73.709,
+          "e": 73.98
+        }
+      ]
+    }
+  ]
+}

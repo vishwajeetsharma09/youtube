@@ -1,0 +1,560 @@
+{
+  "episode": "e27",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 42.565,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Both robot hands look identical, yet one million-dollar claw crushes this raw egg.",
+      "spoken": "Both robot hands look identical, yet one million-dollar claw crushes this raw egg.",
+      "s": 0,
+      "e": 6.275,
+      "words": [
+        {
+          "word": "Both",
+          "spoken": "Both",
+          "s": 0,
+          "e": 0.375
+        },
+        {
+          "word": "robot",
+          "spoken": "robot",
+          "s": 0.375,
+          "e": 0.843
+        },
+        {
+          "word": "hands",
+          "spoken": "hands",
+          "s": 0.843,
+          "e": 1.311
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 1.311,
+          "e": 1.686
+        },
+        {
+          "word": "identical,",
+          "spoken": "identical,",
+          "s": 1.686,
+          "e": 2.529
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.529,
+          "e": 2.81
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 2.81,
+          "e": 3.091
+        },
+        {
+          "word": "million-dollar",
+          "spoken": "million-dollar",
+          "s": 3.091,
+          "e": 4.308
+        },
+        {
+          "word": "claw",
+          "spoken": "claw",
+          "s": 4.308,
+          "e": 4.683
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 4.683,
+          "e": 5.338
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 5.338,
+          "e": 5.713
+        },
+        {
+          "word": "raw",
+          "spoken": "raw",
+          "s": 5.713,
+          "e": 5.994
+        },
+        {
+          "word": "egg.",
+          "spoken": "egg.",
+          "s": 5.994,
+          "e": 6.275
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Rigid steel linkages squeeze blind, missing microscopic slip on contact.",
+      "spoken": "Rigid steel linkages squeeze blind, missing microscopic slip on contact.",
+      "s": 6.32,
+      "e": 11.97,
+      "words": [
+        {
+          "word": "Rigid",
+          "spoken": "Rigid",
+          "s": 6.32,
+          "e": 6.783
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 6.783,
+          "e": 7.246
+        },
+        {
+          "word": "linkages",
+          "spoken": "linkages",
+          "s": 7.246,
+          "e": 7.987
+        },
+        {
+          "word": "squeeze",
+          "spoken": "squeeze",
+          "s": 7.987,
+          "e": 8.636
+        },
+        {
+          "word": "blind,",
+          "spoken": "blind,",
+          "s": 8.636,
+          "e": 9.099
+        },
+        {
+          "word": "missing",
+          "spoken": "missing",
+          "s": 9.099,
+          "e": 9.747
+        },
+        {
+          "word": "microscopic",
+          "spoken": "microscopic",
+          "s": 9.747,
+          "e": 10.766
+        },
+        {
+          "word": "slip",
+          "spoken": "slip",
+          "s": 10.766,
+          "e": 11.136
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 11.136,
+          "e": 11.322
+        },
+        {
+          "word": "contact.",
+          "spoken": "contact.",
+          "s": 11.322,
+          "e": 11.97
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside this fingertip, steel becomes a glowing silicone gel pad.",
+      "spoken": "Inside this fingertip, steel becomes a glowing silicone gel pad.",
+      "s": 12.015,
+      "e": 17.015,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 12.015,
+          "e": 12.571
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 12.571,
+          "e": 12.941
+        },
+        {
+          "word": "fingertip,",
+          "spoken": "fingertip,",
+          "s": 12.941,
+          "e": 13.774
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 13.774,
+          "e": 14.237
+        },
+        {
+          "word": "becomes",
+          "spoken": "becomes",
+          "s": 14.237,
+          "e": 14.885
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 14.885,
+          "e": 15.071
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 15.071,
+          "e": 15.719
+        },
+        {
+          "word": "silicone",
+          "spoken": "silicone",
+          "s": 15.719,
+          "e": 16.459
+        },
+        {
+          "word": "gel",
+          "spoken": "gel",
+          "s": 16.459,
+          "e": 16.737
+        },
+        {
+          "word": "pad.",
+          "spoken": "pad.",
+          "s": 16.737,
+          "e": 17.015
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Red, green, and blue [L E Ds|LEDs] flood the metallic-coated elastomer.",
+      "spoken": "Red, green, and blue L E Ds flood the metallic-coated elastomer.",
+      "s": 17.06,
+      "e": 22.71,
+      "words": [
+        {
+          "word": "Red,",
+          "spoken": "Red,",
+          "s": 17.06,
+          "e": 17.399
+        },
+        {
+          "word": "green,",
+          "spoken": "green,",
+          "s": 17.399,
+          "e": 17.964
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 17.964,
+          "e": 18.303
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 18.303,
+          "e": 18.755
+        },
+        {
+          "word": "LEDs",
+          "spoken": "L E Ds",
+          "s": 18.755,
+          "e": 19.207
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 19.207,
+          "e": 19.772
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 19.772,
+          "e": 20.111
+        },
+        {
+          "word": "metallic-coated",
+          "spoken": "metallic-coated",
+          "s": 20.111,
+          "e": 21.693
+        },
+        {
+          "word": "elastomer.",
+          "spoken": "elastomer.",
+          "s": 21.693,
+          "e": 22.71
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "An embedded micro-camera reads deforming ripples, mapping [three-D|3D] touch in milliseconds.",
+      "spoken": "An embedded micro-camera reads deforming ripples, mapping three-D touch in milliseconds.",
+      "s": 22.755,
+      "e": 28.98,
+      "words": [
+        {
+          "word": "An",
+          "spoken": "An",
+          "s": 22.755,
+          "e": 22.923
+        },
+        {
+          "word": "embedded",
+          "spoken": "embedded",
+          "s": 22.923,
+          "e": 23.596
+        },
+        {
+          "word": "micro-camera",
+          "spoken": "micro-camera",
+          "s": 23.596,
+          "e": 24.522
+        },
+        {
+          "word": "reads",
+          "spoken": "reads",
+          "s": 24.522,
+          "e": 24.942
+        },
+        {
+          "word": "deforming",
+          "spoken": "deforming",
+          "s": 24.942,
+          "e": 25.699
+        },
+        {
+          "word": "ripples,",
+          "spoken": "ripples,",
+          "s": 25.699,
+          "e": 26.288
+        },
+        {
+          "word": "mapping",
+          "spoken": "mapping",
+          "s": 26.288,
+          "e": 26.877
+        },
+        {
+          "word": "3D",
+          "spoken": "three-D",
+          "s": 26.877,
+          "e": 27.382
+        },
+        {
+          "word": "touch",
+          "spoken": "touch",
+          "s": 27.382,
+          "e": 27.802
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 27.802,
+          "e": 27.971
+        },
+        {
+          "word": "milliseconds.",
+          "spoken": "milliseconds.",
+          "s": 27.971,
+          "e": 28.98
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Color shifts expose shear waves before motors over-grip.",
+      "spoken": "Color shifts expose shear waves before motors over-grip.",
+      "s": 29.025,
+      "e": 33.1,
+      "words": [
+        {
+          "word": "Color",
+          "spoken": "Color",
+          "s": 29.025,
+          "e": 29.459
+        },
+        {
+          "word": "shifts",
+          "spoken": "shifts",
+          "s": 29.459,
+          "e": 29.979
+        },
+        {
+          "word": "expose",
+          "spoken": "expose",
+          "s": 29.979,
+          "e": 30.499
+        },
+        {
+          "word": "shear",
+          "spoken": "shear",
+          "s": 30.499,
+          "e": 30.932
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 30.932,
+          "e": 31.366
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 31.366,
+          "e": 31.886
+        },
+        {
+          "word": "motors",
+          "spoken": "motors",
+          "s": 31.886,
+          "e": 32.406
+        },
+        {
+          "word": "over-grip.",
+          "spoken": "over-grip.",
+          "s": 32.406,
+          "e": 33.1
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Pressure eases instantly, holding the raw shell intact.",
+      "spoken": "Pressure eases instantly, holding the raw shell intact.",
+      "s": 33.145,
+      "e": 37.295,
+      "words": [
+        {
+          "word": "Pressure",
+          "spoken": "Pressure",
+          "s": 33.145,
+          "e": 33.867
+        },
+        {
+          "word": "eases",
+          "spoken": "eases",
+          "s": 33.867,
+          "e": 34.318
+        },
+        {
+          "word": "instantly,",
+          "spoken": "instantly,",
+          "s": 34.318,
+          "e": 35.13
+        },
+        {
+          "word": "holding",
+          "spoken": "holding",
+          "s": 35.13,
+          "e": 35.761
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 35.761,
+          "e": 36.032
+        },
+        {
+          "word": "raw",
+          "spoken": "raw",
+          "s": 36.032,
+          "e": 36.303
+        },
+        {
+          "word": "shell",
+          "spoken": "shell",
+          "s": 36.303,
+          "e": 36.754
+        },
+        {
+          "word": "intact.",
+          "spoken": "intact.",
+          "s": 36.754,
+          "e": 37.295
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you trust camera-gel skin or force-sensing steel on delicate tasks?",
+      "spoken": "Would you trust camera-gel skin or force-sensing steel on delicate tasks?",
+      "s": 37.34,
+      "e": 42.565,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 37.34,
+          "e": 37.775
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 37.775,
+          "e": 38.037
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 38.037,
+          "e": 38.472
+        },
+        {
+          "word": "camera-gel",
+          "spoken": "camera-gel",
+          "s": 38.472,
+          "e": 39.256
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 39.256,
+          "e": 39.604
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 39.604,
+          "e": 39.778
+        },
+        {
+          "word": "force-sensing",
+          "spoken": "force-sensing",
+          "s": 39.778,
+          "e": 40.823
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 40.823,
+          "e": 41.259
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 41.259,
+          "e": 41.433
+        },
+        {
+          "word": "delicate",
+          "spoken": "delicate",
+          "s": 41.433,
+          "e": 42.13
+        },
+        {
+          "word": "tasks?",
+          "spoken": "tasks?",
+          "s": 42.13,
+          "e": 42.565
+        }
+      ]
+    }
+  ]
+}

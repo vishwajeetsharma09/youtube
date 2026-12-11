@@ -1,0 +1,1046 @@
+{
+  "episode": "e05",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 71.135,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You open WhatsApp every single day — yet why is it blocking outdated iOS versions right now?",
+      "spoken": "You open WhatsApp every single day — yet why is it blocking outdated iOS versions right now?",
+      "s": 0,
+      "e": 7.975,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.315
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 0.315,
+          "e": 0.735
+        },
+        {
+          "word": "WhatsApp",
+          "spoken": "WhatsApp",
+          "s": 0.735,
+          "e": 1.574
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 1.574,
+          "e": 2.099
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 2.099,
+          "e": 2.728
+        },
+        {
+          "word": "day",
+          "spoken": "day",
+          "s": 2.728,
+          "e": 3.043
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 3.043,
+          "e": 3.253
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 3.253,
+          "e": 3.568
+        },
+        {
+          "word": "why",
+          "spoken": "why",
+          "s": 3.568,
+          "e": 3.883
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 3.883,
+          "e": 4.092
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 4.092,
+          "e": 4.302
+        },
+        {
+          "word": "blocking",
+          "spoken": "blocking",
+          "s": 4.302,
+          "e": 5.142
+        },
+        {
+          "word": "outdated",
+          "spoken": "outdated",
+          "s": 5.142,
+          "e": 5.981
+        },
+        {
+          "word": "iOS",
+          "spoken": "iOS",
+          "s": 5.981,
+          "e": 6.296
+        },
+        {
+          "word": "versions",
+          "spoken": "versions",
+          "s": 6.296,
+          "e": 7.136
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 7.136,
+          "e": 7.66
+        },
+        {
+          "word": "now?",
+          "spoken": "now?",
+          "s": 7.66,
+          "e": 7.975
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "You grab your phone, tap that green icon, and text a friend before coffee.",
+      "spoken": "You grab your phone, tap that green icon, and text a friend before coffee.",
+      "s": 8.095,
+      "e": 13.795,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 8.095,
+          "e": 8.385
+        },
+        {
+          "word": "grab",
+          "spoken": "grab",
+          "s": 8.385,
+          "e": 8.771
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.771,
+          "e": 9.158
+        },
+        {
+          "word": "phone,",
+          "spoken": "phone,",
+          "s": 9.158,
+          "e": 9.641
+        },
+        {
+          "word": "tap",
+          "spoken": "tap",
+          "s": 9.641,
+          "e": 9.931
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 9.931,
+          "e": 10.317
+        },
+        {
+          "word": "green",
+          "spoken": "green",
+          "s": 10.317,
+          "e": 10.8
+        },
+        {
+          "word": "icon,",
+          "spoken": "icon,",
+          "s": 10.8,
+          "e": 11.187
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 11.187,
+          "e": 11.476
+        },
+        {
+          "word": "text",
+          "spoken": "text",
+          "s": 11.476,
+          "e": 11.863
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 11.863,
+          "e": 12.056
+        },
+        {
+          "word": "friend",
+          "spoken": "friend",
+          "s": 12.056,
+          "e": 12.636
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 12.636,
+          "e": 13.215
+        },
+        {
+          "word": "coffee.",
+          "spoken": "coffee.",
+          "s": 13.215,
+          "e": 13.795
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Then a warning hits — update [eye oh ess|iOS], or lose access.",
+      "spoken": "Then a warning hits — update eye oh ess, or lose access.",
+      "s": 13.915,
+      "e": 18.09,
+      "words": [
+        {
+          "word": "Then",
+          "spoken": "Then",
+          "s": 13.915,
+          "e": 14.27
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 14.27,
+          "e": 14.448
+        },
+        {
+          "word": "warning",
+          "spoken": "warning",
+          "s": 14.448,
+          "e": 15.07
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 15.07,
+          "e": 15.425
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 15.425,
+          "e": 15.603
+        },
+        {
+          "word": "update",
+          "spoken": "update",
+          "s": 15.603,
+          "e": 16.136
+        },
+        {
+          "word": "iOS",
+          "spoken": "eye oh ess",
+          "s": 16.136,
+          "e": 16.846
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 16.846,
+          "e": 17.024
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 17.024,
+          "e": 17.202
+        },
+        {
+          "word": "lose",
+          "spoken": "lose",
+          "s": 17.202,
+          "e": 17.557
+        },
+        {
+          "word": "access.",
+          "spoken": "access.",
+          "s": 17.557,
+          "e": 18.09
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Wait — it gets weirder.",
+      "spoken": "Wait — it gets weirder.",
+      "s": 18.21,
+      "e": 20.41,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 18.21,
+          "e": 18.673
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 18.673,
+          "e": 18.905
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 18.905,
+          "e": 19.136
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 19.136,
+          "e": 19.599
+        },
+        {
+          "word": "weirder.",
+          "spoken": "weirder.",
+          "s": 19.599,
+          "e": 20.41
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Reports show this isn't about a bug inside WhatsApp itself.",
+      "spoken": "Reports show this isn't about a bug inside WhatsApp itself.",
+      "s": 20.53,
+      "e": 25.255,
+      "words": [
+        {
+          "word": "Reports",
+          "spoken": "Reports",
+          "s": 20.53,
+          "e": 21.205
+        },
+        {
+          "word": "show",
+          "spoken": "show",
+          "s": 21.205,
+          "e": 21.591
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 21.591,
+          "e": 21.976
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 21.976,
+          "e": 22.362
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 22.362,
+          "e": 22.844
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 22.844,
+          "e": 23.037
+        },
+        {
+          "word": "bug",
+          "spoken": "bug",
+          "s": 23.037,
+          "e": 23.326
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 23.326,
+          "e": 23.905
+        },
+        {
+          "word": "WhatsApp",
+          "spoken": "WhatsApp",
+          "s": 23.905,
+          "e": 24.676
+        },
+        {
+          "word": "itself.",
+          "spoken": "itself.",
+          "s": 24.676,
+          "e": 25.255
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Web-based malware is spreading through links — no app download required.",
+      "spoken": "Web-based malware is spreading through links — no app download required.",
+      "s": 25.375,
+      "e": 30.8,
+      "words": [
+        {
+          "word": "Web-based",
+          "spoken": "Web-based",
+          "s": 25.375,
+          "e": 26.086
+        },
+        {
+          "word": "malware",
+          "spoken": "malware",
+          "s": 26.086,
+          "e": 26.709
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 26.709,
+          "e": 26.887
+        },
+        {
+          "word": "spreading",
+          "spoken": "spreading",
+          "s": 26.887,
+          "e": 27.687
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 27.687,
+          "e": 28.31
+        },
+        {
+          "word": "links",
+          "spoken": "links",
+          "s": 28.31,
+          "e": 28.755
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 28.755,
+          "e": 28.932
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 28.932,
+          "e": 29.11
+        },
+        {
+          "word": "app",
+          "spoken": "app",
+          "s": 29.11,
+          "e": 29.377
+        },
+        {
+          "word": "download",
+          "spoken": "download",
+          "s": 29.377,
+          "e": 30.089
+        },
+        {
+          "word": "required.",
+          "spoken": "required.",
+          "s": 30.089,
+          "e": 30.8
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Watch what happens next.",
+      "spoken": "Watch what happens next.",
+      "s": 30.92,
+      "e": 33.27,
+      "words": [
+        {
+          "word": "Watch",
+          "spoken": "Watch",
+          "s": 30.92,
+          "e": 31.508
+        },
+        {
+          "word": "what",
+          "spoken": "what",
+          "s": 31.508,
+          "e": 31.977
+        },
+        {
+          "word": "happens",
+          "spoken": "happens",
+          "s": 31.977,
+          "e": 32.8
+        },
+        {
+          "word": "next.",
+          "spoken": "next.",
+          "s": 32.8,
+          "e": 33.27
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Tap any link, and your iPhone loads Apple's built-in system web engine.",
+      "spoken": "Tap any link, and your iPhone loads Apple's built-in system web engine.",
+      "s": 33.39,
+      "e": 38.94,
+      "words": [
+        {
+          "word": "Tap",
+          "spoken": "Tap",
+          "s": 33.39,
+          "e": 33.687
+        },
+        {
+          "word": "any",
+          "spoken": "any",
+          "s": 33.687,
+          "e": 33.985
+        },
+        {
+          "word": "link,",
+          "spoken": "link,",
+          "s": 33.985,
+          "e": 34.381
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 34.381,
+          "e": 34.678
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.678,
+          "e": 35.075
+        },
+        {
+          "word": "iPhone",
+          "spoken": "iPhone",
+          "s": 35.075,
+          "e": 35.669
+        },
+        {
+          "word": "loads",
+          "spoken": "loads",
+          "s": 35.669,
+          "e": 36.165
+        },
+        {
+          "word": "Apple's",
+          "spoken": "Apple's",
+          "s": 36.165,
+          "e": 36.76
+        },
+        {
+          "word": "built-in",
+          "spoken": "built-in",
+          "s": 36.76,
+          "e": 37.453
+        },
+        {
+          "word": "system",
+          "spoken": "system",
+          "s": 37.453,
+          "e": 38.048
+        },
+        {
+          "word": "web",
+          "spoken": "web",
+          "s": 38.048,
+          "e": 38.345
+        },
+        {
+          "word": "engine.",
+          "spoken": "engine.",
+          "s": 38.345,
+          "e": 38.94
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Hackers exploit that hidden engine, turning one normal webpage into a silent backdoor.",
+      "spoken": "Hackers exploit that hidden engine, turning one normal webpage into a silent backdoor.",
+      "s": 39.06,
+      "e": 45.785,
+      "words": [
+        {
+          "word": "Hackers",
+          "spoken": "Hackers",
+          "s": 39.06,
+          "e": 39.705
+        },
+        {
+          "word": "exploit",
+          "spoken": "exploit",
+          "s": 39.705,
+          "e": 40.35
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 40.35,
+          "e": 40.718
+        },
+        {
+          "word": "hidden",
+          "spoken": "hidden",
+          "s": 40.718,
+          "e": 41.271
+        },
+        {
+          "word": "engine,",
+          "spoken": "engine,",
+          "s": 41.271,
+          "e": 41.824
+        },
+        {
+          "word": "turning",
+          "spoken": "turning",
+          "s": 41.824,
+          "e": 42.469
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 42.469,
+          "e": 42.745
+        },
+        {
+          "word": "normal",
+          "spoken": "normal",
+          "s": 42.745,
+          "e": 43.298
+        },
+        {
+          "word": "webpage",
+          "spoken": "webpage",
+          "s": 43.298,
+          "e": 43.943
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 43.943,
+          "e": 44.311
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 44.311,
+          "e": 44.495
+        },
+        {
+          "word": "silent",
+          "spoken": "silent",
+          "s": 44.495,
+          "e": 45.048
+        },
+        {
+          "word": "backdoor.",
+          "spoken": "backdoor.",
+          "s": 45.048,
+          "e": 45.785
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "But here's the part almost everybody misses.",
+      "spoken": "But here's the part almost everybody misses.",
+      "s": 45.905,
+      "e": 49.48,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 45.905,
+          "e": 46.203
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 46.203,
+          "e": 46.699
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 46.699,
+          "e": 46.997
+        },
+        {
+          "word": "part",
+          "spoken": "part",
+          "s": 46.997,
+          "e": 47.395
+        },
+        {
+          "word": "almost",
+          "spoken": "almost",
+          "s": 47.395,
+          "e": 47.99
+        },
+        {
+          "word": "everybody",
+          "spoken": "everybody",
+          "s": 47.99,
+          "e": 48.884
+        },
+        {
+          "word": "misses.",
+          "spoken": "misses.",
+          "s": 48.884,
+          "e": 49.48
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Because Apple controls that engine, WhatsApp can't patch it alone.",
+      "spoken": "Because Apple controls that engine, WhatsApp can't patch it alone.",
+      "s": 49.6,
+      "e": 54.55,
+      "words": [
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 49.6,
+          "e": 50.242
+        },
+        {
+          "word": "Apple",
+          "spoken": "Apple",
+          "s": 50.242,
+          "e": 50.7
+        },
+        {
+          "word": "controls",
+          "spoken": "controls",
+          "s": 50.7,
+          "e": 51.433
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 51.433,
+          "e": 51.8
+        },
+        {
+          "word": "engine,",
+          "spoken": "engine,",
+          "s": 51.8,
+          "e": 52.35
+        },
+        {
+          "word": "WhatsApp",
+          "spoken": "WhatsApp",
+          "s": 52.35,
+          "e": 53.083
+        },
+        {
+          "word": "can't",
+          "spoken": "can't",
+          "s": 53.083,
+          "e": 53.45
+        },
+        {
+          "word": "patch",
+          "spoken": "patch",
+          "s": 53.45,
+          "e": 53.908
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 53.908,
+          "e": 54.092
+        },
+        {
+          "word": "alone.",
+          "spoken": "alone.",
+          "s": 54.092,
+          "e": 54.55
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Zero shady downloads — just one bad link, and unpatched phones stay exposed.",
+      "spoken": "Zero shady downloads — just one bad link, and unpatched phones stay exposed.",
+      "s": 54.67,
+      "e": 60.92,
+      "words": [
+        {
+          "word": "Zero",
+          "spoken": "Zero",
+          "s": 54.67,
+          "e": 55.067
+        },
+        {
+          "word": "shady",
+          "spoken": "shady",
+          "s": 55.067,
+          "e": 55.563
+        },
+        {
+          "word": "downloads",
+          "spoken": "downloads",
+          "s": 55.563,
+          "e": 56.456
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 56.456,
+          "e": 56.654
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 56.654,
+          "e": 57.051
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 57.051,
+          "e": 57.349
+        },
+        {
+          "word": "bad",
+          "spoken": "bad",
+          "s": 57.349,
+          "e": 57.646
+        },
+        {
+          "word": "link,",
+          "spoken": "link,",
+          "s": 57.646,
+          "e": 58.043
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 58.043,
+          "e": 58.341
+        },
+        {
+          "word": "unpatched",
+          "spoken": "unpatched",
+          "s": 58.341,
+          "e": 59.233
+        },
+        {
+          "word": "phones",
+          "spoken": "phones",
+          "s": 59.233,
+          "e": 59.829
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 59.829,
+          "e": 60.226
+        },
+        {
+          "word": "exposed.",
+          "spoken": "exposed.",
+          "s": 60.226,
+          "e": 60.92
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "So WhatsApp has to force an Apple system update — or cut unpatched phones off.",
+      "spoken": "So WhatsApp has to force an Apple system update — or cut unpatched phones off.",
+      "s": 61.04,
+      "e": 66.915,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 61.04,
+          "e": 61.224
+        },
+        {
+          "word": "WhatsApp",
+          "spoken": "WhatsApp",
+          "s": 61.224,
+          "e": 61.958
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 61.958,
+          "e": 62.233
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 62.233,
+          "e": 62.417
+        },
+        {
+          "word": "force",
+          "spoken": "force",
+          "s": 62.417,
+          "e": 62.876
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 62.876,
+          "e": 63.06
+        },
+        {
+          "word": "Apple",
+          "spoken": "Apple",
+          "s": 63.06,
+          "e": 63.519
+        },
+        {
+          "word": "system",
+          "spoken": "system",
+          "s": 63.519,
+          "e": 64.069
+        },
+        {
+          "word": "update",
+          "spoken": "update",
+          "s": 64.069,
+          "e": 64.62
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 64.62,
+          "e": 64.804
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 64.804,
+          "e": 64.987
+        },
+        {
+          "word": "cut",
+          "spoken": "cut",
+          "s": 64.987,
+          "e": 65.263
+        },
+        {
+          "word": "unpatched",
+          "spoken": "unpatched",
+          "s": 65.263,
+          "e": 66.089
+        },
+        {
+          "word": "phones",
+          "spoken": "phones",
+          "s": 66.089,
+          "e": 66.64
+        },
+        {
+          "word": "off.",
+          "spoken": "off.",
+          "s": 66.64,
+          "e": 66.915
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Because even if you never install a single shady app,",
+      "spoken": "Because even if you never install a single shady app,",
+      "s": 67.035,
+      "e": 71.135,
+      "words": [
+        {
+          "word": "Because",
+          "spoken": "Because",
+          "s": 67.035,
+          "e": 67.687
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 67.687,
+          "e": 68.06
+        },
+        {
+          "word": "if",
+          "spoken": "if",
+          "s": 68.06,
+          "e": 68.246
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 68.246,
+          "e": 68.526
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 68.526,
+          "e": 68.992
+        },
+        {
+          "word": "install",
+          "spoken": "install",
+          "s": 68.992,
+          "e": 69.644
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 69.644,
+          "e": 69.83
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 69.83,
+          "e": 70.39
+        },
+        {
+          "word": "shady",
+          "spoken": "shady",
+          "s": 70.39,
+          "e": 70.855
+        },
+        {
+          "word": "app,",
+          "spoken": "app,",
+          "s": 70.855,
+          "e": 71.135
+        }
+      ]
+    }
+  ]
+}

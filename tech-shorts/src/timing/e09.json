@@ -1,0 +1,1151 @@
+{
+  "episode": "e09",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 77.445,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Both of these [U S B|USB] drives look identical, yet nobody ever pulls this one out of a working laptop — why?",
+      "spoken": "Both of these U S B drives look identical, yet nobody ever pulls this one out of a working laptop — why?",
+      "s": 0,
+      "e": 8.125,
+      "words": [
+        {
+          "word": "Both",
+          "spoken": "Both",
+          "s": 0,
+          "e": 0.392
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 0.392,
+          "e": 0.587
+        },
+        {
+          "word": "these",
+          "spoken": "these",
+          "s": 0.587,
+          "e": 1.077
+        },
+        {
+          "word": "USB",
+          "spoken": "U S B",
+          "s": 1.077,
+          "e": 1.37
+        },
+        {
+          "word": "drives",
+          "spoken": "drives",
+          "s": 1.37,
+          "e": 1.958
+        },
+        {
+          "word": "look",
+          "spoken": "look",
+          "s": 1.958,
+          "e": 2.349
+        },
+        {
+          "word": "identical,",
+          "spoken": "identical,",
+          "s": 2.349,
+          "e": 3.23
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 3.23,
+          "e": 3.524
+        },
+        {
+          "word": "nobody",
+          "spoken": "nobody",
+          "s": 3.524,
+          "e": 4.111
+        },
+        {
+          "word": "ever",
+          "spoken": "ever",
+          "s": 4.111,
+          "e": 4.503
+        },
+        {
+          "word": "pulls",
+          "spoken": "pulls",
+          "s": 4.503,
+          "e": 4.992
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 4.992,
+          "e": 5.384
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 5.384,
+          "e": 5.678
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 5.678,
+          "e": 5.971
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 5.971,
+          "e": 6.167
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 6.167,
+          "e": 6.363
+        },
+        {
+          "word": "working",
+          "spoken": "working",
+          "s": 6.363,
+          "e": 7.048
+        },
+        {
+          "word": "laptop",
+          "spoken": "laptop",
+          "s": 7.048,
+          "e": 7.636
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 7.636,
+          "e": 7.831
+        },
+        {
+          "word": "why?",
+          "spoken": "why?",
+          "s": 7.831,
+          "e": 8.125
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "You plug it in, expecting a normal folder of files to pop up.",
+      "spoken": "You plug it in, expecting a normal folder of files to pop up.",
+      "s": 8.255,
+      "e": 13.23,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 8.255,
+          "e": 8.566
+        },
+        {
+          "word": "plug",
+          "spoken": "plug",
+          "s": 8.566,
+          "e": 8.981
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 8.981,
+          "e": 9.188
+        },
+        {
+          "word": "in,",
+          "spoken": "in,",
+          "s": 9.188,
+          "e": 9.395
+        },
+        {
+          "word": "expecting",
+          "spoken": "expecting",
+          "s": 9.395,
+          "e": 10.328
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 10.328,
+          "e": 10.535
+        },
+        {
+          "word": "normal",
+          "spoken": "normal",
+          "s": 10.535,
+          "e": 11.157
+        },
+        {
+          "word": "folder",
+          "spoken": "folder",
+          "s": 11.157,
+          "e": 11.779
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 11.779,
+          "e": 11.986
+        },
+        {
+          "word": "files",
+          "spoken": "files",
+          "s": 11.986,
+          "e": 12.504
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 12.504,
+          "e": 12.712
+        },
+        {
+          "word": "pop",
+          "spoken": "pop",
+          "s": 12.712,
+          "e": 13.023
+        },
+        {
+          "word": "up.",
+          "spoken": "up.",
+          "s": 13.023,
+          "e": 13.23
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside the plastic shell, there is no memory chip at all.",
+      "spoken": "Inside the plastic shell, there is no memory chip at all.",
+      "s": 13.29,
+      "e": 17.565,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 13.29,
+          "e": 13.86
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 13.86,
+          "e": 14.145
+        },
+        {
+          "word": "plastic",
+          "spoken": "plastic",
+          "s": 14.145,
+          "e": 14.81
+        },
+        {
+          "word": "shell,",
+          "spoken": "shell,",
+          "s": 14.81,
+          "e": 15.285
+        },
+        {
+          "word": "there",
+          "spoken": "there",
+          "s": 15.285,
+          "e": 15.76
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 15.76,
+          "e": 15.95
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 15.95,
+          "e": 16.14
+        },
+        {
+          "word": "memory",
+          "spoken": "memory",
+          "s": 16.14,
+          "e": 16.71
+        },
+        {
+          "word": "chip",
+          "spoken": "chip",
+          "s": 16.71,
+          "e": 17.09
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 17.09,
+          "e": 17.28
+        },
+        {
+          "word": "all.",
+          "spoken": "all.",
+          "s": 17.28,
+          "e": 17.565
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Instead, a tiny circuit sips 5 volts straight from your laptop.",
+      "spoken": "Instead, a tiny circuit sips 5 volts straight from your laptop.",
+      "s": 17.625,
+      "e": 22.3,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 17.625,
+          "e": 18.242
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 18.242,
+          "e": 18.419
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 18.419,
+          "e": 18.772
+        },
+        {
+          "word": "circuit",
+          "spoken": "circuit",
+          "s": 18.772,
+          "e": 19.389
+        },
+        {
+          "word": "sips",
+          "spoken": "sips",
+          "s": 19.389,
+          "e": 19.742
+        },
+        {
+          "word": "5",
+          "spoken": "5",
+          "s": 19.742,
+          "e": 19.918
+        },
+        {
+          "word": "volts",
+          "spoken": "volts",
+          "s": 19.918,
+          "e": 20.359
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 20.359,
+          "e": 21.065
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 21.065,
+          "e": 21.418
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 21.418,
+          "e": 21.771
+        },
+        {
+          "word": "laptop.",
+          "spoken": "laptop.",
+          "s": 21.771,
+          "e": 22.3
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "It pumps that power into hidden capacitors, stacking the charge higher.",
+      "spoken": "It pumps that power into hidden capacitors, stacking the charge higher.",
+      "s": 22.36,
+      "e": 27.635,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 22.36,
+          "e": 22.539
+        },
+        {
+          "word": "pumps",
+          "spoken": "pumps",
+          "s": 22.539,
+          "e": 22.986
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 22.986,
+          "e": 23.343
+        },
+        {
+          "word": "power",
+          "spoken": "power",
+          "s": 23.343,
+          "e": 23.791
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 23.791,
+          "e": 24.148
+        },
+        {
+          "word": "hidden",
+          "spoken": "hidden",
+          "s": 24.148,
+          "e": 24.685
+        },
+        {
+          "word": "capacitors,",
+          "spoken": "capacitors,",
+          "s": 24.685,
+          "e": 25.579
+        },
+        {
+          "word": "stacking",
+          "spoken": "stacking",
+          "s": 25.579,
+          "e": 26.294
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 26.294,
+          "e": 26.562
+        },
+        {
+          "word": "charge",
+          "spoken": "charge",
+          "s": 26.562,
+          "e": 27.099
+        },
+        {
+          "word": "higher.",
+          "spoken": "higher.",
+          "s": 27.099,
+          "e": 27.635
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "In milliseconds, 5 volts multiply to over 200 volts.",
+      "spoken": "In milliseconds, 5 volts multiply to over 200 volts.",
+      "s": 27.695,
+      "e": 32.72,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 27.695,
+          "e": 27.929
+        },
+        {
+          "word": "milliseconds,",
+          "spoken": "milliseconds,",
+          "s": 27.929,
+          "e": 29.331
+        },
+        {
+          "word": "5",
+          "spoken": "5",
+          "s": 29.331,
+          "e": 29.565
+        },
+        {
+          "word": "volts",
+          "spoken": "volts",
+          "s": 29.565,
+          "e": 30.149
+        },
+        {
+          "word": "multiply",
+          "spoken": "multiply",
+          "s": 30.149,
+          "e": 31.084
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 31.084,
+          "e": 31.318
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 31.318,
+          "e": 31.785
+        },
+        {
+          "word": "200",
+          "spoken": "200",
+          "s": 31.785,
+          "e": 32.136
+        },
+        {
+          "word": "volts.",
+          "spoken": "volts.",
+          "s": 32.136,
+          "e": 32.72
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Wait — it gets worse.",
+      "spoken": "Wait — it gets worse.",
+      "s": 32.85,
+      "e": 34.95,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 32.85,
+          "e": 33.344
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 33.344,
+          "e": 33.591
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 33.591,
+          "e": 33.838
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 33.838,
+          "e": 34.332
+        },
+        {
+          "word": "worse.",
+          "spoken": "worse.",
+          "s": 34.332,
+          "e": 34.95
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "The instant those capacitors fill, a switch snaps shut and fires 200 volts backward.",
+      "spoken": "The instant those capacitors fill, a switch snaps shut and fires 200 volts backward.",
+      "s": 35.01,
+      "e": 41.635,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 35.01,
+          "e": 35.294
+        },
+        {
+          "word": "instant",
+          "spoken": "instant",
+          "s": 35.294,
+          "e": 35.956
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 35.956,
+          "e": 36.43
+        },
+        {
+          "word": "capacitors",
+          "spoken": "capacitors",
+          "s": 36.43,
+          "e": 37.376
+        },
+        {
+          "word": "fill,",
+          "spoken": "fill,",
+          "s": 37.376,
+          "e": 37.755
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 37.755,
+          "e": 37.944
+        },
+        {
+          "word": "switch",
+          "spoken": "switch",
+          "s": 37.944,
+          "e": 38.512
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 38.512,
+          "e": 38.985
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 38.985,
+          "e": 39.364
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 39.364,
+          "e": 39.647
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 39.647,
+          "e": 40.121
+        },
+        {
+          "word": "200",
+          "spoken": "200",
+          "s": 40.121,
+          "e": 40.405
+        },
+        {
+          "word": "volts",
+          "spoken": "volts",
+          "s": 40.405,
+          "e": 40.878
+        },
+        {
+          "word": "backward.",
+          "spoken": "backward.",
+          "s": 40.878,
+          "e": 41.635
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "That surge slams into delicate data pins built for just 3.3 volts.",
+      "spoken": "That surge slams into delicate data pins built for just 3.3 volts.",
+      "s": 41.695,
+      "e": 47.47,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 41.695,
+          "e": 42.131
+        },
+        {
+          "word": "surge",
+          "spoken": "surge",
+          "s": 42.131,
+          "e": 42.676
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 42.676,
+          "e": 43.22
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 43.22,
+          "e": 43.656
+        },
+        {
+          "word": "delicate",
+          "spoken": "delicate",
+          "s": 43.656,
+          "e": 44.528
+        },
+        {
+          "word": "data",
+          "spoken": "data",
+          "s": 44.528,
+          "e": 44.964
+        },
+        {
+          "word": "pins",
+          "spoken": "pins",
+          "s": 44.964,
+          "e": 45.4
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 45.4,
+          "e": 45.945
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 45.945,
+          "e": 46.271
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 46.271,
+          "e": 46.707
+        },
+        {
+          "word": "3.3",
+          "spoken": "3.3",
+          "s": 46.707,
+          "e": 46.925
+        },
+        {
+          "word": "volts.",
+          "spoken": "volts.",
+          "s": 46.925,
+          "e": 47.47
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Microscopic silicon inside your motherboard's chips instantly shorts out and burns.",
+      "spoken": "Microscopic silicon inside your motherboard's chips instantly shorts out and burns.",
+      "s": 47.53,
+      "e": 54.055,
+      "words": [
+        {
+          "word": "Microscopic",
+          "spoken": "Microscopic",
+          "s": 47.53,
+          "e": 48.541
+        },
+        {
+          "word": "silicon",
+          "spoken": "silicon",
+          "s": 48.541,
+          "e": 49.184
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 49.184,
+          "e": 49.736
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 49.736,
+          "e": 50.103
+        },
+        {
+          "word": "motherboard's",
+          "spoken": "motherboard's",
+          "s": 50.103,
+          "e": 51.206
+        },
+        {
+          "word": "chips",
+          "spoken": "chips",
+          "s": 51.206,
+          "e": 51.666
+        },
+        {
+          "word": "instantly",
+          "spoken": "instantly",
+          "s": 51.666,
+          "e": 52.493
+        },
+        {
+          "word": "shorts",
+          "spoken": "shorts",
+          "s": 52.493,
+          "e": 53.044
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 53.044,
+          "e": 53.32
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 53.32,
+          "e": 53.595
+        },
+        {
+          "word": "burns.",
+          "spoken": "burns.",
+          "s": 53.595,
+          "e": 54.055
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Your screen snaps black.",
+      "spoken": "Your screen snaps black.",
+      "s": 54.115,
+      "e": 56.34,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 54.115,
+          "e": 54.56
+        },
+        {
+          "word": "screen",
+          "spoken": "screen",
+          "s": 54.56,
+          "e": 55.227
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 55.227,
+          "e": 55.784
+        },
+        {
+          "word": "black.",
+          "spoken": "black.",
+          "s": 55.784,
+          "e": 56.34
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Here's the twist: you probably picture a digital virus wiping your hard drive.",
+      "spoken": "Here's the twist: you probably picture a digital virus wiping your hard drive.",
+      "s": 56.47,
+      "e": 62.395,
+      "words": [
+        {
+          "word": "Here's",
+          "spoken": "Here's",
+          "s": 56.47,
+          "e": 56.933
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 56.933,
+          "e": 57.211
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 57.211,
+          "e": 57.674
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 57.674,
+          "e": 57.951
+        },
+        {
+          "word": "probably",
+          "spoken": "probably",
+          "s": 57.951,
+          "e": 58.692
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 58.692,
+          "e": 59.34
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 59.34,
+          "e": 59.525
+        },
+        {
+          "word": "digital",
+          "spoken": "digital",
+          "s": 59.525,
+          "e": 60.173
+        },
+        {
+          "word": "virus",
+          "spoken": "virus",
+          "s": 60.173,
+          "e": 60.636
+        },
+        {
+          "word": "wiping",
+          "spoken": "wiping",
+          "s": 60.636,
+          "e": 61.191
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 61.191,
+          "e": 61.562
+        },
+        {
+          "word": "hard",
+          "spoken": "hard",
+          "s": 61.562,
+          "e": 61.932
+        },
+        {
+          "word": "drive.",
+          "spoken": "drive.",
+          "s": 61.932,
+          "e": 62.395
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Actually, it carries zero code and never even touches your storage.",
+      "spoken": "Actually, it carries zero code and never even touches your storage.",
+      "s": 62.525,
+      "e": 67.625,
+      "words": [
+        {
+          "word": "Actually,",
+          "spoken": "Actually,",
+          "s": 62.525,
+          "e": 63.267
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 63.267,
+          "e": 63.452
+        },
+        {
+          "word": "carries",
+          "spoken": "carries",
+          "s": 63.452,
+          "e": 64.101
+        },
+        {
+          "word": "zero",
+          "spoken": "zero",
+          "s": 64.101,
+          "e": 64.472
+        },
+        {
+          "word": "code",
+          "spoken": "code",
+          "s": 64.472,
+          "e": 64.843
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 64.843,
+          "e": 65.121
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 65.121,
+          "e": 65.585
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 65.585,
+          "e": 65.956
+        },
+        {
+          "word": "touches",
+          "spoken": "touches",
+          "s": 65.956,
+          "e": 66.605
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 66.605,
+          "e": 66.976
+        },
+        {
+          "word": "storage.",
+          "spoken": "storage.",
+          "s": 66.976,
+          "e": 67.625
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "It turns your laptop's own battery into a tiny lightning bolt aimed at its brain.",
+      "spoken": "It turns your laptop's own battery into a tiny lightning bolt aimed at its brain.",
+      "s": 67.685,
+      "e": 73.66,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 67.685,
+          "e": 67.866
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 67.866,
+          "e": 68.319
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 68.319,
+          "e": 68.681
+        },
+        {
+          "word": "laptop's",
+          "spoken": "laptop's",
+          "s": 68.681,
+          "e": 69.315
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 69.315,
+          "e": 69.586
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 69.586,
+          "e": 70.22
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 70.22,
+          "e": 70.582
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 70.582,
+          "e": 70.763
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 70.763,
+          "e": 71.125
+        },
+        {
+          "word": "lightning",
+          "spoken": "lightning",
+          "s": 71.125,
+          "e": 71.94
+        },
+        {
+          "word": "bolt",
+          "spoken": "bolt",
+          "s": 71.94,
+          "e": 72.302
+        },
+        {
+          "word": "aimed",
+          "spoken": "aimed",
+          "s": 72.302,
+          "e": 72.755
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 72.755,
+          "e": 72.936
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 72.936,
+          "e": 73.207
+        },
+        {
+          "word": "brain.",
+          "spoken": "brain.",
+          "s": 73.207,
+          "e": 73.66
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Your laptop wasn't hacked — it was electrocuted.",
+      "spoken": "Your laptop wasn't hacked — it was electrocuted.",
+      "s": 73.72,
+      "e": 77.445,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 73.72,
+          "e": 74.093
+        },
+        {
+          "word": "laptop",
+          "spoken": "laptop",
+          "s": 74.093,
+          "e": 74.651
+        },
+        {
+          "word": "wasn't",
+          "spoken": "wasn't",
+          "s": 74.651,
+          "e": 75.117
+        },
+        {
+          "word": "hacked",
+          "spoken": "hacked",
+          "s": 75.117,
+          "e": 75.676
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 75.676,
+          "e": 75.862
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 75.862,
+          "e": 76.048
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 76.048,
+          "e": 76.328
+        },
+        {
+          "word": "electrocuted.",
+          "spoken": "electrocuted.",
+          "s": 76.328,
+          "e": 77.445
+        }
+      ]
+    }
+  ]
+}

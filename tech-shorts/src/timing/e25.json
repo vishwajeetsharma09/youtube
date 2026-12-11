@@ -1,0 +1,560 @@
+{
+  "episode": "e25",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.415,
+  "lines": [
+    {
+      "index": 0,
+      "text": "These steel studs pin [two thousand tons|2,000 TONS] of shuttle, yet twin blasts shatter them.",
+      "spoken": "These steel studs pin two thousand tons of shuttle, yet twin blasts shatter them.",
+      "s": 0,
+      "e": 5.45,
+      "words": [
+        {
+          "word": "These",
+          "spoken": "These",
+          "s": 0,
+          "e": 0.413
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 0.413,
+          "e": 0.826
+        },
+        {
+          "word": "studs",
+          "spoken": "studs",
+          "s": 0.826,
+          "e": 1.239
+        },
+        {
+          "word": "pin",
+          "spoken": "pin",
+          "s": 1.239,
+          "e": 1.486
+        },
+        {
+          "word": "2,000 TONS",
+          "spoken": "two thousand tons",
+          "s": 1.486,
+          "e": 2.725
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 2.725,
+          "e": 2.89
+        },
+        {
+          "word": "shuttle,",
+          "spoken": "shuttle,",
+          "s": 2.89,
+          "e": 3.468
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 3.468,
+          "e": 3.716
+        },
+        {
+          "word": "twin",
+          "spoken": "twin",
+          "s": 3.716,
+          "e": 4.046
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 4.046,
+          "e": 4.542
+        },
+        {
+          "word": "shatter",
+          "spoken": "shatter",
+          "s": 4.542,
+          "e": 5.12
+        },
+        {
+          "word": "them.",
+          "spoken": "them.",
+          "s": 5.12,
+          "e": 5.45
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Push inside the skirt onto a [three-point-five-inch|3.5-INCH] stud under tension.",
+      "spoken": "Push inside the skirt onto a three-point-five-inch stud under tension.",
+      "s": 5.495,
+      "e": 10.32,
+      "words": [
+        {
+          "word": "Push",
+          "spoken": "Push",
+          "s": 5.495,
+          "e": 5.828
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 5.828,
+          "e": 6.327
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 6.327,
+          "e": 6.576
+        },
+        {
+          "word": "skirt",
+          "spoken": "skirt",
+          "s": 6.576,
+          "e": 6.992
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 6.992,
+          "e": 7.325
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.325,
+          "e": 7.492
+        },
+        {
+          "word": "3.5-INCH",
+          "spoken": "three-point-five-inch",
+          "s": 7.492,
+          "e": 8.989
+        },
+        {
+          "word": "stud",
+          "spoken": "stud",
+          "s": 8.989,
+          "e": 9.322
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 9.322,
+          "e": 9.738
+        },
+        {
+          "word": "tension.",
+          "spoken": "tension.",
+          "s": 9.738,
+          "e": 10.32
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your main engines fire seconds before the side boosters ignite.",
+      "spoken": "Your main engines fire seconds before the side boosters ignite.",
+      "s": 10.365,
+      "e": 15.015,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 10.365,
+          "e": 10.716
+        },
+        {
+          "word": "main",
+          "spoken": "main",
+          "s": 10.716,
+          "e": 11.067
+        },
+        {
+          "word": "engines",
+          "spoken": "engines",
+          "s": 11.067,
+          "e": 11.681
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 11.681,
+          "e": 12.032
+        },
+        {
+          "word": "seconds",
+          "spoken": "seconds",
+          "s": 12.032,
+          "e": 12.646
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 12.646,
+          "e": 13.173
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 13.173,
+          "e": 13.436
+        },
+        {
+          "word": "side",
+          "spoken": "side",
+          "s": 13.436,
+          "e": 13.787
+        },
+        {
+          "word": "boosters",
+          "spoken": "boosters",
+          "s": 13.787,
+          "e": 14.489
+        },
+        {
+          "word": "ignite.",
+          "spoken": "ignite.",
+          "s": 14.489,
+          "e": 15.015
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Unbolted, off-center thrust would slam the stack onto the pad.",
+      "spoken": "Unbolted, off-center thrust would slam the stack onto the pad.",
+      "s": 15.06,
+      "e": 19.435,
+      "words": [
+        {
+          "word": "Unbolted,",
+          "spoken": "Unbolted,",
+          "s": 15.06,
+          "e": 15.76
+        },
+        {
+          "word": "off-center",
+          "spoken": "off-center",
+          "s": 15.76,
+          "e": 16.547
+        },
+        {
+          "word": "thrust",
+          "spoken": "thrust",
+          "s": 16.547,
+          "e": 17.072
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 17.072,
+          "e": 17.51
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 17.51,
+          "e": 17.86
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 17.86,
+          "e": 18.122
+        },
+        {
+          "word": "stack",
+          "spoken": "stack",
+          "s": 18.122,
+          "e": 18.56
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 18.56,
+          "e": 18.91
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 18.91,
+          "e": 19.172
+        },
+        {
+          "word": "pad.",
+          "spoken": "pad.",
+          "s": 19.172,
+          "e": 19.435
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Pinned down, the rocket flexes forward, then snaps back vertical.",
+      "spoken": "Pinned down, the rocket flexes forward, then snaps back vertical.",
+      "s": 19.48,
+      "e": 24.13,
+      "words": [
+        {
+          "word": "Pinned",
+          "spoken": "Pinned",
+          "s": 19.48,
+          "e": 20.006
+        },
+        {
+          "word": "down,",
+          "spoken": "down,",
+          "s": 20.006,
+          "e": 20.357
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 20.357,
+          "e": 20.621
+        },
+        {
+          "word": "rocket",
+          "spoken": "rocket",
+          "s": 20.621,
+          "e": 21.147
+        },
+        {
+          "word": "flexes",
+          "spoken": "flexes",
+          "s": 21.147,
+          "e": 21.673
+        },
+        {
+          "word": "forward,",
+          "spoken": "forward,",
+          "s": 21.673,
+          "e": 22.288
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 22.288,
+          "e": 22.638
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 22.638,
+          "e": 23.077
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 23.077,
+          "e": 23.428
+        },
+        {
+          "word": "vertical.",
+          "spoken": "vertical.",
+          "s": 23.428,
+          "e": 24.13
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Right at rebound, twin charges detonate inside each frangible nut.",
+      "spoken": "Right at rebound, twin charges detonate inside each frangible nut.",
+      "s": 24.175,
+      "e": 29.4,
+      "words": [
+        {
+          "word": "Right",
+          "spoken": "Right",
+          "s": 24.175,
+          "e": 24.65
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 24.65,
+          "e": 24.84
+        },
+        {
+          "word": "rebound,",
+          "spoken": "rebound,",
+          "s": 24.84,
+          "e": 25.505
+        },
+        {
+          "word": "twin",
+          "spoken": "twin",
+          "s": 25.505,
+          "e": 25.885
+        },
+        {
+          "word": "charges",
+          "spoken": "charges",
+          "s": 25.885,
+          "e": 26.55
+        },
+        {
+          "word": "detonate",
+          "spoken": "detonate",
+          "s": 26.55,
+          "e": 27.31
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 27.31,
+          "e": 27.88
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 27.88,
+          "e": 28.26
+        },
+        {
+          "word": "frangible",
+          "spoken": "frangible",
+          "s": 28.26,
+          "e": 29.115
+        },
+        {
+          "word": "nut.",
+          "spoken": "nut.",
+          "s": 29.115,
+          "e": 29.4
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Steel collars split in milliseconds, freeing the stack.",
+      "spoken": "Steel collars split in milliseconds, freeing the stack.",
+      "s": 29.445,
+      "e": 33.195,
+      "words": [
+        {
+          "word": "Steel",
+          "spoken": "Steel",
+          "s": 29.445,
+          "e": 29.853
+        },
+        {
+          "word": "collars",
+          "spoken": "collars",
+          "s": 29.853,
+          "e": 30.423
+        },
+        {
+          "word": "split",
+          "spoken": "split",
+          "s": 30.423,
+          "e": 30.831
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 30.831,
+          "e": 30.994
+        },
+        {
+          "word": "milliseconds,",
+          "spoken": "milliseconds,",
+          "s": 30.994,
+          "e": 31.972
+        },
+        {
+          "word": "freeing",
+          "spoken": "freeing",
+          "s": 31.972,
+          "e": 32.543
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 32.543,
+          "e": 32.787
+        },
+        {
+          "word": "stack.",
+          "spoken": "stack.",
+          "s": 32.787,
+          "e": 33.195
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Pick your lock: explosive-split studs, or mechanical clamps that jam.",
+      "spoken": "Pick your lock: explosive-split studs, or mechanical clamps that jam.",
+      "s": 33.24,
+      "e": 38.415,
+      "words": [
+        {
+          "word": "Pick",
+          "spoken": "Pick",
+          "s": 33.24,
+          "e": 33.61
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 33.61,
+          "e": 33.979
+        },
+        {
+          "word": "lock:",
+          "spoken": "lock:",
+          "s": 33.979,
+          "e": 34.349
+        },
+        {
+          "word": "explosive-split",
+          "spoken": "explosive-split",
+          "s": 34.349,
+          "e": 35.643
+        },
+        {
+          "word": "studs,",
+          "spoken": "studs,",
+          "s": 35.643,
+          "e": 36.105
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 36.105,
+          "e": 36.29
+        },
+        {
+          "word": "mechanical",
+          "spoken": "mechanical",
+          "s": 36.29,
+          "e": 37.214
+        },
+        {
+          "word": "clamps",
+          "spoken": "clamps",
+          "s": 37.214,
+          "e": 37.768
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 37.768,
+          "e": 38.138
+        },
+        {
+          "word": "jam.",
+          "spoken": "jam.",
+          "s": 38.138,
+          "e": 38.415
+        }
+      ]
+    }
+  ]
+}

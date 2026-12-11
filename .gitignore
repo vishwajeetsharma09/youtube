@@ -1,0 +1,16 @@
+# Runtime, personal reports & secrets
+.env
+.env.local
+data/
+logs/
+temp/
+outputs/
+reports/
+.cache/
+
+# Dependencies, generated audio & build artifacts
+node_modules/
+tech-shorts/node_modules/
+tech-shorts/out/
+tech-shorts/.remotion/
+tech-shorts/public/audio/

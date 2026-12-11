@@ -1,0 +1,560 @@
+{
+  "episode": "e28",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 39.04,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This tungsten bit chews granite [twelve kilometers|12 km] down — until [three fifty Celsius|350°C] softens steel.",
+      "spoken": "This tungsten bit chews granite twelve kilometers down — until three fifty Celsius softens steel.",
+      "s": 0,
+      "e": 6.725,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.324
+        },
+        {
+          "word": "tungsten",
+          "spoken": "tungsten",
+          "s": 0.324,
+          "e": 0.972
+        },
+        {
+          "word": "bit",
+          "spoken": "bit",
+          "s": 0.972,
+          "e": 1.215
+        },
+        {
+          "word": "chews",
+          "spoken": "chews",
+          "s": 1.215,
+          "e": 1.62
+        },
+        {
+          "word": "granite",
+          "spoken": "granite",
+          "s": 1.62,
+          "e": 2.188
+        },
+        {
+          "word": "12 km",
+          "spoken": "twelve kilometers",
+          "s": 2.188,
+          "e": 3.484
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 3.484,
+          "e": 3.808
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 3.808,
+          "e": 3.97
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 3.97,
+          "e": 4.375
+        },
+        {
+          "word": "350°C",
+          "spoken": "three fifty Celsius",
+          "s": 4.375,
+          "e": 5.753
+        },
+        {
+          "word": "softens",
+          "spoken": "softens",
+          "s": 5.753,
+          "e": 6.32
+        },
+        {
+          "word": "steel.",
+          "spoken": "steel.",
+          "s": 6.32,
+          "e": 6.725
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A surface rig drives the shaft through glowing heat waves.",
+      "spoken": "A surface rig drives the shaft through glowing heat waves.",
+      "s": 6.77,
+      "e": 10.67,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 6.77,
+          "e": 6.929
+        },
+        {
+          "word": "surface",
+          "spoken": "surface",
+          "s": 6.929,
+          "e": 7.486
+        },
+        {
+          "word": "rig",
+          "spoken": "rig",
+          "s": 7.486,
+          "e": 7.725
+        },
+        {
+          "word": "drives",
+          "spoken": "drives",
+          "s": 7.725,
+          "e": 8.203
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 8.203,
+          "e": 8.441
+        },
+        {
+          "word": "shaft",
+          "spoken": "shaft",
+          "s": 8.441,
+          "e": 8.839
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 8.839,
+          "e": 9.397
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 9.397,
+          "e": 9.954
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 9.954,
+          "e": 10.272
+        },
+        {
+          "word": "waves.",
+          "spoken": "waves.",
+          "s": 10.272,
+          "e": 10.67
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Harder rock isn't what snaps the drill.",
+      "spoken": "Harder rock isn't what snaps the drill.",
+      "s": 10.715,
+      "e": 13.615,
+      "words": [
+        {
+          "word": "Harder",
+          "spoken": "Harder",
+          "s": 10.715,
+          "e": 11.276
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 11.276,
+          "e": 11.65
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 11.65,
+          "e": 12.025
+        },
+        {
+          "word": "what",
+          "spoken": "what",
+          "s": 12.025,
+          "e": 12.399
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 12.399,
+          "e": 12.867
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 12.867,
+          "e": 13.147
+        },
+        {
+          "word": "drill.",
+          "spoken": "drill.",
+          "s": 13.147,
+          "e": 13.615
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Heat strips the pipe's temper, twisting steel like taffy.",
+      "spoken": "Heat strips the pipe's temper, twisting steel like taffy.",
+      "s": 13.66,
+      "e": 17.785,
+      "words": [
+        {
+          "word": "Heat",
+          "spoken": "Heat",
+          "s": 13.66,
+          "e": 14.019
+        },
+        {
+          "word": "strips",
+          "spoken": "strips",
+          "s": 14.019,
+          "e": 14.557
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 14.557,
+          "e": 14.826
+        },
+        {
+          "word": "pipe's",
+          "spoken": "pipe's",
+          "s": 14.826,
+          "e": 15.274
+        },
+        {
+          "word": "temper,",
+          "spoken": "temper,",
+          "s": 15.274,
+          "e": 15.812
+        },
+        {
+          "word": "twisting",
+          "spoken": "twisting",
+          "s": 15.812,
+          "e": 16.53
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 16.53,
+          "e": 16.978
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 16.978,
+          "e": 17.337
+        },
+        {
+          "word": "taffy.",
+          "spoken": "taffy.",
+          "s": 17.337,
+          "e": 17.785
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Under [three hundred megapascals|300 MPa], plastic rock flows inward and crushes the hole shut.",
+      "spoken": "Under three hundred megapascals, plastic rock flows inward and crushes the hole shut.",
+      "s": 17.83,
+      "e": 23.68,
+      "words": [
+        {
+          "word": "Under",
+          "spoken": "Under",
+          "s": 17.83,
+          "e": 18.231
+        },
+        {
+          "word": "300 MPa",
+          "spoken": "three hundred megapascals",
+          "s": 18.231,
+          "e": 20.074
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 20.074,
+          "e": 20.234
+        },
+        {
+          "word": "plastic",
+          "spoken": "plastic",
+          "s": 20.234,
+          "e": 20.795
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 20.795,
+          "e": 21.116
+        },
+        {
+          "word": "flows",
+          "spoken": "flows",
+          "s": 21.116,
+          "e": 21.516
+        },
+        {
+          "word": "inward",
+          "spoken": "inward",
+          "s": 21.516,
+          "e": 21.997
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 21.997,
+          "e": 22.238
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 22.238,
+          "e": 22.798
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 22.798,
+          "e": 23.039
+        },
+        {
+          "word": "hole",
+          "spoken": "hole",
+          "s": 23.039,
+          "e": 23.359
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 23.359,
+          "e": 23.68
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Now a gyrotron fires millimeter waves down the borehole.",
+      "spoken": "Now a gyrotron fires millimeter waves down the borehole.",
+      "s": 23.725,
+      "e": 28.075,
+      "words": [
+        {
+          "word": "Now",
+          "spoken": "Now",
+          "s": 23.725,
+          "e": 23.997
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 23.997,
+          "e": 24.178
+        },
+        {
+          "word": "gyrotron",
+          "spoken": "gyrotron",
+          "s": 24.178,
+          "e": 24.903
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 24.903,
+          "e": 25.356
+        },
+        {
+          "word": "millimeter",
+          "spoken": "millimeter",
+          "s": 25.356,
+          "e": 26.263
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 26.263,
+          "e": 26.716
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 26.716,
+          "e": 27.078
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.078,
+          "e": 27.35
+        },
+        {
+          "word": "borehole.",
+          "spoken": "borehole.",
+          "s": 27.35,
+          "e": 28.075
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Zero contact — [two thousand Celsius|2,000°C] beams vaporize granite into rising ash.",
+      "spoken": "Zero contact — two thousand Celsius beams vaporize granite into rising ash.",
+      "s": 28.12,
+      "e": 34.27,
+      "words": [
+        {
+          "word": "Zero",
+          "spoken": "Zero",
+          "s": 28.12,
+          "e": 28.504
+        },
+        {
+          "word": "contact",
+          "spoken": "contact",
+          "s": 28.504,
+          "e": 29.177
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 29.177,
+          "e": 29.369
+        },
+        {
+          "word": "2,000°C",
+          "spoken": "two thousand Celsius",
+          "s": 29.369,
+          "e": 31.099
+        },
+        {
+          "word": "beams",
+          "spoken": "beams",
+          "s": 31.099,
+          "e": 31.579
+        },
+        {
+          "word": "vaporize",
+          "spoken": "vaporize",
+          "s": 31.579,
+          "e": 32.348
+        },
+        {
+          "word": "granite",
+          "spoken": "granite",
+          "s": 32.348,
+          "e": 33.021
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 33.021,
+          "e": 33.405
+        },
+        {
+          "word": "rising",
+          "spoken": "rising",
+          "s": 33.405,
+          "e": 33.982
+        },
+        {
+          "word": "ash.",
+          "spoken": "ash.",
+          "s": 33.982,
+          "e": 34.27
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Better steel or contactless beams — which beats this melting bit?",
+      "spoken": "Better steel or contactless beams — which beats this melting bit?",
+      "s": 34.315,
+      "e": 39.04,
+      "words": [
+        {
+          "word": "Better",
+          "spoken": "Better",
+          "s": 34.315,
+          "e": 34.83
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 34.83,
+          "e": 35.26
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.26,
+          "e": 35.432
+        },
+        {
+          "word": "contactless",
+          "spoken": "contactless",
+          "s": 35.432,
+          "e": 36.377
+        },
+        {
+          "word": "beams",
+          "spoken": "beams",
+          "s": 36.377,
+          "e": 36.806
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 36.806,
+          "e": 36.978
+        },
+        {
+          "word": "which",
+          "spoken": "which",
+          "s": 36.978,
+          "e": 37.408
+        },
+        {
+          "word": "beats",
+          "spoken": "beats",
+          "s": 37.408,
+          "e": 37.837
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 37.837,
+          "e": 38.181
+        },
+        {
+          "word": "melting",
+          "spoken": "melting",
+          "s": 38.181,
+          "e": 38.782
+        },
+        {
+          "word": "bit?",
+          "spoken": "bit?",
+          "s": 38.782,
+          "e": 39.04
+        }
+      ]
+    }
+  ]
+}

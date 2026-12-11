@@ -1,0 +1,1151 @@
+{
+  "episode": "e14",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 72.17,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture this satellite as a giant spotlight, but it has no bulb and still lights the ground at night.",
+      "spoken": "You picture this satellite as a giant spotlight, but it has no bulb and still lights the ground at night.",
+      "s": 0,
+      "e": 7.025,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.248
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.248,
+          "e": 0.826
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 0.826,
+          "e": 1.157
+        },
+        {
+          "word": "satellite",
+          "spoken": "satellite",
+          "s": 1.157,
+          "e": 1.901
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 1.901,
+          "e": 2.066
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 2.066,
+          "e": 2.231
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 2.231,
+          "e": 2.645
+        },
+        {
+          "word": "spotlight,",
+          "spoken": "spotlight,",
+          "s": 2.645,
+          "e": 3.389
+        },
+        {
+          "word": "but",
+          "spoken": "but",
+          "s": 3.389,
+          "e": 3.636
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 3.636,
+          "e": 3.802
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 3.802,
+          "e": 4.05
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 4.05,
+          "e": 4.215
+        },
+        {
+          "word": "bulb",
+          "spoken": "bulb",
+          "s": 4.215,
+          "e": 4.546
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 4.546,
+          "e": 4.794
+        },
+        {
+          "word": "still",
+          "spoken": "still",
+          "s": 4.794,
+          "e": 5.207
+        },
+        {
+          "word": "lights",
+          "spoken": "lights",
+          "s": 5.207,
+          "e": 5.703
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 5.703,
+          "e": 5.951
+        },
+        {
+          "word": "ground",
+          "spoken": "ground",
+          "s": 5.951,
+          "e": 6.446
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 6.446,
+          "e": 6.612
+        },
+        {
+          "word": "night.",
+          "spoken": "night.",
+          "s": 6.612,
+          "e": 7.025
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A tennis-court-sized foil mirror hangs over this dark solar farm.",
+      "spoken": "A tennis-court-sized foil mirror hangs over this dark solar farm.",
+      "s": 7.085,
+      "e": 12.11,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 7.085,
+          "e": 7.271
+        },
+        {
+          "word": "tennis-court-sized",
+          "spoken": "tennis-court-sized",
+          "s": 7.271,
+          "e": 8.76
+        },
+        {
+          "word": "foil",
+          "spoken": "foil",
+          "s": 8.76,
+          "e": 9.132
+        },
+        {
+          "word": "mirror",
+          "spoken": "mirror",
+          "s": 9.132,
+          "e": 9.691
+        },
+        {
+          "word": "hangs",
+          "spoken": "hangs",
+          "s": 9.691,
+          "e": 10.156
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 10.156,
+          "e": 10.528
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 10.528,
+          "e": 10.9
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 10.9,
+          "e": 11.272
+        },
+        {
+          "word": "solar",
+          "spoken": "solar",
+          "s": 11.272,
+          "e": 11.738
+        },
+        {
+          "word": "farm.",
+          "spoken": "farm.",
+          "s": 11.738,
+          "e": 12.11
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Swing sideways: [six hundred kilometres|600 km] up, sunlight still blazes, but the ground below is dark.",
+      "spoken": "Swing sideways: six hundred kilometres up, sunlight still blazes, but the ground below is dark.",
+      "s": 12.17,
+      "e": 19.52,
+      "words": [
+        {
+          "word": "Swing",
+          "spoken": "Swing",
+          "s": 12.17,
+          "e": 12.647
+        },
+        {
+          "word": "sideways:",
+          "spoken": "sideways:",
+          "s": 12.647,
+          "e": 13.411
+        },
+        {
+          "word": "600 km",
+          "spoken": "six hundred kilometres",
+          "s": 13.411,
+          "e": 15.32
+        },
+        {
+          "word": "up,",
+          "spoken": "up,",
+          "s": 15.32,
+          "e": 15.511
+        },
+        {
+          "word": "sunlight",
+          "spoken": "sunlight",
+          "s": 15.511,
+          "e": 16.275
+        },
+        {
+          "word": "still",
+          "spoken": "still",
+          "s": 16.275,
+          "e": 16.752
+        },
+        {
+          "word": "blazes,",
+          "spoken": "blazes,",
+          "s": 16.752,
+          "e": 17.325
+        },
+        {
+          "word": "but",
+          "spoken": "but",
+          "s": 17.325,
+          "e": 17.611
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 17.611,
+          "e": 17.897
+        },
+        {
+          "word": "ground",
+          "spoken": "ground",
+          "s": 17.897,
+          "e": 18.47
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 18.47,
+          "e": 18.947
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 18.947,
+          "e": 19.138
+        },
+        {
+          "word": "dark.",
+          "spoken": "dark.",
+          "s": 19.138,
+          "e": 19.52
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "So where does daylight go once your day is finished? Onto this mirror.",
+      "spoken": "So where does daylight go once your day is finished? Onto this mirror.",
+      "s": 19.65,
+      "e": 24.45,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 19.65,
+          "e": 19.821
+        },
+        {
+          "word": "where",
+          "spoken": "where",
+          "s": 19.821,
+          "e": 20.25
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 20.25,
+          "e": 20.593
+        },
+        {
+          "word": "daylight",
+          "spoken": "daylight",
+          "s": 20.593,
+          "e": 21.279
+        },
+        {
+          "word": "go",
+          "spoken": "go",
+          "s": 21.279,
+          "e": 21.45
+        },
+        {
+          "word": "once",
+          "spoken": "once",
+          "s": 21.45,
+          "e": 21.793
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 21.793,
+          "e": 22.136
+        },
+        {
+          "word": "day",
+          "spoken": "day",
+          "s": 22.136,
+          "e": 22.393
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 22.393,
+          "e": 22.564
+        },
+        {
+          "word": "finished?",
+          "spoken": "finished?",
+          "s": 22.564,
+          "e": 23.25
+        },
+        {
+          "word": "Onto",
+          "spoken": "Onto",
+          "s": 23.25,
+          "e": 23.593
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 23.593,
+          "e": 23.936
+        },
+        {
+          "word": "mirror.",
+          "spoken": "mirror.",
+          "s": 23.936,
+          "e": 24.45
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "It tilts and flings that beam back down onto the panels.",
+      "spoken": "It tilts and flings that beam back down onto the panels.",
+      "s": 24.51,
+      "e": 28.66,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 24.51,
+          "e": 24.694
+        },
+        {
+          "word": "tilts",
+          "spoken": "tilts",
+          "s": 24.694,
+          "e": 25.156
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 25.156,
+          "e": 25.432
+        },
+        {
+          "word": "flings",
+          "spoken": "flings",
+          "s": 25.432,
+          "e": 25.986
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 25.986,
+          "e": 26.354
+        },
+        {
+          "word": "beam",
+          "spoken": "beam",
+          "s": 26.354,
+          "e": 26.723
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 26.723,
+          "e": 27.092
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 27.092,
+          "e": 27.461
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 27.461,
+          "e": 27.83
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.83,
+          "e": 28.107
+        },
+        {
+          "word": "panels.",
+          "spoken": "panels.",
+          "s": 28.107,
+          "e": 28.66
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "The first test craft, [Earendil one|EARENDIL-1], is built to carry it.",
+      "spoken": "The first test craft, Earendil one, is built to carry it.",
+      "s": 28.72,
+      "e": 32.87,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 28.72,
+          "e": 28.991
+        },
+        {
+          "word": "first",
+          "spoken": "first",
+          "s": 28.991,
+          "e": 29.442
+        },
+        {
+          "word": "test",
+          "spoken": "test",
+          "s": 29.442,
+          "e": 29.803
+        },
+        {
+          "word": "craft,",
+          "spoken": "craft,",
+          "s": 29.803,
+          "e": 30.254
+        },
+        {
+          "word": "EARENDIL-1",
+          "spoken": "Earendil one",
+          "s": 30.254,
+          "e": 31.246
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 31.246,
+          "e": 31.427
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 31.427,
+          "e": 31.607
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 31.607,
+          "e": 32.058
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 32.058,
+          "e": 32.238
+        },
+        {
+          "word": "carry",
+          "spoken": "carry",
+          "s": 32.238,
+          "e": 32.69
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 32.69,
+          "e": 32.87
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "So you'd aim it at one rooftop, like a laser pointer.",
+      "spoken": "So you'd aim it at one rooftop, like a laser pointer.",
+      "s": 33,
+      "e": 37.1,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 33,
+          "e": 33.2
+        },
+        {
+          "word": "you'd",
+          "spoken": "you'd",
+          "s": 33.2,
+          "e": 33.6
+        },
+        {
+          "word": "aim",
+          "spoken": "aim",
+          "s": 33.6,
+          "e": 33.9
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 33.9,
+          "e": 34.1
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 34.1,
+          "e": 34.3
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 34.3,
+          "e": 34.6
+        },
+        {
+          "word": "rooftop,",
+          "spoken": "rooftop,",
+          "s": 34.6,
+          "e": 35.3
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 35.3,
+          "e": 35.7
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 35.7,
+          "e": 35.9
+        },
+        {
+          "word": "laser",
+          "spoken": "laser",
+          "s": 35.9,
+          "e": 36.4
+        },
+        {
+          "word": "pointer.",
+          "spoken": "pointer.",
+          "s": 36.4,
+          "e": 37.1
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "But here's the twist.",
+      "spoken": "But here's the twist.",
+      "s": 37.23,
+      "e": 39.155,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 37.23,
+          "e": 37.591
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 37.591,
+          "e": 38.192
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 38.192,
+          "e": 38.553
+        },
+        {
+          "word": "twist.",
+          "spoken": "twist.",
+          "s": 38.553,
+          "e": 39.155
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "The sun is a disc [half a degree|0.5°] wide, so every bounced ray fans out.",
+      "spoken": "The sun is a disc half a degree wide, so every bounced ray fans out.",
+      "s": 39.215,
+      "e": 44.44,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 39.215,
+          "e": 39.511
+        },
+        {
+          "word": "sun",
+          "spoken": "sun",
+          "s": 39.511,
+          "e": 39.807
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 39.807,
+          "e": 40.004
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 40.004,
+          "e": 40.201
+        },
+        {
+          "word": "disc",
+          "spoken": "disc",
+          "s": 40.201,
+          "e": 40.595
+        },
+        {
+          "word": "0.5°",
+          "spoken": "half a degree",
+          "s": 40.595,
+          "e": 41.68
+        },
+        {
+          "word": "wide,",
+          "spoken": "wide,",
+          "s": 41.68,
+          "e": 42.074
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 42.074,
+          "e": 42.271
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 42.271,
+          "e": 42.764
+        },
+        {
+          "word": "bounced",
+          "spoken": "bounced",
+          "s": 42.764,
+          "e": 43.454
+        },
+        {
+          "word": "ray",
+          "spoken": "ray",
+          "s": 43.454,
+          "e": 43.75
+        },
+        {
+          "word": "fans",
+          "spoken": "fans",
+          "s": 43.75,
+          "e": 44.144
+        },
+        {
+          "word": "out.",
+          "spoken": "out.",
+          "s": 44.144,
+          "e": 44.44
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "From [six hundred kilometres|600 km], that cone lands at least [five kilometres|5 km] across.",
+      "spoken": "From six hundred kilometres, that cone lands at least five kilometres across.",
+      "s": 44.5,
+      "e": 50.025,
+      "words": [
+        {
+          "word": "From",
+          "spoken": "From",
+          "s": 44.5,
+          "e": 44.835
+        },
+        {
+          "word": "600 km",
+          "spoken": "six hundred kilometres",
+          "s": 44.835,
+          "e": 46.509
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 46.509,
+          "e": 46.677
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 46.677,
+          "e": 47.011
+        },
+        {
+          "word": "cone",
+          "spoken": "cone",
+          "s": 47.011,
+          "e": 47.346
+        },
+        {
+          "word": "lands",
+          "spoken": "lands",
+          "s": 47.346,
+          "e": 47.765
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 47.765,
+          "e": 47.932
+        },
+        {
+          "word": "least",
+          "spoken": "least",
+          "s": 47.932,
+          "e": 48.351
+        },
+        {
+          "word": "5 km",
+          "spoken": "five kilometres",
+          "s": 48.351,
+          "e": 49.523
+        },
+        {
+          "word": "across.",
+          "spoken": "across.",
+          "s": 49.523,
+          "e": 50.025
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "You just lit a whole town, not one roof.",
+      "spoken": "You just lit a whole town, not one roof.",
+      "s": 50.085,
+      "e": 53.31,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 50.085,
+          "e": 50.397
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 50.397,
+          "e": 50.813
+        },
+        {
+          "word": "lit",
+          "spoken": "lit",
+          "s": 50.813,
+          "e": 51.125
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 51.125,
+          "e": 51.333
+        },
+        {
+          "word": "whole",
+          "spoken": "whole",
+          "s": 51.333,
+          "e": 51.854
+        },
+        {
+          "word": "town,",
+          "spoken": "town,",
+          "s": 51.854,
+          "e": 52.27
+        },
+        {
+          "word": "not",
+          "spoken": "not",
+          "s": 52.27,
+          "e": 52.582
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 52.582,
+          "e": 52.894
+        },
+        {
+          "word": "roof.",
+          "spoken": "roof.",
+          "s": 52.894,
+          "e": 53.31
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "That glow spills into the night sky — why astronomers are pushing back.",
+      "spoken": "That glow spills into the night sky — why astronomers are pushing back.",
+      "s": 53.37,
+      "e": 58.57,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 53.37,
+          "e": 53.723
+        },
+        {
+          "word": "glow",
+          "spoken": "glow",
+          "s": 53.723,
+          "e": 54.075
+        },
+        {
+          "word": "spills",
+          "spoken": "spills",
+          "s": 54.075,
+          "e": 54.604
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 54.604,
+          "e": 54.956
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 54.956,
+          "e": 55.221
+        },
+        {
+          "word": "night",
+          "spoken": "night",
+          "s": 55.221,
+          "e": 55.662
+        },
+        {
+          "word": "sky",
+          "spoken": "sky",
+          "s": 55.662,
+          "e": 55.926
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 55.926,
+          "e": 56.102
+        },
+        {
+          "word": "why",
+          "spoken": "why",
+          "s": 56.102,
+          "e": 56.367
+        },
+        {
+          "word": "astronomers",
+          "spoken": "astronomers",
+          "s": 56.367,
+          "e": 57.336
+        },
+        {
+          "word": "are",
+          "spoken": "are",
+          "s": 57.336,
+          "e": 57.601
+        },
+        {
+          "word": "pushing",
+          "spoken": "pushing",
+          "s": 57.601,
+          "e": 58.217
+        },
+        {
+          "word": "back.",
+          "spoken": "back.",
+          "s": 58.217,
+          "e": 58.57
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Each mirror also streaks overhead in minutes, dragging its patch away.",
+      "spoken": "Each mirror also streaks overhead in minutes, dragging its patch away.",
+      "s": 58.63,
+      "e": 63.655,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 58.63,
+          "e": 58.977
+        },
+        {
+          "word": "mirror",
+          "spoken": "mirror",
+          "s": 58.977,
+          "e": 59.496
+        },
+        {
+          "word": "also",
+          "spoken": "also",
+          "s": 59.496,
+          "e": 59.843
+        },
+        {
+          "word": "streaks",
+          "spoken": "streaks",
+          "s": 59.843,
+          "e": 60.449
+        },
+        {
+          "word": "overhead",
+          "spoken": "overhead",
+          "s": 60.449,
+          "e": 61.143
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 61.143,
+          "e": 61.316
+        },
+        {
+          "word": "minutes,",
+          "spoken": "minutes,",
+          "s": 61.316,
+          "e": 61.922
+        },
+        {
+          "word": "dragging",
+          "spoken": "dragging",
+          "s": 61.922,
+          "e": 62.615
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 62.615,
+          "e": 62.875
+        },
+        {
+          "word": "patch",
+          "spoken": "patch",
+          "s": 62.875,
+          "e": 63.308
+        },
+        {
+          "word": "away.",
+          "spoken": "away.",
+          "s": 63.308,
+          "e": 63.655
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "So for steady light, the company wants about [four thousand|4,000] mirrors.",
+      "spoken": "So for steady light, the company wants about four thousand mirrors.",
+      "s": 63.785,
+      "e": 68.66,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 63.785,
+          "e": 63.962
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 63.962,
+          "e": 64.228
+        },
+        {
+          "word": "steady",
+          "spoken": "steady",
+          "s": 64.228,
+          "e": 64.76
+        },
+        {
+          "word": "light,",
+          "spoken": "light,",
+          "s": 64.76,
+          "e": 65.203
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 65.203,
+          "e": 65.469
+        },
+        {
+          "word": "company",
+          "spoken": "company",
+          "s": 65.469,
+          "e": 66.09
+        },
+        {
+          "word": "wants",
+          "spoken": "wants",
+          "s": 66.09,
+          "e": 66.533
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 66.533,
+          "e": 66.976
+        },
+        {
+          "word": "4,000",
+          "spoken": "four thousand",
+          "s": 66.976,
+          "e": 68.04
+        },
+        {
+          "word": "mirrors.",
+          "spoken": "mirrors.",
+          "s": 68.04,
+          "e": 68.66
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "No bulb anywhere — just the sun, bounced back.",
+      "spoken": "No bulb anywhere — just the sun, bounced back.",
+      "s": 68.72,
+      "e": 72.17,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 68.72,
+          "e": 68.906
+        },
+        {
+          "word": "bulb",
+          "spoken": "bulb",
+          "s": 68.906,
+          "e": 69.279
+        },
+        {
+          "word": "anywhere",
+          "spoken": "anywhere",
+          "s": 69.279,
+          "e": 70.025
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 70.025,
+          "e": 70.212
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 70.212,
+          "e": 70.585
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 70.585,
+          "e": 70.865
+        },
+        {
+          "word": "sun,",
+          "spoken": "sun,",
+          "s": 70.865,
+          "e": 71.144
+        },
+        {
+          "word": "bounced",
+          "spoken": "bounced",
+          "s": 71.144,
+          "e": 71.797
+        },
+        {
+          "word": "back.",
+          "spoken": "back.",
+          "s": 71.797,
+          "e": 72.17
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "episode": "e24",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 48.82,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This bullet train outruns highway cars, yet it crashes without chunky airplane wheels.",
+      "spoken": "This bullet train outruns highway cars, yet it crashes without chunky airplane wheels.",
+      "s": 0,
+      "e": 6.35,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.353
+        },
+        {
+          "word": "bullet",
+          "spoken": "bullet",
+          "s": 0.353,
+          "e": 0.882
+        },
+        {
+          "word": "train",
+          "spoken": "train",
+          "s": 0.882,
+          "e": 1.323
+        },
+        {
+          "word": "outruns",
+          "spoken": "outruns",
+          "s": 1.323,
+          "e": 1.94
+        },
+        {
+          "word": "highway",
+          "spoken": "highway",
+          "s": 1.94,
+          "e": 2.558
+        },
+        {
+          "word": "cars,",
+          "spoken": "cars,",
+          "s": 2.558,
+          "e": 2.91
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.91,
+          "e": 3.175
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 3.175,
+          "e": 3.351
+        },
+        {
+          "word": "crashes",
+          "spoken": "crashes",
+          "s": 3.351,
+          "e": 3.969
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 3.969,
+          "e": 4.586
+        },
+        {
+          "word": "chunky",
+          "spoken": "chunky",
+          "s": 4.586,
+          "e": 5.115
+        },
+        {
+          "word": "airplane",
+          "spoken": "airplane",
+          "s": 5.115,
+          "e": 5.821
+        },
+        {
+          "word": "wheels.",
+          "spoken": "wheels.",
+          "s": 5.821,
+          "e": 6.35
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Static opposing magnets flip sideways into the rail within milliseconds.",
+      "spoken": "Static opposing magnets flip sideways into the rail within milliseconds.",
+      "s": 6.41,
+      "e": 11.66,
+      "words": [
+        {
+          "word": "Static",
+          "spoken": "Static",
+          "s": 6.41,
+          "e": 6.918
+        },
+        {
+          "word": "opposing",
+          "spoken": "opposing",
+          "s": 6.918,
+          "e": 7.595
+        },
+        {
+          "word": "magnets",
+          "spoken": "magnets",
+          "s": 7.595,
+          "e": 8.188
+        },
+        {
+          "word": "flip",
+          "spoken": "flip",
+          "s": 8.188,
+          "e": 8.527
+        },
+        {
+          "word": "sideways",
+          "spoken": "sideways",
+          "s": 8.527,
+          "e": 9.204
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 9.204,
+          "e": 9.543
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 9.543,
+          "e": 9.797
+        },
+        {
+          "word": "rail",
+          "spoken": "rail",
+          "s": 9.797,
+          "e": 10.136
+        },
+        {
+          "word": "within",
+          "spoken": "within",
+          "s": 10.136,
+          "e": 10.644
+        },
+        {
+          "word": "milliseconds.",
+          "spoken": "milliseconds.",
+          "s": 10.644,
+          "e": 11.66
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside this hull, liquid helium chills superconducting coils to [minus two sixty-nine Celsius|-269°C].",
+      "spoken": "Inside this hull, liquid helium chills superconducting coils to minus two sixty-nine Celsius.",
+      "s": 11.72,
+      "e": 19.145,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 11.72,
+          "e": 12.277
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 12.277,
+          "e": 12.648
+        },
+        {
+          "word": "hull,",
+          "spoken": "hull,",
+          "s": 12.648,
+          "e": 13.019
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 13.019,
+          "e": 13.576
+        },
+        {
+          "word": "helium",
+          "spoken": "helium",
+          "s": 13.576,
+          "e": 14.133
+        },
+        {
+          "word": "chills",
+          "spoken": "chills",
+          "s": 14.133,
+          "e": 14.69
+        },
+        {
+          "word": "superconducting",
+          "spoken": "superconducting",
+          "s": 14.69,
+          "e": 16.082
+        },
+        {
+          "word": "coils",
+          "spoken": "coils",
+          "s": 16.082,
+          "e": 16.546
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 16.546,
+          "e": 16.732
+        },
+        {
+          "word": "-269°C",
+          "spoken": "minus two sixty-nine Celsius",
+          "s": 16.732,
+          "e": 18.959
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 18.959,
+          "e": 19.145
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "They sweep past figure-eight copper loops built into the guideway walls.",
+      "spoken": "They sweep past figure-eight copper loops built into the guideway walls.",
+      "s": 19.205,
+      "e": 23.93,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 19.205,
+          "e": 19.52
+        },
+        {
+          "word": "sweep",
+          "spoken": "sweep",
+          "s": 19.52,
+          "e": 19.914
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 19.914,
+          "e": 20.229
+        },
+        {
+          "word": "figure-eight",
+          "spoken": "figure-eight",
+          "s": 20.229,
+          "e": 21.095
+        },
+        {
+          "word": "copper",
+          "spoken": "copper",
+          "s": 21.095,
+          "e": 21.568
+        },
+        {
+          "word": "loops",
+          "spoken": "loops",
+          "s": 21.568,
+          "e": 21.961
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 21.961,
+          "e": 22.355
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 22.355,
+          "e": 22.67
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 22.67,
+          "e": 22.906
+        },
+        {
+          "word": "guideway",
+          "spoken": "guideway",
+          "s": 22.906,
+          "e": 23.536
+        },
+        {
+          "word": "walls.",
+          "spoken": "walls.",
+          "s": 23.536,
+          "e": 23.93
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Stopped, they generate zero lift, so you roll on tires to [one fifty K P H|150 km/h].",
+      "spoken": "Stopped, they generate zero lift, so you roll on tires to one fifty K P H.",
+      "s": 23.99,
+      "e": 29.99,
+      "words": [
+        {
+          "word": "Stopped,",
+          "spoken": "Stopped,",
+          "s": 23.99,
+          "e": 24.714
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 24.714,
+          "e": 25.128
+        },
+        {
+          "word": "generate",
+          "spoken": "generate",
+          "s": 25.128,
+          "e": 25.956
+        },
+        {
+          "word": "zero",
+          "spoken": "zero",
+          "s": 25.956,
+          "e": 26.369
+        },
+        {
+          "word": "lift,",
+          "spoken": "lift,",
+          "s": 26.369,
+          "e": 26.783
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 26.783,
+          "e": 26.99
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 26.99,
+          "e": 27.3
+        },
+        {
+          "word": "roll",
+          "spoken": "roll",
+          "s": 27.3,
+          "e": 27.714
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 27.714,
+          "e": 27.921
+        },
+        {
+          "word": "tires",
+          "spoken": "tires",
+          "s": 27.921,
+          "e": 28.438
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 28.438,
+          "e": 28.645
+        },
+        {
+          "word": "150 km/h",
+          "spoken": "one fifty K P H",
+          "s": 28.645,
+          "e": 29.783
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 29.783,
+          "e": 29.99
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "At speed, opposing eddy currents turn wall loops into magnetic spring cushions.",
+      "spoken": "At speed, opposing eddy currents turn wall loops into magnetic spring cushions.",
+      "s": 30.05,
+      "e": 35.575,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 30.05,
+          "e": 30.217
+        },
+        {
+          "word": "speed,",
+          "spoken": "speed,",
+          "s": 30.217,
+          "e": 30.636
+        },
+        {
+          "word": "opposing",
+          "spoken": "opposing",
+          "s": 30.636,
+          "e": 31.306
+        },
+        {
+          "word": "eddy",
+          "spoken": "eddy",
+          "s": 31.306,
+          "e": 31.641
+        },
+        {
+          "word": "currents",
+          "spoken": "currents",
+          "s": 31.641,
+          "e": 32.31
+        },
+        {
+          "word": "turn",
+          "spoken": "turn",
+          "s": 32.31,
+          "e": 32.645
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 32.645,
+          "e": 32.98
+        },
+        {
+          "word": "loops",
+          "spoken": "loops",
+          "s": 32.98,
+          "e": 33.398
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 33.398,
+          "e": 33.733
+        },
+        {
+          "word": "magnetic",
+          "spoken": "magnetic",
+          "s": 33.733,
+          "e": 34.403
+        },
+        {
+          "word": "spring",
+          "spoken": "spring",
+          "s": 34.403,
+          "e": 34.905
+        },
+        {
+          "word": "cushions.",
+          "spoken": "cushions.",
+          "s": 34.905,
+          "e": 35.575
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "[Four hundred tons|400 tons] lift off, wheels retract, and you hit [six hundred K P H|600 km/h].",
+      "spoken": "Four hundred tons lift off, wheels retract, and you hit six hundred K P H.",
+      "s": 35.635,
+      "e": 41.81,
+      "words": [
+        {
+          "word": "400 tons",
+          "spoken": "Four hundred tons",
+          "s": 35.635,
+          "e": 37.205
+        },
+        {
+          "word": "lift",
+          "spoken": "lift",
+          "s": 37.205,
+          "e": 37.624
+        },
+        {
+          "word": "off,",
+          "spoken": "off,",
+          "s": 37.624,
+          "e": 37.938
+        },
+        {
+          "word": "wheels",
+          "spoken": "wheels",
+          "s": 37.938,
+          "e": 38.566
+        },
+        {
+          "word": "retract,",
+          "spoken": "retract,",
+          "s": 38.566,
+          "e": 39.298
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 39.298,
+          "e": 39.612
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 39.612,
+          "e": 39.926
+        },
+        {
+          "word": "hit",
+          "spoken": "hit",
+          "s": 39.926,
+          "e": 40.24
+        },
+        {
+          "word": "600 km/h",
+          "spoken": "six hundred K P H",
+          "s": 40.24,
+          "e": 41.601
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 41.601,
+          "e": 41.81
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Brake below [one fifty|150] and those wheels drop again—would you trust floating magnets or steel rails?",
+      "spoken": "Brake below one fifty and those wheels drop again—would you trust floating magnets or steel rails?",
+      "s": 41.87,
+      "e": 48.82,
+      "words": [
+        {
+          "word": "Brake",
+          "spoken": "Brake",
+          "s": 41.87,
+          "e": 42.299
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 42.299,
+          "e": 42.728
+        },
+        {
+          "word": "150",
+          "spoken": "one fifty",
+          "s": 42.728,
+          "e": 43.414
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 43.414,
+          "e": 43.672
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 43.672,
+          "e": 44.101
+        },
+        {
+          "word": "wheels",
+          "spoken": "wheels",
+          "s": 44.101,
+          "e": 44.616
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 44.616,
+          "e": 44.959
+        },
+        {
+          "word": "again—would",
+          "spoken": "again—would",
+          "s": 44.959,
+          "e": 45.817
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 45.817,
+          "e": 46.074
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 46.074,
+          "e": 46.503
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 46.503,
+          "e": 47.19
+        },
+        {
+          "word": "magnets",
+          "spoken": "magnets",
+          "s": 47.19,
+          "e": 47.79
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 47.79,
+          "e": 47.962
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 47.962,
+          "e": 48.391
+        },
+        {
+          "word": "rails?",
+          "spoken": "rails?",
+          "s": 48.391,
+          "e": 48.82
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1091 @@
+{
+  "episode": "e13",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 79.205,
+  "lines": [
+    {
+      "index": 0,
+      "text": "If you stood beside this autobahn, you'd bet the road dies first.",
+      "spoken": "If you stood beside this autobahn, you'd bet the road dies first.",
+      "s": 0,
+      "e": 4.85,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 0,
+          "e": 0.19
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 0.19,
+          "e": 0.475
+        },
+        {
+          "word": "stood",
+          "spoken": "stood",
+          "s": 0.475,
+          "e": 0.951
+        },
+        {
+          "word": "beside",
+          "spoken": "beside",
+          "s": 0.951,
+          "e": 1.522
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 1.522,
+          "e": 1.902
+        },
+        {
+          "word": "autobahn,",
+          "spoken": "autobahn,",
+          "s": 1.902,
+          "e": 2.663
+        },
+        {
+          "word": "you'd",
+          "spoken": "you'd",
+          "s": 2.663,
+          "e": 3.043
+        },
+        {
+          "word": "bet",
+          "spoken": "bet",
+          "s": 3.043,
+          "e": 3.328
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 3.328,
+          "e": 3.614
+        },
+        {
+          "word": "road",
+          "spoken": "road",
+          "s": 3.614,
+          "e": 3.994
+        },
+        {
+          "word": "dies",
+          "spoken": "dies",
+          "s": 3.994,
+          "e": 4.375
+        },
+        {
+          "word": "first.",
+          "spoken": "first.",
+          "s": 4.375,
+          "e": 4.85
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "You probably picture this [thirteen-thousand-five-hundred-ton|13,500-ton] digger crushing it flat — watch the gauges.",
+      "spoken": "You probably picture this thirteen-thousand-five-hundred-ton digger crushing it flat — watch the gauges.",
+      "s": 4.91,
+      "e": 12.31,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 4.91,
+          "e": 5.162
+        },
+        {
+          "word": "probably",
+          "spoken": "probably",
+          "s": 5.162,
+          "e": 5.835
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 5.835,
+          "e": 6.424
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 6.424,
+          "e": 6.76
+        },
+        {
+          "word": "13,500-ton",
+          "spoken": "thirteen-thousand-five-hundred-ton",
+          "s": 6.76,
+          "e": 9.283
+        },
+        {
+          "word": "digger",
+          "spoken": "digger",
+          "s": 9.283,
+          "e": 9.787
+        },
+        {
+          "word": "crushing",
+          "spoken": "crushing",
+          "s": 9.787,
+          "e": 10.46
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 10.46,
+          "e": 10.628
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 10.628,
+          "e": 10.965
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 10.965,
+          "e": 11.133
+        },
+        {
+          "word": "watch",
+          "spoken": "watch",
+          "s": 11.133,
+          "e": 11.553
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.553,
+          "e": 11.805
+        },
+        {
+          "word": "gauges.",
+          "spoken": "gauges.",
+          "s": 11.805,
+          "e": 12.31
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your hatchback's tyre presses about [two point two|2.2] kilos on every square centimetre.",
+      "spoken": "Your hatchback's tyre presses about two point two kilos on every square centimetre.",
+      "s": 12.37,
+      "e": 18.545,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 12.37,
+          "e": 12.728
+        },
+        {
+          "word": "hatchback's",
+          "spoken": "hatchback's",
+          "s": 12.728,
+          "e": 13.623
+        },
+        {
+          "word": "tyre",
+          "spoken": "tyre",
+          "s": 13.623,
+          "e": 13.981
+        },
+        {
+          "word": "presses",
+          "spoken": "presses",
+          "s": 13.981,
+          "e": 14.607
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 14.607,
+          "e": 15.055
+        },
+        {
+          "word": "2.2",
+          "spoken": "two point two",
+          "s": 15.055,
+          "e": 16.039
+        },
+        {
+          "word": "kilos",
+          "spoken": "kilos",
+          "s": 16.039,
+          "e": 16.487
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 16.487,
+          "e": 16.666
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 16.666,
+          "e": 17.113
+        },
+        {
+          "word": "square",
+          "spoken": "square",
+          "s": 17.113,
+          "e": 17.65
+        },
+        {
+          "word": "centimetre.",
+          "spoken": "centimetre.",
+          "s": 17.65,
+          "e": 18.545
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "[Bagger two eighty-eight|Bagger 288]'s crawler track? Just [one point seven|1.7].",
+      "spoken": "Bagger two eighty-eight's crawler track? Just one point seven.",
+      "s": 18.605,
+      "e": 23.18,
+      "words": [
+        {
+          "word": "Bagger 288",
+          "spoken": "Bagger two eighty-eight",
+          "s": 18.605,
+          "e": 20.331
+        },
+        {
+          "word": "'s",
+          "spoken": "'s",
+          "s": 20.331,
+          "e": 20.504
+        },
+        {
+          "word": "crawler",
+          "spoken": "crawler",
+          "s": 20.504,
+          "e": 21.108
+        },
+        {
+          "word": "track?",
+          "spoken": "track?",
+          "s": 21.108,
+          "e": 21.54
+        },
+        {
+          "word": "Just",
+          "spoken": "Just",
+          "s": 21.54,
+          "e": 21.885
+        },
+        {
+          "word": "1.7",
+          "spoken": "one point seven",
+          "s": 21.885,
+          "e": 23.007
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 23.007,
+          "e": 23.18
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Lighter than your car.",
+      "spoken": "Lighter than your car.",
+      "s": 23.24,
+      "e": 25.315,
+      "words": [
+        {
+          "word": "Lighter",
+          "spoken": "Lighter",
+          "s": 23.24,
+          "e": 24.047
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 24.047,
+          "e": 24.508
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 24.508,
+          "e": 24.969
+        },
+        {
+          "word": "car.",
+          "spoken": "car.",
+          "s": 24.969,
+          "e": 25.315
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "So you slice the steel open.",
+      "spoken": "So you slice the steel open.",
+      "s": 25.445,
+      "e": 27.895,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 25.445,
+          "e": 25.668
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 25.668,
+          "e": 26.002
+        },
+        {
+          "word": "slice",
+          "spoken": "slice",
+          "s": 26.002,
+          "e": 26.559
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 26.559,
+          "e": 26.893
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 26.893,
+          "e": 27.45
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 27.45,
+          "e": 27.895
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Underneath sit [twelve|12] crawler units, each [three point eight|3.8] metres wide, sharing the load.",
+      "spoken": "Underneath sit twelve crawler units, each three point eight metres wide, sharing the load.",
+      "s": 27.955,
+      "e": 34.48,
+      "words": [
+        {
+          "word": "Underneath",
+          "spoken": "Underneath",
+          "s": 27.955,
+          "e": 28.837
+        },
+        {
+          "word": "sit",
+          "spoken": "sit",
+          "s": 28.837,
+          "e": 29.101
+        },
+        {
+          "word": "12",
+          "spoken": "twelve",
+          "s": 29.101,
+          "e": 29.63
+        },
+        {
+          "word": "crawler",
+          "spoken": "crawler",
+          "s": 29.63,
+          "e": 30.248
+        },
+        {
+          "word": "units,",
+          "spoken": "units,",
+          "s": 30.248,
+          "e": 30.688
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 30.688,
+          "e": 31.041
+        },
+        {
+          "word": "3.8",
+          "spoken": "three point eight",
+          "s": 31.041,
+          "e": 32.364
+        },
+        {
+          "word": "metres",
+          "spoken": "metres",
+          "s": 32.364,
+          "e": 32.893
+        },
+        {
+          "word": "wide,",
+          "spoken": "wide,",
+          "s": 32.893,
+          "e": 33.246
+        },
+        {
+          "word": "sharing",
+          "spoken": "sharing",
+          "s": 33.246,
+          "e": 33.863
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 33.863,
+          "e": 34.127
+        },
+        {
+          "word": "load.",
+          "spoken": "load.",
+          "s": 34.127,
+          "e": 34.48
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Together they lay roughly [eight hundred square metres|800 m²] of track on the ground — three tennis courts.",
+      "spoken": "Together they lay roughly eight hundred square metres of track on the ground — three tennis courts.",
+      "s": 34.54,
+      "e": 40.865,
+      "words": [
+        {
+          "word": "Together",
+          "spoken": "Together",
+          "s": 34.54,
+          "e": 35.15
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 35.15,
+          "e": 35.454
+        },
+        {
+          "word": "lay",
+          "spoken": "lay",
+          "s": 35.454,
+          "e": 35.683
+        },
+        {
+          "word": "roughly",
+          "spoken": "roughly",
+          "s": 35.683,
+          "e": 36.217
+        },
+        {
+          "word": "800 m²",
+          "spoken": "eight hundred square metres",
+          "s": 36.217,
+          "e": 38.045
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 38.045,
+          "e": 38.198
+        },
+        {
+          "word": "track",
+          "spoken": "track",
+          "s": 38.198,
+          "e": 38.579
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 38.579,
+          "e": 38.731
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 38.731,
+          "e": 38.96
+        },
+        {
+          "word": "ground",
+          "spoken": "ground",
+          "s": 38.96,
+          "e": 39.417
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 39.417,
+          "e": 39.57
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 39.57,
+          "e": 39.951
+        },
+        {
+          "word": "tennis",
+          "spoken": "tennis",
+          "s": 39.951,
+          "e": 40.408
+        },
+        {
+          "word": "courts.",
+          "spoken": "courts.",
+          "s": 40.408,
+          "e": 40.865
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "In [two thousand one|2001], it crawled [twenty-two kilometres|22 km] from the Hambach mine to Garzweiler.",
+      "spoken": "In two thousand one, it crawled twenty-two kilometres from the Hambach mine to Garzweiler.",
+      "s": 40.925,
+      "e": 47.325,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 40.925,
+          "e": 41.093
+        },
+        {
+          "word": "2001",
+          "spoken": "two thousand one",
+          "s": 41.093,
+          "e": 42.272
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 42.272,
+          "e": 42.441
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 42.441,
+          "e": 42.609
+        },
+        {
+          "word": "crawled",
+          "spoken": "crawled",
+          "s": 42.609,
+          "e": 43.199
+        },
+        {
+          "word": "22 km",
+          "spoken": "twenty-two kilometres",
+          "s": 43.199,
+          "e": 44.799
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 44.799,
+          "e": 45.136
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 45.136,
+          "e": 45.388
+        },
+        {
+          "word": "Hambach",
+          "spoken": "Hambach",
+          "s": 45.388,
+          "e": 45.978
+        },
+        {
+          "word": "mine",
+          "spoken": "mine",
+          "s": 45.978,
+          "e": 46.314
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 46.314,
+          "e": 46.483
+        },
+        {
+          "word": "Garzweiler.",
+          "spoken": "Garzweiler.",
+          "s": 46.483,
+          "e": 47.325
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "It crossed the Erft river, then a railway line, then the [A sixty-one|A61] autobahn.",
+      "spoken": "It crossed the Erft river, then a railway line, then the A sixty-one autobahn.",
+      "s": 47.385,
+      "e": 53.21,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 47.385,
+          "e": 47.573
+        },
+        {
+          "word": "crossed",
+          "spoken": "crossed",
+          "s": 47.573,
+          "e": 48.231
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 48.231,
+          "e": 48.512
+        },
+        {
+          "word": "Erft",
+          "spoken": "Erft",
+          "s": 48.512,
+          "e": 48.888
+        },
+        {
+          "word": "river,",
+          "spoken": "river,",
+          "s": 48.888,
+          "e": 49.358
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 49.358,
+          "e": 49.734
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 49.734,
+          "e": 49.922
+        },
+        {
+          "word": "railway",
+          "spoken": "railway",
+          "s": 49.922,
+          "e": 50.579
+        },
+        {
+          "word": "line,",
+          "spoken": "line,",
+          "s": 50.579,
+          "e": 50.955
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 50.955,
+          "e": 51.331
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 51.331,
+          "e": 51.613
+        },
+        {
+          "word": "A61",
+          "spoken": "A sixty-one",
+          "s": 51.613,
+          "e": 52.458
+        },
+        {
+          "word": "autobahn.",
+          "spoken": "autobahn.",
+          "s": 52.458,
+          "e": 53.21
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "But here's the twist: the asphalt was never the problem.",
+      "spoken": "But here's the twist: the asphalt was never the problem.",
+      "s": 53.34,
+      "e": 57.49,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 53.34,
+          "e": 53.623
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 53.623,
+          "e": 54.095
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 54.095,
+          "e": 54.377
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 54.377,
+          "e": 54.849
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 54.849,
+          "e": 55.132
+        },
+        {
+          "word": "asphalt",
+          "spoken": "asphalt",
+          "s": 55.132,
+          "e": 55.792
+        },
+        {
+          "word": "was",
+          "spoken": "was",
+          "s": 55.792,
+          "e": 56.075
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 56.075,
+          "e": 56.547
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 56.547,
+          "e": 56.83
+        },
+        {
+          "word": "problem.",
+          "spoken": "problem.",
+          "s": 56.83,
+          "e": 57.49
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Bridges were — they feel total weight, and no highway bridge is built to carry [thirteen and a half thousand|13,500] tonnes.",
+      "spoken": "Bridges were — they feel total weight, and no highway bridge is built to carry thirteen and a half thousand tonnes.",
+      "s": 57.55,
+      "e": 65.35,
+      "words": [
+        {
+          "word": "Bridges",
+          "spoken": "Bridges",
+          "s": 57.55,
+          "e": 58.131
+        },
+        {
+          "word": "were",
+          "spoken": "were",
+          "s": 58.131,
+          "e": 58.463
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 58.463,
+          "e": 58.629
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 58.629,
+          "e": 58.961
+        },
+        {
+          "word": "feel",
+          "spoken": "feel",
+          "s": 58.961,
+          "e": 59.293
+        },
+        {
+          "word": "total",
+          "spoken": "total",
+          "s": 59.293,
+          "e": 59.707
+        },
+        {
+          "word": "weight,",
+          "spoken": "weight,",
+          "s": 59.707,
+          "e": 60.205
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 60.205,
+          "e": 60.454
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 60.454,
+          "e": 60.62
+        },
+        {
+          "word": "highway",
+          "spoken": "highway",
+          "s": 60.62,
+          "e": 61.201
+        },
+        {
+          "word": "bridge",
+          "spoken": "bridge",
+          "s": 61.201,
+          "e": 61.699
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 61.699,
+          "e": 61.865
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 61.865,
+          "e": 62.28
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 62.28,
+          "e": 62.446
+        },
+        {
+          "word": "carry",
+          "spoken": "carry",
+          "s": 62.446,
+          "e": 62.861
+        },
+        {
+          "word": "13,500",
+          "spoken": "thirteen and a half thousand",
+          "s": 62.861,
+          "e": 64.852
+        },
+        {
+          "word": "tonnes.",
+          "spoken": "tonnes.",
+          "s": 64.852,
+          "e": 65.35
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Power lines were — this machine stands [ninety-six metres|96 m] tall.",
+      "spoken": "Power lines were — this machine stands ninety-six metres tall.",
+      "s": 65.41,
+      "e": 70.41,
+      "words": [
+        {
+          "word": "Power",
+          "spoken": "Power",
+          "s": 65.41,
+          "e": 65.891
+        },
+        {
+          "word": "lines",
+          "spoken": "lines",
+          "s": 65.891,
+          "e": 66.372
+        },
+        {
+          "word": "were",
+          "spoken": "were",
+          "s": 66.372,
+          "e": 66.756
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 66.756,
+          "e": 66.948
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 66.948,
+          "e": 67.333
+        },
+        {
+          "word": "machine",
+          "spoken": "machine",
+          "s": 67.333,
+          "e": 68.006
+        },
+        {
+          "word": "stands",
+          "spoken": "stands",
+          "s": 68.006,
+          "e": 68.583
+        },
+        {
+          "word": "96 m",
+          "spoken": "ninety-six metres",
+          "s": 68.583,
+          "e": 70.025
+        },
+        {
+          "word": "tall.",
+          "spoken": "tall.",
+          "s": 70.025,
+          "e": 70.41
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "And soft road edges could crumble under one crawler's corner.",
+      "spoken": "And soft road edges could crumble under one crawler's corner.",
+      "s": 70.47,
+      "e": 74.97,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 70.47,
+          "e": 70.74
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 70.74,
+          "e": 71.1
+        },
+        {
+          "word": "road",
+          "spoken": "road",
+          "s": 71.1,
+          "e": 71.46
+        },
+        {
+          "word": "edges",
+          "spoken": "edges",
+          "s": 71.46,
+          "e": 71.91
+        },
+        {
+          "word": "could",
+          "spoken": "could",
+          "s": 71.91,
+          "e": 72.36
+        },
+        {
+          "word": "crumble",
+          "spoken": "crumble",
+          "s": 72.36,
+          "e": 72.99
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 72.99,
+          "e": 73.44
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 73.44,
+          "e": 73.71
+        },
+        {
+          "word": "crawler's",
+          "spoken": "crawler's",
+          "s": 73.71,
+          "e": 74.43
+        },
+        {
+          "word": "corner.",
+          "spoken": "corner.",
+          "s": 74.43,
+          "e": 74.97
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "The autobahn survived. Your car presses it harder.",
+      "spoken": "The autobahn survived. Your car presses it harder.",
+      "s": 75.03,
+      "e": 79.205,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 75.03,
+          "e": 75.335
+        },
+        {
+          "word": "autobahn",
+          "spoken": "autobahn",
+          "s": 75.335,
+          "e": 76.15
+        },
+        {
+          "word": "survived.",
+          "spoken": "survived.",
+          "s": 76.15,
+          "e": 76.965
+        },
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 76.965,
+          "e": 77.372
+        },
+        {
+          "word": "car",
+          "spoken": "car",
+          "s": 77.372,
+          "e": 77.678
+        },
+        {
+          "word": "presses",
+          "spoken": "presses",
+          "s": 77.678,
+          "e": 78.39
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 78.39,
+          "e": 78.594
+        },
+        {
+          "word": "harder.",
+          "spoken": "harder.",
+          "s": 78.594,
+          "e": 79.205
+        }
+      ]
+    }
+  ]
+}

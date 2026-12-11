@@ -1,0 +1,731 @@
+{
+  "episode": "e23",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 50.305,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This [two-hundred-ton|200-ton] airliner packs twin wing engines, yet neither one can start itself.",
+      "spoken": "This two-hundred-ton airliner packs twin wing engines, yet neither one can start itself.",
+      "s": 0,
+      "e": 6.45,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.358
+        },
+        {
+          "word": "200-ton",
+          "spoken": "two-hundred-ton",
+          "s": 0.358,
+          "e": 1.523
+        },
+        {
+          "word": "airliner",
+          "spoken": "airliner",
+          "s": 1.523,
+          "e": 2.24
+        },
+        {
+          "word": "packs",
+          "spoken": "packs",
+          "s": 2.24,
+          "e": 2.688
+        },
+        {
+          "word": "twin",
+          "spoken": "twin",
+          "s": 2.688,
+          "e": 3.046
+        },
+        {
+          "word": "wing",
+          "spoken": "wing",
+          "s": 3.046,
+          "e": 3.404
+        },
+        {
+          "word": "engines,",
+          "spoken": "engines,",
+          "s": 3.404,
+          "e": 4.031
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 4.031,
+          "e": 4.3
+        },
+        {
+          "word": "neither",
+          "spoken": "neither",
+          "s": 4.3,
+          "e": 4.927
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 4.927,
+          "e": 5.196
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 5.196,
+          "e": 5.465
+        },
+        {
+          "word": "start",
+          "spoken": "start",
+          "s": 5.465,
+          "e": 5.912
+        },
+        {
+          "word": "itself.",
+          "spoken": "itself.",
+          "s": 5.912,
+          "e": 6.45
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A [twenty-eight-volt|28V] battery drains flat before spinning fan blades that heavy.",
+      "spoken": "A twenty-eight-volt battery drains flat before spinning fan blades that heavy.",
+      "s": 6.51,
+      "e": 11.785,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 6.51,
+          "e": 6.67
+        },
+        {
+          "word": "28V",
+          "spoken": "twenty-eight-volt",
+          "s": 6.67,
+          "e": 7.869
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 7.869,
+          "e": 8.428
+        },
+        {
+          "word": "drains",
+          "spoken": "drains",
+          "s": 8.428,
+          "e": 8.908
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 8.908,
+          "e": 9.227
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 9.227,
+          "e": 9.707
+        },
+        {
+          "word": "spinning",
+          "spoken": "spinning",
+          "s": 9.707,
+          "e": 10.346
+        },
+        {
+          "word": "fan",
+          "spoken": "fan",
+          "s": 10.346,
+          "e": 10.586
+        },
+        {
+          "word": "blades",
+          "spoken": "blades",
+          "s": 10.586,
+          "e": 11.066
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 11.066,
+          "e": 11.385
+        },
+        {
+          "word": "heavy.",
+          "spoken": "heavy.",
+          "s": 11.385,
+          "e": 11.785
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Instead, peel back the tail cone to expose a hidden third jet.",
+      "spoken": "Instead, peel back the tail cone to expose a hidden third jet.",
+      "s": 11.845,
+      "e": 16.52,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 11.845,
+          "e": 12.5
+        },
+        {
+          "word": "peel",
+          "spoken": "peel",
+          "s": 12.5,
+          "e": 12.874
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 12.874,
+          "e": 13.248
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 13.248,
+          "e": 13.528
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 13.528,
+          "e": 13.902
+        },
+        {
+          "word": "cone",
+          "spoken": "cone",
+          "s": 13.902,
+          "e": 14.276
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 14.276,
+          "e": 14.463
+        },
+        {
+          "word": "expose",
+          "spoken": "expose",
+          "s": 14.463,
+          "e": 15.024
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 15.024,
+          "e": 15.211
+        },
+        {
+          "word": "hidden",
+          "spoken": "hidden",
+          "s": 15.211,
+          "e": 15.772
+        },
+        {
+          "word": "third",
+          "spoken": "third",
+          "s": 15.772,
+          "e": 16.24
+        },
+        {
+          "word": "jet.",
+          "spoken": "jet.",
+          "s": 16.24,
+          "e": 16.52
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "This [A P U|APU] is a miniature turbine that starts on battery power.",
+      "spoken": "This A P U is a miniature turbine that starts on battery power.",
+      "s": 16.58,
+      "e": 21.555,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 16.58,
+          "e": 16.97
+        },
+        {
+          "word": "APU",
+          "spoken": "A P U",
+          "s": 16.97,
+          "e": 17.263
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 17.263,
+          "e": 17.458
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 17.458,
+          "e": 17.653
+        },
+        {
+          "word": "miniature",
+          "spoken": "miniature",
+          "s": 17.653,
+          "e": 18.531
+        },
+        {
+          "word": "turbine",
+          "spoken": "turbine",
+          "s": 18.531,
+          "e": 19.214
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 19.214,
+          "e": 19.604
+        },
+        {
+          "word": "starts",
+          "spoken": "starts",
+          "s": 19.604,
+          "e": 20.189
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 20.189,
+          "e": 20.384
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 20.384,
+          "e": 21.067
+        },
+        {
+          "word": "power.",
+          "spoken": "power.",
+          "s": 21.067,
+          "e": 21.555
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "It burns fuel, blasting [forty P S I|40 PSI] air forward through fuselage pipes.",
+      "spoken": "It burns fuel, blasting forty P S I air forward through fuselage pipes.",
+      "s": 21.615,
+      "e": 27.415,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 21.615,
+          "e": 21.819
+        },
+        {
+          "word": "burns",
+          "spoken": "burns",
+          "s": 21.819,
+          "e": 22.327
+        },
+        {
+          "word": "fuel,",
+          "spoken": "fuel,",
+          "s": 22.327,
+          "e": 22.734
+        },
+        {
+          "word": "blasting",
+          "spoken": "blasting",
+          "s": 22.734,
+          "e": 23.548
+        },
+        {
+          "word": "40 PSI",
+          "spoken": "forty P S I",
+          "s": 23.548,
+          "e": 24.362
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 24.362,
+          "e": 24.668
+        },
+        {
+          "word": "forward",
+          "spoken": "forward",
+          "s": 24.668,
+          "e": 25.38
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 25.38,
+          "e": 26.092
+        },
+        {
+          "word": "fuselage",
+          "spoken": "fuselage",
+          "s": 26.092,
+          "e": 26.906
+        },
+        {
+          "word": "pipes.",
+          "spoken": "pipes.",
+          "s": 26.906,
+          "e": 27.415
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "That gale slams into air starters bolted onto each silent wing engine.",
+      "spoken": "That gale slams into air starters bolted onto each silent wing engine.",
+      "s": 27.475,
+      "e": 32.875,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 27.475,
+          "e": 27.847
+        },
+        {
+          "word": "gale",
+          "spoken": "gale",
+          "s": 27.847,
+          "e": 28.22
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 28.22,
+          "e": 28.685
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 28.685,
+          "e": 29.058
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 29.058,
+          "e": 29.337
+        },
+        {
+          "word": "starters",
+          "spoken": "starters",
+          "s": 29.337,
+          "e": 30.082
+        },
+        {
+          "word": "bolted",
+          "spoken": "bolted",
+          "s": 30.082,
+          "e": 30.641
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 30.641,
+          "e": 31.013
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 31.013,
+          "e": 31.385
+        },
+        {
+          "word": "silent",
+          "spoken": "silent",
+          "s": 31.385,
+          "e": 31.944
+        },
+        {
+          "word": "wing",
+          "spoken": "wing",
+          "s": 31.944,
+          "e": 32.316
+        },
+        {
+          "word": "engine.",
+          "spoken": "engine.",
+          "s": 32.316,
+          "e": 32.875
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "It spins their cores to [twenty-five percent|25%] speed so fuel can finally ignite.",
+      "spoken": "It spins their cores to twenty-five percent speed so fuel can finally ignite.",
+      "s": 32.935,
+      "e": 38.86,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 32.935,
+          "e": 33.123
+        },
+        {
+          "word": "spins",
+          "spoken": "spins",
+          "s": 33.123,
+          "e": 33.593
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 33.593,
+          "e": 34.064
+        },
+        {
+          "word": "cores",
+          "spoken": "cores",
+          "s": 34.064,
+          "e": 34.534
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 34.534,
+          "e": 34.722
+        },
+        {
+          "word": "25%",
+          "spoken": "twenty-five percent",
+          "s": 34.722,
+          "e": 36.321
+        },
+        {
+          "word": "speed",
+          "spoken": "speed",
+          "s": 36.321,
+          "e": 36.791
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 36.791,
+          "e": 36.979
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 36.979,
+          "e": 37.355
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 37.355,
+          "e": 37.637
+        },
+        {
+          "word": "finally",
+          "spoken": "finally",
+          "s": 37.637,
+          "e": 38.296
+        },
+        {
+          "word": "ignite.",
+          "spoken": "ignite.",
+          "s": 38.296,
+          "e": 38.86
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "If both main engines fail mid-air, that tail jet becomes your last power lifeline.",
+      "spoken": "If both main engines fail mid-air, that tail jet becomes your last power lifeline.",
+      "s": 38.92,
+      "e": 45.17,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 38.92,
+          "e": 39.109
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 39.109,
+          "e": 39.488
+        },
+        {
+          "word": "main",
+          "spoken": "main",
+          "s": 39.488,
+          "e": 39.867
+        },
+        {
+          "word": "engines",
+          "spoken": "engines",
+          "s": 39.867,
+          "e": 40.53
+        },
+        {
+          "word": "fail",
+          "spoken": "fail",
+          "s": 40.53,
+          "e": 40.909
+        },
+        {
+          "word": "mid-air,",
+          "spoken": "mid-air,",
+          "s": 40.909,
+          "e": 41.477
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 41.477,
+          "e": 41.856
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 41.856,
+          "e": 42.234
+        },
+        {
+          "word": "jet",
+          "spoken": "jet",
+          "s": 42.234,
+          "e": 42.518
+        },
+        {
+          "word": "becomes",
+          "spoken": "becomes",
+          "s": 42.518,
+          "e": 43.181
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 43.181,
+          "e": 43.56
+        },
+        {
+          "word": "last",
+          "spoken": "last",
+          "s": 43.56,
+          "e": 43.939
+        },
+        {
+          "word": "power",
+          "spoken": "power",
+          "s": 43.939,
+          "e": 44.412
+        },
+        {
+          "word": "lifeline.",
+          "spoken": "lifeline.",
+          "s": 44.412,
+          "e": 45.17
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "At that tail exhaust, would you trust compressed air or giant batteries?",
+      "spoken": "At that tail exhaust, would you trust compressed air or giant batteries?",
+      "s": 45.23,
+      "e": 50.305,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 45.23,
+          "e": 45.402
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 45.402,
+          "e": 45.746
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 45.746,
+          "e": 46.09
+        },
+        {
+          "word": "exhaust,",
+          "spoken": "exhaust,",
+          "s": 46.09,
+          "e": 46.692
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 46.692,
+          "e": 47.122
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 47.122,
+          "e": 47.38
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 47.38,
+          "e": 47.811
+        },
+        {
+          "word": "compressed",
+          "spoken": "compressed",
+          "s": 47.811,
+          "e": 48.671
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 48.671,
+          "e": 48.929
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 48.929,
+          "e": 49.101
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 49.101,
+          "e": 49.531
+        },
+        {
+          "word": "batteries?",
+          "spoken": "batteries?",
+          "s": 49.531,
+          "e": 50.305
+        }
+      ]
+    }
+  ]
+}

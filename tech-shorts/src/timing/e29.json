@@ -1,0 +1,545 @@
+{
+  "episode": "e29",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 39.32,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This bell holds [thirty-three hundred degree|3,300°C] exhaust with no radiators—one clog melts it.",
+      "spoken": "This bell holds thirty-three hundred degree exhaust with no radiators—one clog melts it.",
+      "s": 0,
+      "e": 6.075,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.333
+        },
+        {
+          "word": "bell",
+          "spoken": "bell",
+          "s": 0.333,
+          "e": 0.666
+        },
+        {
+          "word": "holds",
+          "spoken": "holds",
+          "s": 0.666,
+          "e": 1.082
+        },
+        {
+          "word": "3,300°C",
+          "spoken": "thirty-three hundred degree",
+          "s": 1.082,
+          "e": 3.079
+        },
+        {
+          "word": "exhaust",
+          "spoken": "exhaust",
+          "s": 3.079,
+          "e": 3.662
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 3.662,
+          "e": 3.995
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 3.995,
+          "e": 4.161
+        },
+        {
+          "word": "radiators—one",
+          "spoken": "radiators—one",
+          "s": 4.161,
+          "e": 5.16
+        },
+        {
+          "word": "clog",
+          "spoken": "clog",
+          "s": 5.16,
+          "e": 5.492
+        },
+        {
+          "word": "melts",
+          "spoken": "melts",
+          "s": 5.492,
+          "e": 5.909
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 5.909,
+          "e": 6.075
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Slice the glowing metal to expose hundreds of hair-thin, 3D-printed channels.",
+      "spoken": "Slice the glowing metal to expose hundreds of hair-thin, 3D-printed channels.",
+      "s": 6.12,
+      "e": 11.745,
+      "words": [
+        {
+          "word": "Slice",
+          "spoken": "Slice",
+          "s": 6.12,
+          "e": 6.566
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 6.566,
+          "e": 6.834
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 6.834,
+          "e": 7.459
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 7.459,
+          "e": 7.906
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 7.906,
+          "e": 8.084
+        },
+        {
+          "word": "expose",
+          "spoken": "expose",
+          "s": 8.084,
+          "e": 8.62
+        },
+        {
+          "word": "hundreds",
+          "spoken": "hundreds",
+          "s": 8.62,
+          "e": 9.334
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 9.334,
+          "e": 9.513
+        },
+        {
+          "word": "hair-thin,",
+          "spoken": "hair-thin,",
+          "s": 9.513,
+          "e": 10.227
+        },
+        {
+          "word": "3D-printed",
+          "spoken": "3D-printed",
+          "s": 10.227,
+          "e": 11.031
+        },
+        {
+          "word": "channels.",
+          "spoken": "channels.",
+          "s": 11.031,
+          "e": 11.745
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Exhaust burns at double the alloy's melting point, attacking the thin wall.",
+      "spoken": "Exhaust burns at double the alloy's melting point, attacking the thin wall.",
+      "s": 11.79,
+      "e": 17.015,
+      "words": [
+        {
+          "word": "Exhaust",
+          "spoken": "Exhaust",
+          "s": 11.79,
+          "e": 12.39
+        },
+        {
+          "word": "burns",
+          "spoken": "burns",
+          "s": 12.39,
+          "e": 12.818
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 12.818,
+          "e": 12.989
+        },
+        {
+          "word": "double",
+          "spoken": "double",
+          "s": 12.989,
+          "e": 13.503
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 13.503,
+          "e": 13.76
+        },
+        {
+          "word": "alloy's",
+          "spoken": "alloy's",
+          "s": 13.76,
+          "e": 14.274
+        },
+        {
+          "word": "melting",
+          "spoken": "melting",
+          "s": 14.274,
+          "e": 14.874
+        },
+        {
+          "word": "point,",
+          "spoken": "point,",
+          "s": 14.874,
+          "e": 15.302
+        },
+        {
+          "word": "attacking",
+          "spoken": "attacking",
+          "s": 15.302,
+          "e": 16.073
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 16.073,
+          "e": 16.33
+        },
+        {
+          "word": "thin",
+          "spoken": "thin",
+          "s": 16.33,
+          "e": 16.672
+        },
+        {
+          "word": "wall.",
+          "spoken": "wall.",
+          "s": 16.672,
+          "e": 17.015
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Freezing [minus two fifty-three degree|-253°C] fuel races upward through those blue veins.",
+      "spoken": "Freezing minus two fifty-three degree fuel races upward through those blue veins.",
+      "s": 17.06,
+      "e": 22.835,
+      "words": [
+        {
+          "word": "Freezing",
+          "spoken": "Freezing",
+          "s": 17.06,
+          "e": 17.739
+        },
+        {
+          "word": "-253°C",
+          "spoken": "minus two fifty-three degree",
+          "s": 17.739,
+          "e": 19.778
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 19.778,
+          "e": 20.117
+        },
+        {
+          "word": "races",
+          "spoken": "races",
+          "s": 20.117,
+          "e": 20.542
+        },
+        {
+          "word": "upward",
+          "spoken": "upward",
+          "s": 20.542,
+          "e": 21.052
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 21.052,
+          "e": 21.646
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 21.646,
+          "e": 22.071
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 22.071,
+          "e": 22.41
+        },
+        {
+          "word": "veins.",
+          "spoken": "veins.",
+          "s": 22.41,
+          "e": 22.835
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "The nozzle becomes a heat exchanger, boiling fuel to keep metal solid.",
+      "spoken": "The nozzle becomes a heat exchanger, boiling fuel to keep metal solid.",
+      "s": 22.88,
+      "e": 28.155,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 22.88,
+          "e": 23.153
+        },
+        {
+          "word": "nozzle",
+          "spoken": "nozzle",
+          "s": 23.153,
+          "e": 23.699
+        },
+        {
+          "word": "becomes",
+          "spoken": "becomes",
+          "s": 23.699,
+          "e": 24.335
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 24.335,
+          "e": 24.517
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 24.517,
+          "e": 24.881
+        },
+        {
+          "word": "exchanger,",
+          "spoken": "exchanger,",
+          "s": 24.881,
+          "e": 25.699
+        },
+        {
+          "word": "boiling",
+          "spoken": "boiling",
+          "s": 25.699,
+          "e": 26.336
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 26.336,
+          "e": 26.7
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 26.7,
+          "e": 26.882
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 26.882,
+          "e": 27.246
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 27.246,
+          "e": 27.7
+        },
+        {
+          "word": "solid.",
+          "spoken": "solid.",
+          "s": 27.7,
+          "e": 28.155
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Superheated fuel then shoots into the chamber to ignite and thrust.",
+      "spoken": "Superheated fuel then shoots into the chamber to ignite and thrust.",
+      "s": 28.2,
+      "e": 32.925,
+      "words": [
+        {
+          "word": "Superheated",
+          "spoken": "Superheated",
+          "s": 28.2,
+          "e": 29.128
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 29.128,
+          "e": 29.466
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 29.466,
+          "e": 29.803
+        },
+        {
+          "word": "shoots",
+          "spoken": "shoots",
+          "s": 29.803,
+          "e": 30.309
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 30.309,
+          "e": 30.647
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.647,
+          "e": 30.9
+        },
+        {
+          "word": "chamber",
+          "spoken": "chamber",
+          "s": 30.9,
+          "e": 31.491
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 31.491,
+          "e": 31.659
+        },
+        {
+          "word": "ignite",
+          "spoken": "ignite",
+          "s": 31.659,
+          "e": 32.166
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 32.166,
+          "e": 32.419
+        },
+        {
+          "word": "thrust.",
+          "spoken": "thrust.",
+          "s": 32.419,
+          "e": 32.925
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Pick a side: fragile fuel channels or heavy radiators—without them, this bell melts.",
+      "spoken": "Pick a side: fragile fuel channels or heavy radiators—without them, this bell melts.",
+      "s": 32.97,
+      "e": 39.32,
+      "words": [
+        {
+          "word": "Pick",
+          "spoken": "Pick",
+          "s": 32.97,
+          "e": 33.338
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 33.338,
+          "e": 33.522
+        },
+        {
+          "word": "side:",
+          "spoken": "side:",
+          "s": 33.522,
+          "e": 33.89
+        },
+        {
+          "word": "fragile",
+          "spoken": "fragile",
+          "s": 33.89,
+          "e": 34.534
+        },
+        {
+          "word": "fuel",
+          "spoken": "fuel",
+          "s": 34.534,
+          "e": 34.903
+        },
+        {
+          "word": "channels",
+          "spoken": "channels",
+          "s": 34.903,
+          "e": 35.639
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.639,
+          "e": 35.823
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 35.823,
+          "e": 36.283
+        },
+        {
+          "word": "radiators—without",
+          "spoken": "radiators—without",
+          "s": 36.283,
+          "e": 37.756
+        },
+        {
+          "word": "them,",
+          "spoken": "them,",
+          "s": 37.756,
+          "e": 38.124
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 38.124,
+          "e": 38.492
+        },
+        {
+          "word": "bell",
+          "spoken": "bell",
+          "s": 38.492,
+          "e": 38.86
+        },
+        {
+          "word": "melts.",
+          "spoken": "melts.",
+          "s": 38.86,
+          "e": 39.32
+        }
+      ]
+    }
+  ]
+}

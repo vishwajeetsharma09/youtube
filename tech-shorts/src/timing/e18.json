@@ -1,0 +1,1073 @@
+{
+  "episode": "e18",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 71.79,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture this [one hundred thirty-nine meter|139-meter] Tokyo hotel exploding in dynamite smoke — except its roof just sank one floor in dead silence.",
+      "spoken": "You picture this one hundred thirty-nine meter Tokyo hotel exploding in dynamite smoke — except its roof just sank one floor in dead silence.",
+      "s": 0,
+      "e": 10.725,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.275
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.275,
+          "e": 0.917
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 0.917,
+          "e": 1.283
+        },
+        {
+          "word": "139-meter",
+          "spoken": "one hundred thirty-nine meter",
+          "s": 1.283,
+          "e": 3.575
+        },
+        {
+          "word": "Tokyo",
+          "spoken": "Tokyo",
+          "s": 3.575,
+          "e": 4.033
+        },
+        {
+          "word": "hotel",
+          "spoken": "hotel",
+          "s": 4.033,
+          "e": 4.492
+        },
+        {
+          "word": "exploding",
+          "spoken": "exploding",
+          "s": 4.492,
+          "e": 5.317
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 5.317,
+          "e": 5.5
+        },
+        {
+          "word": "dynamite",
+          "spoken": "dynamite",
+          "s": 5.5,
+          "e": 6.233
+        },
+        {
+          "word": "smoke",
+          "spoken": "smoke",
+          "s": 6.233,
+          "e": 6.692
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 6.692,
+          "e": 6.875
+        },
+        {
+          "word": "except",
+          "spoken": "except",
+          "s": 6.875,
+          "e": 7.425
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 7.425,
+          "e": 7.7
+        },
+        {
+          "word": "roof",
+          "spoken": "roof",
+          "s": 7.7,
+          "e": 8.067
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 8.067,
+          "e": 8.433
+        },
+        {
+          "word": "sank",
+          "spoken": "sank",
+          "s": 8.433,
+          "e": 8.8
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 8.8,
+          "e": 9.075
+        },
+        {
+          "word": "floor",
+          "spoken": "floor",
+          "s": 9.075,
+          "e": 9.533
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 9.533,
+          "e": 9.717
+        },
+        {
+          "word": "dead",
+          "spoken": "dead",
+          "s": 9.717,
+          "e": 10.083
+        },
+        {
+          "word": "silence.",
+          "spoken": "silence.",
+          "s": 10.083,
+          "e": 10.725
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "No blast.",
+      "spoken": "No blast.",
+      "s": 10.785,
+      "e": 12.435,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 10.785,
+          "e": 11.256
+        },
+        {
+          "word": "blast.",
+          "spoken": "blast.",
+          "s": 11.256,
+          "e": 12.435
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Zero falling rubble next to city traffic.",
+      "spoken": "Zero falling rubble next to city traffic.",
+      "s": 12.495,
+      "e": 15.82,
+      "words": [
+        {
+          "word": "Zero",
+          "spoken": "Zero",
+          "s": 12.495,
+          "e": 12.886
+        },
+        {
+          "word": "falling",
+          "spoken": "falling",
+          "s": 12.886,
+          "e": 13.571
+        },
+        {
+          "word": "rubble",
+          "spoken": "rubble",
+          "s": 13.571,
+          "e": 14.157
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 14.157,
+          "e": 14.549
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 14.549,
+          "e": 14.744
+        },
+        {
+          "word": "city",
+          "spoken": "city",
+          "s": 14.744,
+          "e": 15.135
+        },
+        {
+          "word": "traffic.",
+          "spoken": "traffic.",
+          "s": 15.135,
+          "e": 15.82
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "You slice through that sealed steel cap to see how [forty|40] stories vanish from the top down.",
+      "spoken": "You slice through that sealed steel cap to see how forty stories vanish from the top down.",
+      "s": 15.88,
+      "e": 22.18,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 15.88,
+          "e": 16.139
+        },
+        {
+          "word": "slice",
+          "spoken": "slice",
+          "s": 16.139,
+          "e": 16.57
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 16.57,
+          "e": 17.175
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 17.175,
+          "e": 17.52
+        },
+        {
+          "word": "sealed",
+          "spoken": "sealed",
+          "s": 17.52,
+          "e": 18.038
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 18.038,
+          "e": 18.469
+        },
+        {
+          "word": "cap",
+          "spoken": "cap",
+          "s": 18.469,
+          "e": 18.728
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 18.728,
+          "e": 18.901
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 18.901,
+          "e": 19.159
+        },
+        {
+          "word": "how",
+          "spoken": "how",
+          "s": 19.159,
+          "e": 19.418
+        },
+        {
+          "word": "40",
+          "spoken": "forty",
+          "s": 19.418,
+          "e": 19.85
+        },
+        {
+          "word": "stories",
+          "spoken": "stories",
+          "s": 19.85,
+          "e": 20.454
+        },
+        {
+          "word": "vanish",
+          "spoken": "vanish",
+          "s": 20.454,
+          "e": 20.972
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 20.972,
+          "e": 21.317
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 21.317,
+          "e": 21.576
+        },
+        {
+          "word": "top",
+          "spoken": "top",
+          "s": 21.576,
+          "e": 21.835
+        },
+        {
+          "word": "down.",
+          "spoken": "down.",
+          "s": 21.835,
+          "e": 22.18
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "[Fifteen|15] hydraulic jacks hold the entire roof up like a giant umbrella.",
+      "spoken": "Fifteen hydraulic jacks hold the entire roof up like a giant umbrella.",
+      "s": 22.24,
+      "e": 28.015,
+      "words": [
+        {
+          "word": "15",
+          "spoken": "Fifteen",
+          "s": 22.24,
+          "e": 22.925
+        },
+        {
+          "word": "hydraulic",
+          "spoken": "hydraulic",
+          "s": 22.925,
+          "e": 23.806
+        },
+        {
+          "word": "jacks",
+          "spoken": "jacks",
+          "s": 23.806,
+          "e": 24.296
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 24.296,
+          "e": 24.687
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.687,
+          "e": 24.981
+        },
+        {
+          "word": "entire",
+          "spoken": "entire",
+          "s": 24.981,
+          "e": 25.568
+        },
+        {
+          "word": "roof",
+          "spoken": "roof",
+          "s": 25.568,
+          "e": 25.959
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 25.959,
+          "e": 26.155
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 26.155,
+          "e": 26.547
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 26.547,
+          "e": 26.743
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 26.743,
+          "e": 27.232
+        },
+        {
+          "word": "umbrella.",
+          "spoken": "umbrella.",
+          "s": 27.232,
+          "e": 28.015
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Inside that dark box, you watch saws carve the top floor into concrete blocks.",
+      "spoken": "Inside that dark box, you watch saws carve the top floor into concrete blocks.",
+      "s": 28.075,
+      "e": 34.225,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 28.075,
+          "e": 28.661
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 28.661,
+          "e": 29.051
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 29.051,
+          "e": 29.442
+        },
+        {
+          "word": "box,",
+          "spoken": "box,",
+          "s": 29.442,
+          "e": 29.735
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 29.735,
+          "e": 30.027
+        },
+        {
+          "word": "watch",
+          "spoken": "watch",
+          "s": 30.027,
+          "e": 30.515
+        },
+        {
+          "word": "saws",
+          "spoken": "saws",
+          "s": 30.515,
+          "e": 30.906
+        },
+        {
+          "word": "carve",
+          "spoken": "carve",
+          "s": 30.906,
+          "e": 31.394
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 31.394,
+          "e": 31.687
+        },
+        {
+          "word": "top",
+          "spoken": "top",
+          "s": 31.687,
+          "e": 31.98
+        },
+        {
+          "word": "floor",
+          "spoken": "floor",
+          "s": 31.98,
+          "e": 32.468
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 32.468,
+          "e": 32.858
+        },
+        {
+          "word": "concrete",
+          "spoken": "concrete",
+          "s": 32.858,
+          "e": 33.639
+        },
+        {
+          "word": "blocks.",
+          "spoken": "blocks.",
+          "s": 33.639,
+          "e": 34.225
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Overhead cranes hook each heavy slab and drop it straight down an internal shaft.",
+      "spoken": "Overhead cranes hook each heavy slab and drop it straight down an internal shaft.",
+      "s": 34.285,
+      "e": 40.085,
+      "words": [
+        {
+          "word": "Overhead",
+          "spoken": "Overhead",
+          "s": 34.285,
+          "e": 34.978
+        },
+        {
+          "word": "cranes",
+          "spoken": "cranes",
+          "s": 34.978,
+          "e": 35.497
+        },
+        {
+          "word": "hook",
+          "spoken": "hook",
+          "s": 35.497,
+          "e": 35.843
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 35.843,
+          "e": 36.189
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 36.189,
+          "e": 36.622
+        },
+        {
+          "word": "slab",
+          "spoken": "slab",
+          "s": 36.622,
+          "e": 36.969
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 36.969,
+          "e": 37.228
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 37.228,
+          "e": 37.575
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 37.575,
+          "e": 37.748
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 37.748,
+          "e": 38.44
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 38.44,
+          "e": 38.786
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 38.786,
+          "e": 38.96
+        },
+        {
+          "word": "internal",
+          "spoken": "internal",
+          "s": 38.96,
+          "e": 39.652
+        },
+        {
+          "word": "shaft.",
+          "spoken": "shaft.",
+          "s": 39.652,
+          "e": 40.085
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Every descending ton spins the crane motors backward, turning falling weight into free electricity for the lights.",
+      "spoken": "Every descending ton spins the crane motors backward, turning falling weight into free electricity for the lights.",
+      "s": 40.145,
+      "e": 47.795,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 40.145,
+          "e": 40.543
+        },
+        {
+          "word": "descending",
+          "spoken": "descending",
+          "s": 40.543,
+          "e": 41.34
+        },
+        {
+          "word": "ton",
+          "spoken": "ton",
+          "s": 41.34,
+          "e": 41.579
+        },
+        {
+          "word": "spins",
+          "spoken": "spins",
+          "s": 41.579,
+          "e": 41.978
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 41.978,
+          "e": 42.217
+        },
+        {
+          "word": "crane",
+          "spoken": "crane",
+          "s": 42.217,
+          "e": 42.615
+        },
+        {
+          "word": "motors",
+          "spoken": "motors",
+          "s": 42.615,
+          "e": 43.093
+        },
+        {
+          "word": "backward,",
+          "spoken": "backward,",
+          "s": 43.093,
+          "e": 43.731
+        },
+        {
+          "word": "turning",
+          "spoken": "turning",
+          "s": 43.731,
+          "e": 44.289
+        },
+        {
+          "word": "falling",
+          "spoken": "falling",
+          "s": 44.289,
+          "e": 44.847
+        },
+        {
+          "word": "weight",
+          "spoken": "weight",
+          "s": 44.847,
+          "e": 45.325
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 45.325,
+          "e": 45.643
+        },
+        {
+          "word": "free",
+          "spoken": "free",
+          "s": 45.643,
+          "e": 45.962
+        },
+        {
+          "word": "electricity",
+          "spoken": "electricity",
+          "s": 45.962,
+          "e": 46.839
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 46.839,
+          "e": 47.078
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 47.078,
+          "e": 47.317
+        },
+        {
+          "word": "lights.",
+          "spoken": "lights.",
+          "s": 47.317,
+          "e": 47.795
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Trapped inside, dust never reaches the street.",
+      "spoken": "Trapped inside, dust never reaches the street.",
+      "s": 47.855,
+      "e": 51.455,
+      "words": [
+        {
+          "word": "Trapped",
+          "spoken": "Trapped",
+          "s": 47.855,
+          "e": 48.518
+        },
+        {
+          "word": "inside,",
+          "spoken": "inside,",
+          "s": 48.518,
+          "e": 49.087
+        },
+        {
+          "word": "dust",
+          "spoken": "dust",
+          "s": 49.087,
+          "e": 49.466
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 49.466,
+          "e": 49.939
+        },
+        {
+          "word": "reaches",
+          "spoken": "reaches",
+          "s": 49.939,
+          "e": 50.602
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 50.602,
+          "e": 50.887
+        },
+        {
+          "word": "street.",
+          "spoken": "street.",
+          "s": 50.887,
+          "e": 51.455
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "But here's the twist: once you clear a floor, all [fifteen|15] jacks retract.",
+      "spoken": "But here's the twist: once you clear a floor, all fifteen jacks retract.",
+      "s": 51.585,
+      "e": 56.91,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 51.585,
+          "e": 51.865
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 51.865,
+          "e": 52.332
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 52.332,
+          "e": 52.613
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 52.613,
+          "e": 53.08
+        },
+        {
+          "word": "once",
+          "spoken": "once",
+          "s": 53.08,
+          "e": 53.453
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 53.453,
+          "e": 53.734
+        },
+        {
+          "word": "clear",
+          "spoken": "clear",
+          "s": 53.734,
+          "e": 54.201
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 54.201,
+          "e": 54.388
+        },
+        {
+          "word": "floor,",
+          "spoken": "floor,",
+          "s": 54.388,
+          "e": 54.855
+        },
+        {
+          "word": "all",
+          "spoken": "all",
+          "s": 54.855,
+          "e": 55.135
+        },
+        {
+          "word": "15",
+          "spoken": "fifteen",
+          "s": 55.135,
+          "e": 55.789
+        },
+        {
+          "word": "jacks",
+          "spoken": "jacks",
+          "s": 55.789,
+          "e": 56.256
+        },
+        {
+          "word": "retract.",
+          "spoken": "retract.",
+          "s": 56.256,
+          "e": 56.91
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "The entire roof cap sinks onto the next level down.",
+      "spoken": "The entire roof cap sinks onto the next level down.",
+      "s": 56.97,
+      "e": 60.895,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 56.97,
+          "e": 57.257
+        },
+        {
+          "word": "entire",
+          "spoken": "entire",
+          "s": 57.257,
+          "e": 57.832
+        },
+        {
+          "word": "roof",
+          "spoken": "roof",
+          "s": 57.832,
+          "e": 58.215
+        },
+        {
+          "word": "cap",
+          "spoken": "cap",
+          "s": 58.215,
+          "e": 58.502
+        },
+        {
+          "word": "sinks",
+          "spoken": "sinks",
+          "s": 58.502,
+          "e": 58.98
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 58.98,
+          "e": 59.363
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 59.363,
+          "e": 59.65
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 59.65,
+          "e": 60.033
+        },
+        {
+          "word": "level",
+          "spoken": "level",
+          "s": 60.033,
+          "e": 60.512
+        },
+        {
+          "word": "down.",
+          "spoken": "down.",
+          "s": 60.512,
+          "e": 60.895
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "You repeat that silent drop [forty|40] times until the Grand Prince Hotel Akasaka is gone.",
+      "spoken": "You repeat that silent drop forty times until the Grand Prince Hotel Akasaka is gone.",
+      "s": 60.955,
+      "e": 67.58,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 60.955,
+          "e": 61.239
+        },
+        {
+          "word": "repeat",
+          "spoken": "repeat",
+          "s": 61.239,
+          "e": 61.807
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 61.807,
+          "e": 62.185
+        },
+        {
+          "word": "silent",
+          "spoken": "silent",
+          "s": 62.185,
+          "e": 62.753
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 62.753,
+          "e": 63.132
+        },
+        {
+          "word": "40",
+          "spoken": "forty",
+          "s": 63.132,
+          "e": 63.605
+        },
+        {
+          "word": "times",
+          "spoken": "times",
+          "s": 63.605,
+          "e": 64.078
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 64.078,
+          "e": 64.551
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 64.551,
+          "e": 64.835
+        },
+        {
+          "word": "Grand",
+          "spoken": "Grand",
+          "s": 64.835,
+          "e": 65.309
+        },
+        {
+          "word": "Prince",
+          "spoken": "Prince",
+          "s": 65.309,
+          "e": 65.876
+        },
+        {
+          "word": "Hotel",
+          "spoken": "Hotel",
+          "s": 65.876,
+          "e": 66.35
+        },
+        {
+          "word": "Akasaka",
+          "spoken": "Akasaka",
+          "s": 66.35,
+          "e": 67.012
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 67.012,
+          "e": 67.201
+        },
+        {
+          "word": "gone.",
+          "spoken": "gone.",
+          "s": 67.201,
+          "e": 67.58
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "This tower eats [forty|40] stories without a single blast.",
+      "spoken": "This tower eats forty stories without a single blast.",
+      "s": 67.64,
+      "e": 71.79,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 67.64,
+          "e": 68.009
+        },
+        {
+          "word": "tower",
+          "spoken": "tower",
+          "s": 68.009,
+          "e": 68.47
+        },
+        {
+          "word": "eats",
+          "spoken": "eats",
+          "s": 68.47,
+          "e": 68.839
+        },
+        {
+          "word": "40",
+          "spoken": "forty",
+          "s": 68.839,
+          "e": 69.3
+        },
+        {
+          "word": "stories",
+          "spoken": "stories",
+          "s": 69.3,
+          "e": 69.946
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 69.946,
+          "e": 70.591
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 70.591,
+          "e": 70.776
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 70.776,
+          "e": 71.329
+        },
+        {
+          "word": "blast.",
+          "spoken": "blast.",
+          "s": 71.329,
+          "e": 71.79
+        }
+      ]
+    }
+  ]
+}

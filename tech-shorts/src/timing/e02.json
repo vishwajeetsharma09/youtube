@@ -1,0 +1,1277 @@
+{
+  "episode": "e02",
+  "voice": "af_heart",
+  "sampleRate": 24000,
+  "duration": 77.44,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You touch your phone over [twenty-six hundred|2,600] times a day—so why does a winter glove completely break it?",
+      "spoken": "You touch your phone over twenty-six hundred times a day—so why does a winter glove completely break it?",
+      "s": 0,
+      "e": 6.175,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.215
+        },
+        {
+          "word": "touch",
+          "spoken": "touch",
+          "s": 0.215,
+          "e": 0.574
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.574,
+          "e": 0.862
+        },
+        {
+          "word": "phone",
+          "spoken": "phone",
+          "s": 0.862,
+          "e": 1.221
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 1.221,
+          "e": 1.508
+        },
+        {
+          "word": "2,600",
+          "spoken": "twenty-six hundred",
+          "s": 1.508,
+          "e": 2.657
+        },
+        {
+          "word": "times",
+          "spoken": "times",
+          "s": 2.657,
+          "e": 3.016
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 3.016,
+          "e": 3.159
+        },
+        {
+          "word": "day—so",
+          "spoken": "day—so",
+          "s": 3.159,
+          "e": 3.518
+        },
+        {
+          "word": "why",
+          "spoken": "why",
+          "s": 3.518,
+          "e": 3.734
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 3.734,
+          "e": 4.021
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 4.021,
+          "e": 4.165
+        },
+        {
+          "word": "winter",
+          "spoken": "winter",
+          "s": 4.165,
+          "e": 4.595
+        },
+        {
+          "word": "glove",
+          "spoken": "glove",
+          "s": 4.595,
+          "e": 4.954
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 4.954,
+          "e": 5.672
+        },
+        {
+          "word": "break",
+          "spoken": "break",
+          "s": 5.672,
+          "e": 6.031
+        },
+        {
+          "word": "it?",
+          "spoken": "it?",
+          "s": 6.031,
+          "e": 6.175
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Tap, tap, tap. You poke the glass with your wool glove, and nothing happens.",
+      "spoken": "Tap, tap, tap. You poke the glass with your wool glove, and nothing happens.",
+      "s": 6.295,
+      "e": 11.07,
+      "words": [
+        {
+          "word": "Tap,",
+          "spoken": "Tap,",
+          "s": 6.295,
+          "e": 6.542
+        },
+        {
+          "word": "tap,",
+          "spoken": "tap,",
+          "s": 6.542,
+          "e": 6.789
+        },
+        {
+          "word": "tap.",
+          "spoken": "tap.",
+          "s": 6.789,
+          "e": 7.036
+        },
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 7.036,
+          "e": 7.283
+        },
+        {
+          "word": "poke",
+          "spoken": "poke",
+          "s": 7.283,
+          "e": 7.612
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 7.612,
+          "e": 7.859
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 7.859,
+          "e": 8.271
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 8.271,
+          "e": 8.6
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.6,
+          "e": 8.929
+        },
+        {
+          "word": "wool",
+          "spoken": "wool",
+          "s": 8.929,
+          "e": 9.259
+        },
+        {
+          "word": "glove,",
+          "spoken": "glove,",
+          "s": 9.259,
+          "e": 9.67
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.67,
+          "e": 9.917
+        },
+        {
+          "word": "nothing",
+          "spoken": "nothing",
+          "s": 9.917,
+          "e": 10.494
+        },
+        {
+          "word": "happens.",
+          "spoken": "happens.",
+          "s": 10.494,
+          "e": 11.07
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Pull the glove off, touch the exact same spot with bare skin—zing, it opens.",
+      "spoken": "Pull the glove off, touch the exact same spot with bare skin—zing, it opens.",
+      "s": 11.19,
+      "e": 16.49,
+      "words": [
+        {
+          "word": "Pull",
+          "spoken": "Pull",
+          "s": 11.19,
+          "e": 11.549
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.549,
+          "e": 11.819
+        },
+        {
+          "word": "glove",
+          "spoken": "glove",
+          "s": 11.819,
+          "e": 12.268
+        },
+        {
+          "word": "off,",
+          "spoken": "off,",
+          "s": 12.268,
+          "e": 12.537
+        },
+        {
+          "word": "touch",
+          "spoken": "touch",
+          "s": 12.537,
+          "e": 12.987
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 12.987,
+          "e": 13.256
+        },
+        {
+          "word": "exact",
+          "spoken": "exact",
+          "s": 13.256,
+          "e": 13.705
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 13.705,
+          "e": 14.065
+        },
+        {
+          "word": "spot",
+          "spoken": "spot",
+          "s": 14.065,
+          "e": 14.424
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 14.424,
+          "e": 14.783
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "s": 14.783,
+          "e": 15.143
+        },
+        {
+          "word": "skin—zing,",
+          "spoken": "skin—zing,",
+          "s": 15.143,
+          "e": 15.861
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 15.861,
+          "e": 16.041
+        },
+        {
+          "word": "opens.",
+          "spoken": "opens.",
+          "s": 16.041,
+          "e": 16.49
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Peel back that top layer of glass, and you find two invisible sheets of clear metal.",
+      "spoken": "Peel back that top layer of glass, and you find two invisible sheets of clear metal.",
+      "s": 16.61,
+      "e": 22.035,
+      "words": [
+        {
+          "word": "Peel",
+          "spoken": "Peel",
+          "s": 16.61,
+          "e": 16.934
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 16.934,
+          "e": 17.258
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 17.258,
+          "e": 17.582
+        },
+        {
+          "word": "top",
+          "spoken": "top",
+          "s": 17.582,
+          "e": 17.825
+        },
+        {
+          "word": "layer",
+          "spoken": "layer",
+          "s": 17.825,
+          "e": 18.229
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 18.229,
+          "e": 18.391
+        },
+        {
+          "word": "glass,",
+          "spoken": "glass,",
+          "s": 18.391,
+          "e": 18.796
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 18.796,
+          "e": 19.039
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 19.039,
+          "e": 19.282
+        },
+        {
+          "word": "find",
+          "spoken": "find",
+          "s": 19.282,
+          "e": 19.606
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 19.606,
+          "e": 19.849
+        },
+        {
+          "word": "invisible",
+          "spoken": "invisible",
+          "s": 19.849,
+          "e": 20.578
+        },
+        {
+          "word": "sheets",
+          "spoken": "sheets",
+          "s": 20.578,
+          "e": 21.063
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 21.063,
+          "e": 21.225
+        },
+        {
+          "word": "clear",
+          "spoken": "clear",
+          "s": 21.225,
+          "e": 21.63
+        },
+        {
+          "word": "metal.",
+          "spoken": "metal.",
+          "s": 21.63,
+          "e": 22.035
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "One sheet runs vertical wires, the other runs horizontal wires, forming a microscopic electrical grid.",
+      "spoken": "One sheet runs vertical wires, the other runs horizontal wires, forming a microscopic electrical grid.",
+      "s": 22.155,
+      "e": 29.605,
+      "words": [
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 22.155,
+          "e": 22.415
+        },
+        {
+          "word": "sheet",
+          "spoken": "sheet",
+          "s": 22.415,
+          "e": 22.848
+        },
+        {
+          "word": "runs",
+          "spoken": "runs",
+          "s": 22.848,
+          "e": 23.195
+        },
+        {
+          "word": "vertical",
+          "spoken": "vertical",
+          "s": 23.195,
+          "e": 23.888
+        },
+        {
+          "word": "wires,",
+          "spoken": "wires,",
+          "s": 23.888,
+          "e": 24.321
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.321,
+          "e": 24.581
+        },
+        {
+          "word": "other",
+          "spoken": "other",
+          "s": 24.581,
+          "e": 25.014
+        },
+        {
+          "word": "runs",
+          "spoken": "runs",
+          "s": 25.014,
+          "e": 25.36
+        },
+        {
+          "word": "horizontal",
+          "spoken": "horizontal",
+          "s": 25.36,
+          "e": 26.227
+        },
+        {
+          "word": "wires,",
+          "spoken": "wires,",
+          "s": 26.227,
+          "e": 26.66
+        },
+        {
+          "word": "forming",
+          "spoken": "forming",
+          "s": 26.66,
+          "e": 27.266
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 27.266,
+          "e": 27.439
+        },
+        {
+          "word": "microscopic",
+          "spoken": "microscopic",
+          "s": 27.439,
+          "e": 28.392
+        },
+        {
+          "word": "electrical",
+          "spoken": "electrical",
+          "s": 28.392,
+          "e": 29.258
+        },
+        {
+          "word": "grid.",
+          "spoken": "grid.",
+          "s": 29.258,
+          "e": 29.605
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Your phone pumps a tiny voltage through those wires, projecting an invisible electric field above the glass.",
+      "spoken": "Your phone pumps a tiny voltage through those wires, projecting an invisible electric field above the glass.",
+      "s": 29.725,
+      "e": 36.95,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 29.725,
+          "e": 30.043
+        },
+        {
+          "word": "phone",
+          "spoken": "phone",
+          "s": 30.043,
+          "e": 30.44
+        },
+        {
+          "word": "pumps",
+          "spoken": "pumps",
+          "s": 30.44,
+          "e": 30.837
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 30.837,
+          "e": 30.995
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 30.995,
+          "e": 31.313
+        },
+        {
+          "word": "voltage",
+          "spoken": "voltage",
+          "s": 31.313,
+          "e": 31.869
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 31.869,
+          "e": 32.424
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 32.424,
+          "e": 32.821
+        },
+        {
+          "word": "wires,",
+          "spoken": "wires,",
+          "s": 32.821,
+          "e": 33.218
+        },
+        {
+          "word": "projecting",
+          "spoken": "projecting",
+          "s": 33.218,
+          "e": 34.012
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 34.012,
+          "e": 34.171
+        },
+        {
+          "word": "invisible",
+          "spoken": "invisible",
+          "s": 34.171,
+          "e": 34.886
+        },
+        {
+          "word": "electric",
+          "spoken": "electric",
+          "s": 34.886,
+          "e": 35.521
+        },
+        {
+          "word": "field",
+          "spoken": "field",
+          "s": 35.521,
+          "e": 35.918
+        },
+        {
+          "word": "above",
+          "spoken": "above",
+          "s": 35.918,
+          "e": 36.315
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 36.315,
+          "e": 36.553
+        },
+        {
+          "word": "glass.",
+          "spoken": "glass.",
+          "s": 36.553,
+          "e": 36.95
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Your body is mostly salty water, which means your bare finger naturally conducts electricity.",
+      "spoken": "Your body is mostly salty water, which means your bare finger naturally conducts electricity.",
+      "s": 37.07,
+      "e": 43.32,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 37.07,
+          "e": 37.391
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 37.391,
+          "e": 37.711
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 37.711,
+          "e": 37.871
+        },
+        {
+          "word": "mostly",
+          "spoken": "mostly",
+          "s": 37.871,
+          "e": 38.352
+        },
+        {
+          "word": "salty",
+          "spoken": "salty",
+          "s": 38.352,
+          "e": 38.753
+        },
+        {
+          "word": "water,",
+          "spoken": "water,",
+          "s": 38.753,
+          "e": 39.153
+        },
+        {
+          "word": "which",
+          "spoken": "which",
+          "s": 39.153,
+          "e": 39.554
+        },
+        {
+          "word": "means",
+          "spoken": "means",
+          "s": 39.554,
+          "e": 39.955
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 39.955,
+          "e": 40.275
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "s": 40.275,
+          "e": 40.596
+        },
+        {
+          "word": "finger",
+          "spoken": "finger",
+          "s": 40.596,
+          "e": 41.076
+        },
+        {
+          "word": "naturally",
+          "spoken": "naturally",
+          "s": 41.076,
+          "e": 41.798
+        },
+        {
+          "word": "conducts",
+          "spoken": "conducts",
+          "s": 41.798,
+          "e": 42.439
+        },
+        {
+          "word": "electricity.",
+          "spoken": "electricity.",
+          "s": 42.439,
+          "e": 43.32
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "The instant your skin touches the screen, you steal a tiny drop of charge from that spot.",
+      "spoken": "The instant your skin touches the screen, you steal a tiny drop of charge from that spot.",
+      "s": 43.44,
+      "e": 49.19,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 43.44,
+          "e": 43.68
+        },
+        {
+          "word": "instant",
+          "spoken": "instant",
+          "s": 43.68,
+          "e": 44.239
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 44.239,
+          "e": 44.558
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 44.558,
+          "e": 44.877
+        },
+        {
+          "word": "touches",
+          "spoken": "touches",
+          "s": 44.877,
+          "e": 45.437
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 45.437,
+          "e": 45.676
+        },
+        {
+          "word": "screen,",
+          "spoken": "screen,",
+          "s": 45.676,
+          "e": 46.155
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 46.155,
+          "e": 46.395
+        },
+        {
+          "word": "steal",
+          "spoken": "steal",
+          "s": 46.395,
+          "e": 46.794
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 46.794,
+          "e": 46.954
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 46.954,
+          "e": 47.273
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 47.273,
+          "e": 47.593
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 47.593,
+          "e": 47.752
+        },
+        {
+          "word": "charge",
+          "spoken": "charge",
+          "s": 47.752,
+          "e": 48.232
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 48.232,
+          "e": 48.551
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 48.551,
+          "e": 48.871
+        },
+        {
+          "word": "spot.",
+          "spoken": "spot.",
+          "s": 48.871,
+          "e": 49.19
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "A chip measures that voltage drop across the grid and pinpoints your finger in [five|5] milliseconds.",
+      "spoken": "A chip measures that voltage drop across the grid and pinpoints your finger in five milliseconds.",
+      "s": 49.31,
+      "e": 55.66,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 49.31,
+          "e": 49.465
+        },
+        {
+          "word": "chip",
+          "spoken": "chip",
+          "s": 49.465,
+          "e": 49.775
+        },
+        {
+          "word": "measures",
+          "spoken": "measures",
+          "s": 49.775,
+          "e": 50.394
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 50.394,
+          "e": 50.704
+        },
+        {
+          "word": "voltage",
+          "spoken": "voltage",
+          "s": 50.704,
+          "e": 51.246
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 51.246,
+          "e": 51.556
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 51.556,
+          "e": 52.02
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 52.02,
+          "e": 52.253
+        },
+        {
+          "word": "grid",
+          "spoken": "grid",
+          "s": 52.253,
+          "e": 52.562
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 52.562,
+          "e": 52.795
+        },
+        {
+          "word": "pinpoints",
+          "spoken": "pinpoints",
+          "s": 52.795,
+          "e": 53.492
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 53.492,
+          "e": 53.801
+        },
+        {
+          "word": "finger",
+          "spoken": "finger",
+          "s": 53.801,
+          "e": 54.266
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 54.266,
+          "e": 54.421
+        },
+        {
+          "word": "5",
+          "spoken": "five",
+          "s": 54.421,
+          "e": 54.731
+        },
+        {
+          "word": "milliseconds.",
+          "spoken": "milliseconds.",
+          "s": 54.731,
+          "e": 55.66
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "But here's the part everybody gets wrong: your screen isn't feeling pressure or body heat.",
+      "spoken": "But here's the part everybody gets wrong: your screen isn't feeling pressure or body heat.",
+      "s": 55.78,
+      "e": 61.63,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 55.78,
+          "e": 56.024
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 56.024,
+          "e": 56.43
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 56.43,
+          "e": 56.674
+        },
+        {
+          "word": "part",
+          "spoken": "part",
+          "s": 56.674,
+          "e": 56.999
+        },
+        {
+          "word": "everybody",
+          "spoken": "everybody",
+          "s": 56.999,
+          "e": 57.73
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 57.73,
+          "e": 58.055
+        },
+        {
+          "word": "wrong:",
+          "spoken": "wrong:",
+          "s": 58.055,
+          "e": 58.461
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 58.461,
+          "e": 58.786
+        },
+        {
+          "word": "screen",
+          "spoken": "screen",
+          "s": 58.786,
+          "e": 59.274
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 59.274,
+          "e": 59.599
+        },
+        {
+          "word": "feeling",
+          "spoken": "feeling",
+          "s": 59.599,
+          "e": 60.168
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 60.168,
+          "e": 60.818
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 60.818,
+          "e": 60.98
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 60.98,
+          "e": 61.305
+        },
+        {
+          "word": "heat.",
+          "spoken": "heat.",
+          "s": 61.305,
+          "e": 61.63
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "It only cares about electricity—so thick wool blocks your body's charge. Nope, dead screen.",
+      "spoken": "It only cares about electricity—so thick wool blocks your body's charge. Nope, dead screen.",
+      "s": 61.75,
+      "e": 68.15,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 61.75,
+          "e": 61.925
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 61.925,
+          "e": 62.276
+        },
+        {
+          "word": "cares",
+          "spoken": "cares",
+          "s": 62.276,
+          "e": 62.714
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 62.714,
+          "e": 63.153
+        },
+        {
+          "word": "electricity—so",
+          "spoken": "electricity—so",
+          "s": 63.153,
+          "e": 64.292
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 64.292,
+          "e": 64.731
+        },
+        {
+          "word": "wool",
+          "spoken": "wool",
+          "s": 64.731,
+          "e": 65.082
+        },
+        {
+          "word": "blocks",
+          "spoken": "blocks",
+          "s": 65.082,
+          "e": 65.608
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 65.608,
+          "e": 65.958
+        },
+        {
+          "word": "body's",
+          "spoken": "body's",
+          "s": 65.958,
+          "e": 66.397
+        },
+        {
+          "word": "charge.",
+          "spoken": "charge.",
+          "s": 66.397,
+          "e": 66.923
+        },
+        {
+          "word": "Nope,",
+          "spoken": "Nope,",
+          "s": 66.923,
+          "e": 67.273
+        },
+        {
+          "word": "dead",
+          "spoken": "dead",
+          "s": 67.273,
+          "e": 67.624
+        },
+        {
+          "word": "screen.",
+          "spoken": "screen.",
+          "s": 67.624,
+          "e": 68.15
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Meanwhile, a cold hot dog has salt and moisture, so it completes the circuit and scrolls just fine.",
+      "spoken": "Meanwhile, a cold hot dog has salt and moisture, so it completes the circuit and scrolls just fine.",
+      "s": 68.27,
+      "e": 75.095,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "spoken": "Meanwhile,",
+          "s": 68.27,
+          "e": 69.038
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 69.038,
+          "e": 69.208
+        },
+        {
+          "word": "cold",
+          "spoken": "cold",
+          "s": 69.208,
+          "e": 69.55
+        },
+        {
+          "word": "hot",
+          "spoken": "hot",
+          "s": 69.55,
+          "e": 69.806
+        },
+        {
+          "word": "dog",
+          "spoken": "dog",
+          "s": 69.806,
+          "e": 70.062
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 70.062,
+          "e": 70.318
+        },
+        {
+          "word": "salt",
+          "spoken": "salt",
+          "s": 70.318,
+          "e": 70.659
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 70.659,
+          "e": 70.915
+        },
+        {
+          "word": "moisture,",
+          "spoken": "moisture,",
+          "s": 70.915,
+          "e": 71.597
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 71.597,
+          "e": 71.768
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 71.768,
+          "e": 71.938
+        },
+        {
+          "word": "completes",
+          "spoken": "completes",
+          "s": 71.938,
+          "e": 72.706
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 72.706,
+          "e": 72.962
+        },
+        {
+          "word": "circuit",
+          "spoken": "circuit",
+          "s": 72.962,
+          "e": 73.559
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 73.559,
+          "e": 73.815
+        },
+        {
+          "word": "scrolls",
+          "spoken": "scrolls",
+          "s": 73.815,
+          "e": 74.413
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 74.413,
+          "e": 74.754
+        },
+        {
+          "word": "fine.",
+          "spoken": "fine.",
+          "s": 74.754,
+          "e": 75.095
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Which is pretty wild when...",
+      "spoken": "Which is pretty wild when...",
+      "s": 75.215,
+      "e": 77.44,
+      "words": [
+        {
+          "word": "Which",
+          "spoken": "Which",
+          "s": 75.215,
+          "e": 75.745
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 75.745,
+          "e": 75.957
+        },
+        {
+          "word": "pretty",
+          "spoken": "pretty",
+          "s": 75.957,
+          "e": 76.592
+        },
+        {
+          "word": "wild",
+          "spoken": "wild",
+          "s": 76.592,
+          "e": 77.016
+        },
+        {
+          "word": "when...",
+          "spoken": "when...",
+          "s": 77.016,
+          "e": 77.44
+        }
+      ]
+    }
+  ]
+}

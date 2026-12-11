@@ -1,0 +1,917 @@
+{
+  "episode": "e15",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 64.575,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture this 400-ton airliner stopping with screaming engines and rubber tires — until its hidden wheel discs glow hotter than lava and refuse to melt.",
+      "spoken": "You picture this 400-ton airliner stopping with screaming engines and rubber tires — until its hidden wheel discs glow hotter than lava and refuse to melt.",
+      "s": 0,
+      "e": 10.95,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.255
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.255,
+          "e": 0.849
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 0.849,
+          "e": 1.188
+        },
+        {
+          "word": "400-ton",
+          "spoken": "400-ton",
+          "s": 1.188,
+          "e": 1.698
+        },
+        {
+          "word": "airliner",
+          "spoken": "airliner",
+          "s": 1.698,
+          "e": 2.377
+        },
+        {
+          "word": "stopping",
+          "spoken": "stopping",
+          "s": 2.377,
+          "e": 3.056
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 3.056,
+          "e": 3.395
+        },
+        {
+          "word": "screaming",
+          "spoken": "screaming",
+          "s": 3.395,
+          "e": 4.159
+        },
+        {
+          "word": "engines",
+          "spoken": "engines",
+          "s": 4.159,
+          "e": 4.753
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 4.753,
+          "e": 5.008
+        },
+        {
+          "word": "rubber",
+          "spoken": "rubber",
+          "s": 5.008,
+          "e": 5.517
+        },
+        {
+          "word": "tires",
+          "spoken": "tires",
+          "s": 5.517,
+          "e": 5.942
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 5.942,
+          "e": 6.112
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 6.112,
+          "e": 6.536
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 6.536,
+          "e": 6.791
+        },
+        {
+          "word": "hidden",
+          "spoken": "hidden",
+          "s": 6.791,
+          "e": 7.3
+        },
+        {
+          "word": "wheel",
+          "spoken": "wheel",
+          "s": 7.3,
+          "e": 7.724
+        },
+        {
+          "word": "discs",
+          "spoken": "discs",
+          "s": 7.724,
+          "e": 8.149
+        },
+        {
+          "word": "glow",
+          "spoken": "glow",
+          "s": 8.149,
+          "e": 8.488
+        },
+        {
+          "word": "hotter",
+          "spoken": "hotter",
+          "s": 8.488,
+          "e": 8.998
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 8.998,
+          "e": 9.337
+        },
+        {
+          "word": "lava",
+          "spoken": "lava",
+          "s": 9.337,
+          "e": 9.677
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.677,
+          "e": 9.931
+        },
+        {
+          "word": "refuse",
+          "spoken": "refuse",
+          "s": 9.931,
+          "e": 10.441
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 10.441,
+          "e": 10.61
+        },
+        {
+          "word": "melt.",
+          "spoken": "melt.",
+          "s": 10.61,
+          "e": 10.95
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Peel back the wheel hub, and you find stacked carbon-carbon discs clamping shut at 160 miles an hour.",
+      "spoken": "Peel back the wheel hub, and you find stacked carbon-carbon discs clamping shut at 160 miles an hour.",
+      "s": 11.01,
+      "e": 18.56,
+      "words": [
+        {
+          "word": "Peel",
+          "spoken": "Peel",
+          "s": 11.01,
+          "e": 11.383
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 11.383,
+          "e": 11.756
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.756,
+          "e": 12.035
+        },
+        {
+          "word": "wheel",
+          "spoken": "wheel",
+          "s": 12.035,
+          "e": 12.501
+        },
+        {
+          "word": "hub,",
+          "spoken": "hub,",
+          "s": 12.501,
+          "e": 12.781
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 12.781,
+          "e": 13.061
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 13.061,
+          "e": 13.34
+        },
+        {
+          "word": "find",
+          "spoken": "find",
+          "s": 13.34,
+          "e": 13.713
+        },
+        {
+          "word": "stacked",
+          "spoken": "stacked",
+          "s": 13.713,
+          "e": 14.366
+        },
+        {
+          "word": "carbon-carbon",
+          "spoken": "carbon-carbon",
+          "s": 14.366,
+          "e": 15.484
+        },
+        {
+          "word": "discs",
+          "spoken": "discs",
+          "s": 15.484,
+          "e": 15.95
+        },
+        {
+          "word": "clamping",
+          "spoken": "clamping",
+          "s": 15.95,
+          "e": 16.696
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 16.696,
+          "e": 17.069
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 17.069,
+          "e": 17.255
+        },
+        {
+          "word": "160",
+          "spoken": "160",
+          "s": 17.255,
+          "e": 17.535
+        },
+        {
+          "word": "miles",
+          "spoken": "miles",
+          "s": 17.535,
+          "e": 18.001
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 18.001,
+          "e": 18.187
+        },
+        {
+          "word": "hour.",
+          "spoken": "hour.",
+          "s": 18.187,
+          "e": 18.56
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Friction slams that 400-ton momentum straight into heat, spiking the stack past [fifteen hundred degrees Celsius|1,500°C].",
+      "spoken": "Friction slams that 400-ton momentum straight into heat, spiking the stack past fifteen hundred degrees Celsius.",
+      "s": 18.62,
+      "e": 27.045,
+      "words": [
+        {
+          "word": "Friction",
+          "spoken": "Friction",
+          "s": 18.62,
+          "e": 19.322
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 19.322,
+          "e": 19.761
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 19.761,
+          "e": 20.112
+        },
+        {
+          "word": "400-ton",
+          "spoken": "400-ton",
+          "s": 20.112,
+          "e": 20.638
+        },
+        {
+          "word": "momentum",
+          "spoken": "momentum",
+          "s": 20.638,
+          "e": 21.341
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 21.341,
+          "e": 22.043
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 22.043,
+          "e": 22.394
+        },
+        {
+          "word": "heat,",
+          "spoken": "heat,",
+          "s": 22.394,
+          "e": 22.745
+        },
+        {
+          "word": "spiking",
+          "spoken": "spiking",
+          "s": 22.745,
+          "e": 23.359
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 23.359,
+          "e": 23.622
+        },
+        {
+          "word": "stack",
+          "spoken": "stack",
+          "s": 23.622,
+          "e": 24.061
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 24.061,
+          "e": 24.412
+        },
+        {
+          "word": "1,500°C",
+          "spoken": "fifteen hundred degrees Celsius",
+          "s": 24.412,
+          "e": 26.869
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 26.869,
+          "e": 27.045
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Steel brakes would liquefy on the runway. Carbon doesn't.",
+      "spoken": "Steel brakes would liquefy on the runway. Carbon doesn't.",
+      "s": 27.105,
+      "e": 31.455,
+      "words": [
+        {
+          "word": "Steel",
+          "spoken": "Steel",
+          "s": 27.105,
+          "e": 27.578
+        },
+        {
+          "word": "brakes",
+          "spoken": "brakes",
+          "s": 27.578,
+          "e": 28.145
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 28.145,
+          "e": 28.618
+        },
+        {
+          "word": "liquefy",
+          "spoken": "liquefy",
+          "s": 28.618,
+          "e": 29.28
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 29.28,
+          "e": 29.469
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 29.469,
+          "e": 29.753
+        },
+        {
+          "word": "runway.",
+          "spoken": "runway.",
+          "s": 29.753,
+          "e": 30.32
+        },
+        {
+          "word": "Carbon",
+          "spoken": "Carbon",
+          "s": 30.32,
+          "e": 30.888
+        },
+        {
+          "word": "doesn't.",
+          "spoken": "doesn't.",
+          "s": 30.888,
+          "e": 31.455
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "While heat shakes metal atoms apart, carbon fibers lock tighter under extreme pressure.",
+      "spoken": "While heat shakes metal atoms apart, carbon fibers lock tighter under extreme pressure.",
+      "s": 31.515,
+      "e": 37.915,
+      "words": [
+        {
+          "word": "While",
+          "spoken": "While",
+          "s": 31.515,
+          "e": 31.953
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 31.953,
+          "e": 32.304
+        },
+        {
+          "word": "shakes",
+          "spoken": "shakes",
+          "s": 32.304,
+          "e": 32.83
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 32.83,
+          "e": 33.268
+        },
+        {
+          "word": "atoms",
+          "spoken": "atoms",
+          "s": 33.268,
+          "e": 33.707
+        },
+        {
+          "word": "apart,",
+          "spoken": "apart,",
+          "s": 33.707,
+          "e": 34.145
+        },
+        {
+          "word": "carbon",
+          "spoken": "carbon",
+          "s": 34.145,
+          "e": 34.671
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 34.671,
+          "e": 35.197
+        },
+        {
+          "word": "lock",
+          "spoken": "lock",
+          "s": 35.197,
+          "e": 35.548
+        },
+        {
+          "word": "tighter",
+          "spoken": "tighter",
+          "s": 35.548,
+          "e": 36.162
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 36.162,
+          "e": 36.6
+        },
+        {
+          "word": "extreme",
+          "spoken": "extreme",
+          "s": 36.6,
+          "e": 37.214
+        },
+        {
+          "word": "pressure.",
+          "spoken": "pressure.",
+          "s": 37.214,
+          "e": 37.915
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Here's the twist: carbon-composite discs actually get stronger as they heat up.",
+      "spoken": "Here's the twist: carbon-composite discs actually get stronger as they heat up.",
+      "s": 38.045,
+      "e": 43.795,
+      "words": [
+        {
+          "word": "Here's",
+          "spoken": "Here's",
+          "s": 38.045,
+          "e": 38.494
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 38.494,
+          "e": 38.764
+        },
+        {
+          "word": "twist:",
+          "spoken": "twist:",
+          "s": 38.764,
+          "e": 39.213
+        },
+        {
+          "word": "carbon-composite",
+          "spoken": "carbon-composite",
+          "s": 39.213,
+          "e": 40.561
+        },
+        {
+          "word": "discs",
+          "spoken": "discs",
+          "s": 40.561,
+          "e": 41.01
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 41.01,
+          "e": 41.729
+        },
+        {
+          "word": "get",
+          "spoken": "get",
+          "s": 41.729,
+          "e": 41.998
+        },
+        {
+          "word": "stronger",
+          "spoken": "stronger",
+          "s": 41.998,
+          "e": 42.717
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 42.717,
+          "e": 42.897
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 42.897,
+          "e": 43.256
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 43.256,
+          "e": 43.615
+        },
+        {
+          "word": "up.",
+          "spoken": "up.",
+          "s": 43.615,
+          "e": 43.795
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "In an aborted takeoff, those glowing stacks absorb over [one gigajoule|1 GJ] of kinetic energy in seconds.",
+      "spoken": "In an aborted takeoff, those glowing stacks absorb over one gigajoule of kinetic energy in seconds.",
+      "s": 43.855,
+      "e": 51.23,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 43.855,
+          "e": 44.035
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 44.035,
+          "e": 44.215
+        },
+        {
+          "word": "aborted",
+          "spoken": "aborted",
+          "s": 44.215,
+          "e": 44.844
+        },
+        {
+          "word": "takeoff,",
+          "spoken": "takeoff,",
+          "s": 44.844,
+          "e": 45.474
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 45.474,
+          "e": 45.924
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 45.924,
+          "e": 46.553
+        },
+        {
+          "word": "stacks",
+          "spoken": "stacks",
+          "s": 46.553,
+          "e": 47.093
+        },
+        {
+          "word": "absorb",
+          "spoken": "absorb",
+          "s": 47.093,
+          "e": 47.632
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 47.632,
+          "e": 47.992
+        },
+        {
+          "word": "1 GJ",
+          "spoken": "one gigajoule",
+          "s": 47.992,
+          "e": 49.071
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 49.071,
+          "e": 49.251
+        },
+        {
+          "word": "kinetic",
+          "spoken": "kinetic",
+          "s": 49.251,
+          "e": 49.881
+        },
+        {
+          "word": "energy",
+          "spoken": "energy",
+          "s": 49.881,
+          "e": 50.421
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 50.421,
+          "e": 50.6
+        },
+        {
+          "word": "seconds.",
+          "spoken": "seconds.",
+          "s": 50.6,
+          "e": 51.23
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Reverse thrust only slows the air — the carbon inside the wheels takes the brutal hit.",
+      "spoken": "Reverse thrust only slows the air — the carbon inside the wheels takes the brutal hit.",
+      "s": 51.29,
+      "e": 57.615,
+      "words": [
+        {
+          "word": "Reverse",
+          "spoken": "Reverse",
+          "s": 51.29,
+          "e": 51.914
+        },
+        {
+          "word": "thrust",
+          "spoken": "thrust",
+          "s": 51.914,
+          "e": 52.448
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 52.448,
+          "e": 52.804
+        },
+        {
+          "word": "slows",
+          "spoken": "slows",
+          "s": 52.804,
+          "e": 53.25
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 53.25,
+          "e": 53.517
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 53.517,
+          "e": 53.784
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 53.784,
+          "e": 53.963
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 53.963,
+          "e": 54.23
+        },
+        {
+          "word": "carbon",
+          "spoken": "carbon",
+          "s": 54.23,
+          "e": 54.764
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 54.764,
+          "e": 55.299
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 55.299,
+          "e": 55.566
+        },
+        {
+          "word": "wheels",
+          "spoken": "wheels",
+          "s": 55.566,
+          "e": 56.101
+        },
+        {
+          "word": "takes",
+          "spoken": "takes",
+          "s": 56.101,
+          "e": 56.546
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 56.546,
+          "e": 56.813
+        },
+        {
+          "word": "brutal",
+          "spoken": "brutal",
+          "s": 56.813,
+          "e": 57.348
+        },
+        {
+          "word": "hit.",
+          "spoken": "hit.",
+          "s": 57.348,
+          "e": 57.615
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Next time a giant airliner touches down, it's white-hot carbon locking tight inside the hub.",
+      "spoken": "Next time a giant airliner touches down, it's white-hot carbon locking tight inside the hub.",
+      "s": 57.675,
+      "e": 64.575,
+      "words": [
+        {
+          "word": "Next",
+          "spoken": "Next",
+          "s": 57.675,
+          "e": 58.043
+        },
+        {
+          "word": "time",
+          "spoken": "time",
+          "s": 58.043,
+          "e": 58.411
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 58.411,
+          "e": 58.595
+        },
+        {
+          "word": "giant",
+          "spoken": "giant",
+          "s": 58.595,
+          "e": 59.055
+        },
+        {
+          "word": "airliner",
+          "spoken": "airliner",
+          "s": 59.055,
+          "e": 59.791
+        },
+        {
+          "word": "touches",
+          "spoken": "touches",
+          "s": 59.791,
+          "e": 60.435
+        },
+        {
+          "word": "down,",
+          "spoken": "down,",
+          "s": 60.435,
+          "e": 60.803
+        },
+        {
+          "word": "it's",
+          "spoken": "it's",
+          "s": 60.803,
+          "e": 61.079
+        },
+        {
+          "word": "white-hot",
+          "spoken": "white-hot",
+          "s": 61.079,
+          "e": 61.815
+        },
+        {
+          "word": "carbon",
+          "spoken": "carbon",
+          "s": 61.815,
+          "e": 62.367
+        },
+        {
+          "word": "locking",
+          "spoken": "locking",
+          "s": 62.367,
+          "e": 63.011
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 63.011,
+          "e": 63.471
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 63.471,
+          "e": 64.023
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 64.023,
+          "e": 64.299
+        },
+        {
+          "word": "hub.",
+          "spoken": "hub.",
+          "s": 64.299,
+          "e": 64.575
+        }
+      ]
+    }
+  ]
+}

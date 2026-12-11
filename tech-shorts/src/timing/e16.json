@@ -1,0 +1,755 @@
+{
+  "episode": "e16",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 49.285,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You picture this spinning table saw blade slicing the hot dog in half — until it stops cold without tearing the skin.",
+      "spoken": "You picture this spinning table saw blade slicing the hot dog in half — until it stops cold without tearing the skin.",
+      "s": 0,
+      "e": 7.925,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.248
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 0.248,
+          "e": 0.826
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 0.826,
+          "e": 1.156
+        },
+        {
+          "word": "spinning",
+          "spoken": "spinning",
+          "s": 1.156,
+          "e": 1.816
+        },
+        {
+          "word": "table",
+          "spoken": "table",
+          "s": 1.816,
+          "e": 2.229
+        },
+        {
+          "word": "saw",
+          "spoken": "saw",
+          "s": 2.229,
+          "e": 2.477
+        },
+        {
+          "word": "blade",
+          "spoken": "blade",
+          "s": 2.477,
+          "e": 2.889
+        },
+        {
+          "word": "slicing",
+          "spoken": "slicing",
+          "s": 2.889,
+          "e": 3.467
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 3.467,
+          "e": 3.715
+        },
+        {
+          "word": "hot",
+          "spoken": "hot",
+          "s": 3.715,
+          "e": 3.962
+        },
+        {
+          "word": "dog",
+          "spoken": "dog",
+          "s": 3.962,
+          "e": 4.21
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 4.21,
+          "e": 4.375
+        },
+        {
+          "word": "half",
+          "spoken": "half",
+          "s": 4.375,
+          "e": 4.705
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 4.705,
+          "e": 4.871
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 4.871,
+          "e": 5.283
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 5.283,
+          "e": 5.448
+        },
+        {
+          "word": "stops",
+          "spoken": "stops",
+          "s": 5.448,
+          "e": 5.861
+        },
+        {
+          "word": "cold",
+          "spoken": "cold",
+          "s": 5.861,
+          "e": 6.191
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 6.191,
+          "e": 6.769
+        },
+        {
+          "word": "tearing",
+          "spoken": "tearing",
+          "s": 6.769,
+          "e": 7.347
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 7.347,
+          "e": 7.595
+        },
+        {
+          "word": "skin.",
+          "spoken": "skin.",
+          "s": 7.595,
+          "e": 7.925
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Cutting motor power fails, because at [four thousand R P M|4,000 RPM] the steel carries too much momentum to coast.",
+      "spoken": "Cutting motor power fails, because at four thousand R P M the steel carries too much momentum to coast.",
+      "s": 7.985,
+      "e": 15.61,
+      "words": [
+        {
+          "word": "Cutting",
+          "spoken": "Cutting",
+          "s": 7.985,
+          "e": 8.628
+        },
+        {
+          "word": "motor",
+          "spoken": "motor",
+          "s": 8.628,
+          "e": 9.087
+        },
+        {
+          "word": "power",
+          "spoken": "power",
+          "s": 9.087,
+          "e": 9.547
+        },
+        {
+          "word": "fails,",
+          "spoken": "fails,",
+          "s": 9.547,
+          "e": 10.006
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 10.006,
+          "e": 10.649
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 10.649,
+          "e": 10.833
+        },
+        {
+          "word": "4,000 RPM",
+          "spoken": "four thousand R P M",
+          "s": 10.833,
+          "e": 12.211
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 12.211,
+          "e": 12.487
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 12.487,
+          "e": 12.946
+        },
+        {
+          "word": "carries",
+          "spoken": "carries",
+          "s": 12.946,
+          "e": 13.589
+        },
+        {
+          "word": "too",
+          "spoken": "too",
+          "s": 13.589,
+          "e": 13.865
+        },
+        {
+          "word": "much",
+          "spoken": "much",
+          "s": 13.865,
+          "e": 14.232
+        },
+        {
+          "word": "momentum",
+          "spoken": "momentum",
+          "s": 14.232,
+          "e": 14.967
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 14.967,
+          "e": 15.151
+        },
+        {
+          "word": "coast.",
+          "spoken": "coast.",
+          "s": 15.151,
+          "e": 15.61
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Instead, a tiny electrical signal runs through the blade, and conductive skin drains it on contact.",
+      "spoken": "Instead, a tiny electrical signal runs through the blade, and conductive skin drains it on contact.",
+      "s": 15.67,
+      "e": 22.97,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 15.67,
+          "e": 16.293
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 16.293,
+          "e": 16.471
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 16.471,
+          "e": 16.827
+        },
+        {
+          "word": "electrical",
+          "spoken": "electrical",
+          "s": 16.827,
+          "e": 17.718
+        },
+        {
+          "word": "signal",
+          "spoken": "signal",
+          "s": 17.718,
+          "e": 18.252
+        },
+        {
+          "word": "runs",
+          "spoken": "runs",
+          "s": 18.252,
+          "e": 18.608
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 18.608,
+          "e": 19.231
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 19.231,
+          "e": 19.498
+        },
+        {
+          "word": "blade,",
+          "spoken": "blade,",
+          "s": 19.498,
+          "e": 19.943
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 19.943,
+          "e": 20.21
+        },
+        {
+          "word": "conductive",
+          "spoken": "conductive",
+          "s": 20.21,
+          "e": 21.1
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 21.1,
+          "e": 21.457
+        },
+        {
+          "word": "drains",
+          "spoken": "drains",
+          "s": 21.457,
+          "e": 21.991
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 21.991,
+          "e": 22.169
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 22.169,
+          "e": 22.347
+        },
+        {
+          "word": "contact.",
+          "spoken": "contact.",
+          "s": 22.347,
+          "e": 22.97
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "That voltage drop releases a heavy spring, firing an aluminum brake block straight into the teeth.",
+      "spoken": "That voltage drop releases a heavy spring, firing an aluminum brake block straight into the teeth.",
+      "s": 23.03,
+      "e": 29.905,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 23.03,
+          "e": 23.365
+        },
+        {
+          "word": "voltage",
+          "spoken": "voltage",
+          "s": 23.365,
+          "e": 23.952
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 23.952,
+          "e": 24.288
+        },
+        {
+          "word": "releases",
+          "spoken": "releases",
+          "s": 24.288,
+          "e": 24.958
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 24.958,
+          "e": 25.126
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 25.126,
+          "e": 25.545
+        },
+        {
+          "word": "spring,",
+          "spoken": "spring,",
+          "s": 25.545,
+          "e": 26.048
+        },
+        {
+          "word": "firing",
+          "spoken": "firing",
+          "s": 26.048,
+          "e": 26.551
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 26.551,
+          "e": 26.719
+        },
+        {
+          "word": "aluminum",
+          "spoken": "aluminum",
+          "s": 26.719,
+          "e": 27.39
+        },
+        {
+          "word": "brake",
+          "spoken": "brake",
+          "s": 27.39,
+          "e": 27.809
+        },
+        {
+          "word": "block",
+          "spoken": "block",
+          "s": 27.809,
+          "e": 28.228
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 28.228,
+          "e": 28.899
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 28.899,
+          "e": 29.234
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 29.234,
+          "e": 29.486
+        },
+        {
+          "word": "teeth.",
+          "spoken": "teeth.",
+          "s": 29.486,
+          "e": 29.905
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "The blade's own momentum rams it deeper into the soft aluminum, locking the teeth in [five milliseconds|5 ms].",
+      "spoken": "The blade's own momentum rams it deeper into the soft aluminum, locking the teeth in five milliseconds.",
+      "s": 29.965,
+      "e": 37.765,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 29.965,
+          "e": 30.237
+        },
+        {
+          "word": "blade's",
+          "spoken": "blade's",
+          "s": 30.237,
+          "e": 30.781
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 30.781,
+          "e": 31.053
+        },
+        {
+          "word": "momentum",
+          "spoken": "momentum",
+          "s": 31.053,
+          "e": 31.779
+        },
+        {
+          "word": "rams",
+          "spoken": "rams",
+          "s": 31.779,
+          "e": 32.142
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 32.142,
+          "e": 32.323
+        },
+        {
+          "word": "deeper",
+          "spoken": "deeper",
+          "s": 32.323,
+          "e": 32.867
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 32.867,
+          "e": 33.23
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 33.23,
+          "e": 33.502
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 33.502,
+          "e": 33.865
+        },
+        {
+          "word": "aluminum,",
+          "spoken": "aluminum,",
+          "s": 33.865,
+          "e": 34.591
+        },
+        {
+          "word": "locking",
+          "spoken": "locking",
+          "s": 34.591,
+          "e": 35.225
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 35.225,
+          "e": 35.498
+        },
+        {
+          "word": "teeth",
+          "spoken": "teeth",
+          "s": 35.498,
+          "e": 35.951
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 35.951,
+          "e": 36.132
+        },
+        {
+          "word": "5 ms",
+          "spoken": "five milliseconds",
+          "s": 36.132,
+          "e": 37.584
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 37.584,
+          "e": 37.765
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "That violent collision wrecks the steel and yanks the entire assembly below the table.",
+      "spoken": "That violent collision wrecks the steel and yanks the entire assembly below the table.",
+      "s": 37.825,
+      "e": 43.975,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 37.825,
+          "e": 38.167
+        },
+        {
+          "word": "violent",
+          "spoken": "violent",
+          "s": 38.167,
+          "e": 38.765
+        },
+        {
+          "word": "collision",
+          "spoken": "collision",
+          "s": 38.765,
+          "e": 39.533
+        },
+        {
+          "word": "wrecks",
+          "spoken": "wrecks",
+          "s": 39.533,
+          "e": 40.046
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 40.046,
+          "e": 40.302
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 40.302,
+          "e": 40.729
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 40.729,
+          "e": 40.985
+        },
+        {
+          "word": "yanks",
+          "spoken": "yanks",
+          "s": 40.985,
+          "e": 41.413
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 41.413,
+          "e": 41.669
+        },
+        {
+          "word": "entire",
+          "spoken": "entire",
+          "s": 41.669,
+          "e": 42.181
+        },
+        {
+          "word": "assembly",
+          "spoken": "assembly",
+          "s": 42.181,
+          "e": 42.865
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 42.865,
+          "e": 43.292
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 43.292,
+          "e": 43.548
+        },
+        {
+          "word": "table.",
+          "spoken": "table.",
+          "s": 43.548,
+          "e": 43.975
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "The saw destroys its own blade so the hot dog never gets a scratch.",
+      "spoken": "The saw destroys its own blade so the hot dog never gets a scratch.",
+      "s": 44.035,
+      "e": 49.285,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 44.035,
+          "e": 44.327
+        },
+        {
+          "word": "saw",
+          "spoken": "saw",
+          "s": 44.327,
+          "e": 44.618
+        },
+        {
+          "word": "destroys",
+          "spoken": "destroys",
+          "s": 44.618,
+          "e": 45.396
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 45.396,
+          "e": 45.688
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 45.688,
+          "e": 45.979
+        },
+        {
+          "word": "blade",
+          "spoken": "blade",
+          "s": 45.979,
+          "e": 46.466
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 46.466,
+          "e": 46.66
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 46.66,
+          "e": 46.952
+        },
+        {
+          "word": "hot",
+          "spoken": "hot",
+          "s": 46.952,
+          "e": 47.243
+        },
+        {
+          "word": "dog",
+          "spoken": "dog",
+          "s": 47.243,
+          "e": 47.535
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 47.535,
+          "e": 48.021
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 48.021,
+          "e": 48.41
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 48.41,
+          "e": 48.604
+        },
+        {
+          "word": "scratch.",
+          "spoken": "scratch.",
+          "s": 48.604,
+          "e": 49.285
+        }
+      ]
+    }
+  ]
+}

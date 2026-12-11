@@ -1,0 +1,560 @@
+{
+  "episode": "e30",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.34,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This Shuttle tile packs no metal, only air—yet bare fingers pinch it glowing.",
+      "spoken": "This Shuttle tile packs no metal, only air—yet bare fingers pinch it glowing.",
+      "s": 0,
+      "e": 5.7,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.368
+        },
+        {
+          "word": "Shuttle",
+          "spoken": "Shuttle",
+          "s": 0.368,
+          "e": 1.011
+        },
+        {
+          "word": "tile",
+          "spoken": "tile",
+          "s": 1.011,
+          "e": 1.379
+        },
+        {
+          "word": "packs",
+          "spoken": "packs",
+          "s": 1.379,
+          "e": 1.839
+        },
+        {
+          "word": "no",
+          "spoken": "no",
+          "s": 1.839,
+          "e": 2.023
+        },
+        {
+          "word": "metal,",
+          "spoken": "metal,",
+          "s": 2.023,
+          "e": 2.482
+        },
+        {
+          "word": "only",
+          "spoken": "only",
+          "s": 2.482,
+          "e": 2.85
+        },
+        {
+          "word": "air—yet",
+          "spoken": "air—yet",
+          "s": 2.85,
+          "e": 3.402
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "s": 3.402,
+          "e": 3.769
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 3.769,
+          "e": 4.413
+        },
+        {
+          "word": "pinch",
+          "spoken": "pinch",
+          "s": 4.413,
+          "e": 4.873
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 4.873,
+          "e": 5.056
+        },
+        {
+          "word": "glowing.",
+          "spoken": "glowing.",
+          "s": 5.056,
+          "e": 5.7
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Dive through [twelve sixty degree|1,260°C] plasma into the orbiter's black belly.",
+      "spoken": "Dive through twelve sixty degree plasma into the orbiter's black belly.",
+      "s": 5.745,
+      "e": 10.695,
+      "words": [
+        {
+          "word": "Dive",
+          "spoken": "Dive",
+          "s": 5.745,
+          "e": 6.081
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 6.081,
+          "e": 6.668
+        },
+        {
+          "word": "1,260°C",
+          "spoken": "twelve sixty degree",
+          "s": 6.668,
+          "e": 8.094
+        },
+        {
+          "word": "plasma",
+          "spoken": "plasma",
+          "s": 8.094,
+          "e": 8.598
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 8.598,
+          "e": 8.933
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 8.933,
+          "e": 9.185
+        },
+        {
+          "word": "orbiter's",
+          "spoken": "orbiter's",
+          "s": 9.185,
+          "e": 9.856
+        },
+        {
+          "word": "black",
+          "spoken": "black",
+          "s": 9.856,
+          "e": 10.276
+        },
+        {
+          "word": "belly.",
+          "spoken": "belly.",
+          "s": 10.276,
+          "e": 10.695
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Silica fibers weave around [ninety-four percent|94%] empty air pockets.",
+      "spoken": "Silica fibers weave around ninety-four percent empty air pockets.",
+      "s": 10.74,
+      "e": 15.365,
+      "words": [
+        {
+          "word": "Silica",
+          "spoken": "Silica",
+          "s": 10.74,
+          "e": 11.245
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 11.245,
+          "e": 11.749
+        },
+        {
+          "word": "weave",
+          "spoken": "weave",
+          "s": 11.749,
+          "e": 12.17
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 12.17,
+          "e": 12.674
+        },
+        {
+          "word": "94%",
+          "spoken": "ninety-four percent",
+          "s": 12.674,
+          "e": 14.104
+        },
+        {
+          "word": "empty",
+          "spoken": "empty",
+          "s": 14.104,
+          "e": 14.524
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 14.524,
+          "e": 14.776
+        },
+        {
+          "word": "pockets.",
+          "spoken": "pockets.",
+          "s": 14.776,
+          "e": 15.365
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Heat waves slam the skin, hunting along thin glass strands.",
+      "spoken": "Heat waves slam the skin, hunting along thin glass strands.",
+      "s": 15.41,
+      "e": 19.81,
+      "words": [
+        {
+          "word": "Heat",
+          "spoken": "Heat",
+          "s": 15.41,
+          "e": 15.777
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 15.777,
+          "e": 16.235
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 16.235,
+          "e": 16.602
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 16.602,
+          "e": 16.877
+        },
+        {
+          "word": "skin,",
+          "spoken": "skin,",
+          "s": 16.877,
+          "e": 17.243
+        },
+        {
+          "word": "hunting",
+          "spoken": "hunting",
+          "s": 17.243,
+          "e": 17.885
+        },
+        {
+          "word": "along",
+          "spoken": "along",
+          "s": 17.885,
+          "e": 18.343
+        },
+        {
+          "word": "thin",
+          "spoken": "thin",
+          "s": 18.343,
+          "e": 18.71
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 18.71,
+          "e": 19.168
+        },
+        {
+          "word": "strands.",
+          "spoken": "strands.",
+          "s": 19.168,
+          "e": 19.81
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Trapped air chokes conduction; sparse fiber joints stall heat dead.",
+      "spoken": "Trapped air chokes conduction; sparse fiber joints stall heat dead.",
+      "s": 19.855,
+      "e": 24.655,
+      "words": [
+        {
+          "word": "Trapped",
+          "spoken": "Trapped",
+          "s": 19.855,
+          "e": 20.455
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 20.455,
+          "e": 20.712
+        },
+        {
+          "word": "chokes",
+          "spoken": "chokes",
+          "s": 20.712,
+          "e": 21.226
+        },
+        {
+          "word": "conduction;",
+          "spoken": "conduction;",
+          "s": 21.226,
+          "e": 22.084
+        },
+        {
+          "word": "sparse",
+          "spoken": "sparse",
+          "s": 22.084,
+          "e": 22.598
+        },
+        {
+          "word": "fiber",
+          "spoken": "fiber",
+          "s": 22.598,
+          "e": 23.026
+        },
+        {
+          "word": "joints",
+          "spoken": "joints",
+          "s": 23.026,
+          "e": 23.541
+        },
+        {
+          "word": "stall",
+          "spoken": "stall",
+          "s": 23.541,
+          "e": 23.969
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 23.969,
+          "e": 24.312
+        },
+        {
+          "word": "dead.",
+          "spoken": "dead.",
+          "s": 24.312,
+          "e": 24.655
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "The outer [half-millimeter|0.5mm] glass skin radiates heat back into space before it soaks.",
+      "spoken": "The outer half-millimeter glass skin radiates heat back into space before it soaks.",
+      "s": 24.7,
+      "e": 30.525,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 24.7,
+          "e": 24.953
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 24.953,
+          "e": 25.375
+        },
+        {
+          "word": "0.5mm",
+          "spoken": "half-millimeter",
+          "s": 25.375,
+          "e": 26.557
+        },
+        {
+          "word": "glass",
+          "spoken": "glass",
+          "s": 26.557,
+          "e": 26.979
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 26.979,
+          "e": 27.317
+        },
+        {
+          "word": "radiates",
+          "spoken": "radiates",
+          "s": 27.317,
+          "e": 27.992
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 27.992,
+          "e": 28.33
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 28.33,
+          "e": 28.668
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 28.668,
+          "e": 29.005
+        },
+        {
+          "word": "space",
+          "spoken": "space",
+          "s": 29.005,
+          "e": 29.428
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 29.428,
+          "e": 29.934
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 29.934,
+          "e": 30.103
+        },
+        {
+          "word": "soaks.",
+          "spoken": "soaks.",
+          "s": 30.103,
+          "e": 30.525
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Your fingers and aluminum hull stay cool.",
+      "spoken": "Your fingers and aluminum hull stay cool.",
+      "s": 30.57,
+      "e": 33.745,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 30.57,
+          "e": 30.944
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 30.944,
+          "e": 31.597
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 31.597,
+          "e": 31.877
+        },
+        {
+          "word": "aluminum",
+          "spoken": "aluminum",
+          "s": 31.877,
+          "e": 32.624
+        },
+        {
+          "word": "hull",
+          "spoken": "hull",
+          "s": 32.624,
+          "e": 32.998
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 32.998,
+          "e": 33.371
+        },
+        {
+          "word": "cool.",
+          "spoken": "cool.",
+          "s": 33.371,
+          "e": 33.745
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Trust fragile air tiles or heavy metal shields on re-entry?",
+      "spoken": "Trust fragile air tiles or heavy metal shields on re-entry?",
+      "s": 33.79,
+      "e": 38.34,
+      "words": [
+        {
+          "word": "Trust",
+          "spoken": "Trust",
+          "s": 33.79,
+          "e": 34.264
+        },
+        {
+          "word": "fragile",
+          "spoken": "fragile",
+          "s": 34.264,
+          "e": 34.928
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 34.928,
+          "e": 35.212
+        },
+        {
+          "word": "tiles",
+          "spoken": "tiles",
+          "s": 35.212,
+          "e": 35.686
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.686,
+          "e": 35.875
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 35.875,
+          "e": 36.349
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 36.349,
+          "e": 36.823
+        },
+        {
+          "word": "shields",
+          "spoken": "shields",
+          "s": 36.823,
+          "e": 37.487
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 37.487,
+          "e": 37.676
+        },
+        {
+          "word": "re-entry?",
+          "spoken": "re-entry?",
+          "s": 37.676,
+          "e": 38.34
+        }
+      ]
+    }
+  ]
+}

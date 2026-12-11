@@ -1,0 +1,695 @@
+{
+  "episode": "e22",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 48.775,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Someone built a [ten-thousand-ton|10,000-ton] football pitch, except covering it rots the turf in days.",
+      "spoken": "Someone built a ten-thousand-ton football pitch, except covering it rots the turf in days.",
+      "s": 0,
+      "e": 6.475,
+      "words": [
+        {
+          "word": "Someone",
+          "spoken": "Someone",
+          "s": 0,
+          "e": 0.613
+        },
+        {
+          "word": "built",
+          "spoken": "built",
+          "s": 0.613,
+          "e": 1.05
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.05,
+          "e": 1.225
+        },
+        {
+          "word": "10,000-ton",
+          "spoken": "ten-thousand-ton",
+          "s": 1.225,
+          "e": 2.45
+        },
+        {
+          "word": "football",
+          "spoken": "football",
+          "s": 2.45,
+          "e": 3.15
+        },
+        {
+          "word": "pitch,",
+          "spoken": "pitch,",
+          "s": 3.15,
+          "e": 3.588
+        },
+        {
+          "word": "except",
+          "spoken": "except",
+          "s": 3.588,
+          "e": 4.113
+        },
+        {
+          "word": "covering",
+          "spoken": "covering",
+          "s": 4.113,
+          "e": 4.813
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 4.813,
+          "e": 4.988
+        },
+        {
+          "word": "rots",
+          "spoken": "rots",
+          "s": 4.988,
+          "e": 5.338
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 5.338,
+          "e": 5.6
+        },
+        {
+          "word": "turf",
+          "spoken": "turf",
+          "s": 5.6,
+          "e": 5.95
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 5.95,
+          "e": 6.125
+        },
+        {
+          "word": "days.",
+          "spoken": "days.",
+          "s": 6.125,
+          "e": 6.475
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Lock concert flooring over your grass, and trapped heat suffocates the roots.",
+      "spoken": "Lock concert flooring over your grass, and trapped heat suffocates the roots.",
+      "s": 6.535,
+      "e": 11.66,
+      "words": [
+        {
+          "word": "Lock",
+          "spoken": "Lock",
+          "s": 6.535,
+          "e": 6.855
+        },
+        {
+          "word": "concert",
+          "spoken": "concert",
+          "s": 6.855,
+          "e": 7.416
+        },
+        {
+          "word": "flooring",
+          "spoken": "flooring",
+          "s": 7.416,
+          "e": 8.056
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 8.056,
+          "e": 8.377
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.377,
+          "e": 8.697
+        },
+        {
+          "word": "grass,",
+          "spoken": "grass,",
+          "s": 8.697,
+          "e": 9.098
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.098,
+          "e": 9.338
+        },
+        {
+          "word": "trapped",
+          "spoken": "trapped",
+          "s": 9.338,
+          "e": 9.898
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 9.898,
+          "e": 10.219
+        },
+        {
+          "word": "suffocates",
+          "spoken": "suffocates",
+          "s": 10.219,
+          "e": 11.019
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.019,
+          "e": 11.26
+        },
+        {
+          "word": "roots.",
+          "spoken": "roots.",
+          "s": 11.26,
+          "e": 11.66
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Resodding every event wrecks root stability and costs hundreds of thousands.",
+      "spoken": "Resodding every event wrecks root stability and costs hundreds of thousands.",
+      "s": 11.72,
+      "e": 17.12,
+      "words": [
+        {
+          "word": "Resodding",
+          "spoken": "Resodding",
+          "s": 11.72,
+          "e": 12.468
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 12.468,
+          "e": 12.883
+        },
+        {
+          "word": "event",
+          "spoken": "event",
+          "s": 12.883,
+          "e": 13.298
+        },
+        {
+          "word": "wrecks",
+          "spoken": "wrecks",
+          "s": 13.298,
+          "e": 13.797
+        },
+        {
+          "word": "root",
+          "spoken": "root",
+          "s": 13.797,
+          "e": 14.129
+        },
+        {
+          "word": "stability",
+          "spoken": "stability",
+          "s": 14.129,
+          "e": 14.877
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 14.877,
+          "e": 15.126
+        },
+        {
+          "word": "costs",
+          "spoken": "costs",
+          "s": 15.126,
+          "e": 15.542
+        },
+        {
+          "word": "hundreds",
+          "spoken": "hundreds",
+          "s": 15.542,
+          "e": 16.206
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 16.206,
+          "e": 16.372
+        },
+        {
+          "word": "thousands.",
+          "spoken": "thousands.",
+          "s": 16.372,
+          "e": 17.12
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "So hydraulic rails slice the field into six [fifteen-hundred-ton|1,500-ton] trays.",
+      "spoken": "So hydraulic rails slice the field into six fifteen-hundred-ton trays.",
+      "s": 17.25,
+      "e": 22.8,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 17.25,
+          "e": 17.441
+        },
+        {
+          "word": "hydraulic",
+          "spoken": "hydraulic",
+          "s": 17.441,
+          "e": 18.303
+        },
+        {
+          "word": "rails",
+          "spoken": "rails",
+          "s": 18.303,
+          "e": 18.781
+        },
+        {
+          "word": "slice",
+          "spoken": "slice",
+          "s": 18.781,
+          "e": 19.259
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 19.259,
+          "e": 19.547
+        },
+        {
+          "word": "field",
+          "spoken": "field",
+          "s": 19.547,
+          "e": 20.025
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 20.025,
+          "e": 20.408
+        },
+        {
+          "word": "six",
+          "spoken": "six",
+          "s": 20.408,
+          "e": 20.695
+        },
+        {
+          "word": "1,500-ton",
+          "spoken": "fifteen-hundred-ton",
+          "s": 20.695,
+          "e": 22.322
+        },
+        {
+          "word": "trays.",
+          "spoken": "trays.",
+          "s": 22.322,
+          "e": 22.8
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "They stack inside a [thirty-meter|30-meter] vault like a six-story greenhouse.",
+      "spoken": "They stack inside a thirty-meter vault like a six-story greenhouse.",
+      "s": 22.86,
+      "e": 27.535,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 22.86,
+          "e": 23.188
+        },
+        {
+          "word": "stack",
+          "spoken": "stack",
+          "s": 23.188,
+          "e": 23.598
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 23.598,
+          "e": 24.09
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 24.09,
+          "e": 24.254
+        },
+        {
+          "word": "30-meter",
+          "spoken": "thirty-meter",
+          "s": 24.254,
+          "e": 25.156
+        },
+        {
+          "word": "vault",
+          "spoken": "vault",
+          "s": 25.156,
+          "e": 25.567
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 25.567,
+          "e": 25.895
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 25.895,
+          "e": 26.059
+        },
+        {
+          "word": "six-story",
+          "spoken": "six-story",
+          "s": 26.059,
+          "e": 26.715
+        },
+        {
+          "word": "greenhouse.",
+          "spoken": "greenhouse.",
+          "s": 26.715,
+          "e": 27.535
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Purple [L E D|LED] rigs blast artificial sunlight across the buried grass.",
+      "spoken": "Purple L E D rigs blast artificial sunlight across the buried grass.",
+      "s": 27.595,
+      "e": 33.17,
+      "words": [
+        {
+          "word": "Purple",
+          "spoken": "Purple",
+          "s": 27.595,
+          "e": 28.192
+        },
+        {
+          "word": "LED",
+          "spoken": "L E D",
+          "s": 28.192,
+          "e": 28.491
+        },
+        {
+          "word": "rigs",
+          "spoken": "rigs",
+          "s": 28.491,
+          "e": 28.889
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 28.889,
+          "e": 29.387
+        },
+        {
+          "word": "artificial",
+          "spoken": "artificial",
+          "s": 29.387,
+          "e": 30.383
+        },
+        {
+          "word": "sunlight",
+          "spoken": "sunlight",
+          "s": 30.383,
+          "e": 31.179
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 31.179,
+          "e": 31.776
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 31.776,
+          "e": 32.075
+        },
+        {
+          "word": "buried",
+          "spoken": "buried",
+          "s": 32.075,
+          "e": 32.672
+        },
+        {
+          "word": "grass.",
+          "spoken": "grass.",
+          "s": 32.672,
+          "e": 33.17
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Misting nozzles water the soil while forced air keeps roots breathing.",
+      "spoken": "Misting nozzles water the soil while forced air keeps roots breathing.",
+      "s": 33.23,
+      "e": 37.93,
+      "words": [
+        {
+          "word": "Misting",
+          "spoken": "Misting",
+          "s": 33.23,
+          "e": 33.788
+        },
+        {
+          "word": "nozzles",
+          "spoken": "nozzles",
+          "s": 33.788,
+          "e": 34.345
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 34.345,
+          "e": 34.744
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 34.744,
+          "e": 34.983
+        },
+        {
+          "word": "soil",
+          "spoken": "soil",
+          "s": 34.983,
+          "e": 35.301
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 35.301,
+          "e": 35.699
+        },
+        {
+          "word": "forced",
+          "spoken": "forced",
+          "s": 35.699,
+          "e": 36.177
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 36.177,
+          "e": 36.416
+        },
+        {
+          "word": "keeps",
+          "spoken": "keeps",
+          "s": 36.416,
+          "e": 36.815
+        },
+        {
+          "word": "roots",
+          "spoken": "roots",
+          "s": 36.815,
+          "e": 37.213
+        },
+        {
+          "word": "breathing.",
+          "spoken": "breathing.",
+          "s": 37.213,
+          "e": 37.93
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Above the slab, rock concerts and [N F L|NFL] games run on concrete.",
+      "spoken": "Above the slab, rock concerts and N F L games run on concrete.",
+      "s": 37.99,
+      "e": 43.19,
+      "words": [
+        {
+          "word": "Above",
+          "spoken": "Above",
+          "s": 37.99,
+          "e": 38.532
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 38.532,
+          "e": 38.857
+        },
+        {
+          "word": "slab,",
+          "spoken": "slab,",
+          "s": 38.857,
+          "e": 39.29
+        },
+        {
+          "word": "rock",
+          "spoken": "rock",
+          "s": 39.29,
+          "e": 39.723
+        },
+        {
+          "word": "concerts",
+          "spoken": "concerts",
+          "s": 39.723,
+          "e": 40.59
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 40.59,
+          "e": 40.915
+        },
+        {
+          "word": "NFL",
+          "spoken": "N F L",
+          "s": 40.915,
+          "e": 41.24
+        },
+        {
+          "word": "games",
+          "spoken": "games",
+          "s": 41.24,
+          "e": 41.782
+        },
+        {
+          "word": "run",
+          "spoken": "run",
+          "s": 41.782,
+          "e": 42.107
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 42.107,
+          "e": 42.323
+        },
+        {
+          "word": "concrete.",
+          "spoken": "concrete.",
+          "s": 42.323,
+          "e": 43.19
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Then hydraulic lifts raise the pitch whole—prefer buried grass or fake turf?",
+      "spoken": "Then hydraulic lifts raise the pitch whole—prefer buried grass or fake turf?",
+      "s": 43.25,
+      "e": 48.775,
+      "words": [
+        {
+          "word": "Then",
+          "spoken": "Then",
+          "s": 43.25,
+          "e": 43.601
+        },
+        {
+          "word": "hydraulic",
+          "spoken": "hydraulic",
+          "s": 43.601,
+          "e": 44.39
+        },
+        {
+          "word": "lifts",
+          "spoken": "lifts",
+          "s": 44.39,
+          "e": 44.829
+        },
+        {
+          "word": "raise",
+          "spoken": "raise",
+          "s": 44.829,
+          "e": 45.267
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 45.267,
+          "e": 45.53
+        },
+        {
+          "word": "pitch",
+          "spoken": "pitch",
+          "s": 45.53,
+          "e": 45.969
+        },
+        {
+          "word": "whole—prefer",
+          "spoken": "whole—prefer",
+          "s": 45.969,
+          "e": 46.933
+        },
+        {
+          "word": "buried",
+          "spoken": "buried",
+          "s": 46.933,
+          "e": 47.46
+        },
+        {
+          "word": "grass",
+          "spoken": "grass",
+          "s": 47.46,
+          "e": 47.898
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 47.898,
+          "e": 48.073
+        },
+        {
+          "word": "fake",
+          "spoken": "fake",
+          "s": 48.073,
+          "e": 48.424
+        },
+        {
+          "word": "turf?",
+          "spoken": "turf?",
+          "s": 48.424,
+          "e": 48.775
+        }
+      ]
+    }
+  ]
+}

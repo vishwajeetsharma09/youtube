@@ -1,0 +1,16 @@
+{
+  "name": "content-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "node agent.mjs run",
+    "plan": "node agent.mjs plan",
+    "tick": "node agent.mjs tick",
+    "status": "node agent.mjs status",
+    "dashboard": "node agent.mjs dashboard",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

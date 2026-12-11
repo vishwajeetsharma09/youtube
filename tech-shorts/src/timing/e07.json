@@ -1,0 +1,1145 @@
+{
+  "episode": "e07",
+  "voice": "am_adam",
+  "sampleRate": 24000,
+  "duration": 66.695,
+  "lines": [
+    {
+      "index": 0,
+      "text": "A literal snail outruns the electrons in your phone charger — and you picture a lightning bolt sprinting down the wire.",
+      "spoken": "A literal snail outruns the electrons in your phone charger — and you picture a lightning bolt sprinting down the wire.",
+      "s": 0,
+      "e": 7.075,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 0,
+          "e": 0.14
+        },
+        {
+          "word": "literal",
+          "spoken": "literal",
+          "s": 0.14,
+          "e": 0.63
+        },
+        {
+          "word": "snail",
+          "spoken": "snail",
+          "s": 0.63,
+          "e": 0.981
+        },
+        {
+          "word": "outruns",
+          "spoken": "outruns",
+          "s": 0.981,
+          "e": 1.471
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 1.471,
+          "e": 1.681
+        },
+        {
+          "word": "electrons",
+          "spoken": "electrons",
+          "s": 1.681,
+          "e": 2.312
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 2.312,
+          "e": 2.452
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 2.452,
+          "e": 2.732
+        },
+        {
+          "word": "phone",
+          "spoken": "phone",
+          "s": 2.732,
+          "e": 3.082
+        },
+        {
+          "word": "charger",
+          "spoken": "charger",
+          "s": 3.082,
+          "e": 3.573
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 3.573,
+          "e": 3.713
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 3.713,
+          "e": 3.923
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 3.923,
+          "e": 4.133
+        },
+        {
+          "word": "picture",
+          "spoken": "picture",
+          "s": 4.133,
+          "e": 4.623
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 4.623,
+          "e": 4.763
+        },
+        {
+          "word": "lightning",
+          "spoken": "lightning",
+          "s": 4.763,
+          "e": 5.394
+        },
+        {
+          "word": "bolt",
+          "spoken": "bolt",
+          "s": 5.394,
+          "e": 5.674
+        },
+        {
+          "word": "sprinting",
+          "spoken": "sprinting",
+          "s": 5.674,
+          "e": 6.304
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 6.304,
+          "e": 6.585
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 6.585,
+          "e": 6.795
+        },
+        {
+          "word": "wire.",
+          "spoken": "wire.",
+          "s": 6.795,
+          "e": 7.075
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Actually, zoom inside that copper cable.",
+      "spoken": "Actually, zoom inside that copper cable.",
+      "s": 7.205,
+      "e": 10.38,
+      "words": [
+        {
+          "word": "Actually,",
+          "spoken": "Actually,",
+          "s": 7.205,
+          "e": 7.975
+        },
+        {
+          "word": "zoom",
+          "spoken": "zoom",
+          "s": 7.975,
+          "e": 8.36
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 8.36,
+          "e": 8.937
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 8.937,
+          "e": 9.322
+        },
+        {
+          "word": "copper",
+          "spoken": "copper",
+          "s": 9.322,
+          "e": 9.899
+        },
+        {
+          "word": "cable.",
+          "spoken": "cable.",
+          "s": 9.899,
+          "e": 10.38
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "You see trillions of electrons packed shoulder to shoulder like marbles in a tight metal pipe.",
+      "spoken": "You see trillions of electrons packed shoulder to shoulder like marbles in a tight metal pipe.",
+      "s": 10.44,
+      "e": 16.24,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 10.44,
+          "e": 10.66
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 10.66,
+          "e": 10.881
+        },
+        {
+          "word": "trillions",
+          "spoken": "trillions",
+          "s": 10.881,
+          "e": 11.541
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 11.541,
+          "e": 11.688
+        },
+        {
+          "word": "electrons",
+          "spoken": "electrons",
+          "s": 11.688,
+          "e": 12.349
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 12.349,
+          "e": 12.789
+        },
+        {
+          "word": "shoulder",
+          "spoken": "shoulder",
+          "s": 12.789,
+          "e": 13.377
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 13.377,
+          "e": 13.524
+        },
+        {
+          "word": "shoulder",
+          "spoken": "shoulder",
+          "s": 13.524,
+          "e": 14.111
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 14.111,
+          "e": 14.405
+        },
+        {
+          "word": "marbles",
+          "spoken": "marbles",
+          "s": 14.405,
+          "e": 14.918
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 14.918,
+          "e": 15.065
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 15.065,
+          "e": 15.212
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 15.212,
+          "e": 15.579
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 15.579,
+          "e": 15.946
+        },
+        {
+          "word": "pipe.",
+          "spoken": "pipe.",
+          "s": 15.946,
+          "e": 16.24
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "So you plug your phone into the wall.",
+      "spoken": "So you plug your phone into the wall.",
+      "s": 16.37,
+      "e": 18.87,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 16.37,
+          "e": 16.542
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 16.542,
+          "e": 16.801
+        },
+        {
+          "word": "plug",
+          "spoken": "plug",
+          "s": 16.801,
+          "e": 17.146
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 17.146,
+          "e": 17.491
+        },
+        {
+          "word": "phone",
+          "spoken": "phone",
+          "s": 17.491,
+          "e": 17.922
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 17.922,
+          "e": 18.267
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 18.267,
+          "e": 18.525
+        },
+        {
+          "word": "wall.",
+          "spoken": "wall.",
+          "s": 18.525,
+          "e": 18.87
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "You expect those electrons to rocket straight into your battery at light speed.",
+      "spoken": "You expect those electrons to rocket straight into your battery at light speed.",
+      "s": 18.93,
+      "e": 23.705,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 18.93,
+          "e": 19.147
+        },
+        {
+          "word": "expect",
+          "spoken": "expect",
+          "s": 19.147,
+          "e": 19.581
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 19.581,
+          "e": 19.943
+        },
+        {
+          "word": "electrons",
+          "spoken": "electrons",
+          "s": 19.943,
+          "e": 20.594
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 20.594,
+          "e": 20.739
+        },
+        {
+          "word": "rocket",
+          "spoken": "rocket",
+          "s": 20.739,
+          "e": 21.173
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 21.173,
+          "e": 21.752
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 21.752,
+          "e": 22.041
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 22.041,
+          "e": 22.33
+        },
+        {
+          "word": "battery",
+          "spoken": "battery",
+          "s": 22.33,
+          "e": 22.837
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 22.837,
+          "e": 22.982
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 22.982,
+          "e": 23.343
+        },
+        {
+          "word": "speed.",
+          "spoken": "speed.",
+          "s": 23.343,
+          "e": 23.705
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Instead, they barely budge.",
+      "spoken": "Instead, they barely budge.",
+      "s": 23.765,
+      "e": 25.99,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 23.765,
+          "e": 24.473
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 24.473,
+          "e": 24.878
+        },
+        {
+          "word": "barely",
+          "spoken": "barely",
+          "s": 24.878,
+          "e": 25.484
+        },
+        {
+          "word": "budge.",
+          "spoken": "budge.",
+          "s": 25.484,
+          "e": 25.99
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Each electron slams into copper atoms, bounces backward, and drifts at roughly [one millimeter per second|1 mm/s].",
+      "spoken": "Each electron slams into copper atoms, bounces backward, and drifts at roughly one millimeter per second.",
+      "s": 26.05,
+      "e": 33.075,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 26.05,
+          "e": 26.366
+        },
+        {
+          "word": "electron",
+          "spoken": "electron",
+          "s": 26.366,
+          "e": 26.997
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 26.997,
+          "e": 27.392
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 27.392,
+          "e": 27.708
+        },
+        {
+          "word": "copper",
+          "spoken": "copper",
+          "s": 27.708,
+          "e": 28.181
+        },
+        {
+          "word": "atoms,",
+          "spoken": "atoms,",
+          "s": 28.181,
+          "e": 28.576
+        },
+        {
+          "word": "bounces",
+          "spoken": "bounces",
+          "s": 28.576,
+          "e": 29.128
+        },
+        {
+          "word": "backward,",
+          "spoken": "backward,",
+          "s": 29.128,
+          "e": 29.76
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 29.76,
+          "e": 29.997
+        },
+        {
+          "word": "drifts",
+          "spoken": "drifts",
+          "s": 29.997,
+          "e": 30.47
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 30.47,
+          "e": 30.628
+        },
+        {
+          "word": "roughly",
+          "spoken": "roughly",
+          "s": 30.628,
+          "e": 31.181
+        },
+        {
+          "word": "1 mm/s",
+          "spoken": "one millimeter per second",
+          "s": 31.181,
+          "e": 32.917
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 32.917,
+          "e": 33.075
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "No faster than a crawling garden snail.",
+      "spoken": "No faster than a crawling garden snail.",
+      "s": 33.135,
+      "e": 36.285,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 33.135,
+          "e": 33.326
+        },
+        {
+          "word": "faster",
+          "spoken": "faster",
+          "s": 33.326,
+          "e": 33.899
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 33.899,
+          "e": 34.28
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 34.28,
+          "e": 34.471
+        },
+        {
+          "word": "crawling",
+          "spoken": "crawling",
+          "s": 34.471,
+          "e": 35.235
+        },
+        {
+          "word": "garden",
+          "spoken": "garden",
+          "s": 35.235,
+          "e": 35.808
+        },
+        {
+          "word": "snail.",
+          "spoken": "snail.",
+          "s": 35.808,
+          "e": 36.285
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Wait — then why does your screen light up instantly?",
+      "spoken": "Wait — then why does your screen light up instantly?",
+      "s": 36.415,
+      "e": 39.59,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 36.415,
+          "e": 36.71
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 36.71,
+          "e": 36.858
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 36.858,
+          "e": 37.153
+        },
+        {
+          "word": "why",
+          "spoken": "why",
+          "s": 37.153,
+          "e": 37.375
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 37.375,
+          "e": 37.67
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 37.67,
+          "e": 37.966
+        },
+        {
+          "word": "screen",
+          "spoken": "screen",
+          "s": 37.966,
+          "e": 38.409
+        },
+        {
+          "word": "light",
+          "spoken": "light",
+          "s": 38.409,
+          "e": 38.778
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 38.778,
+          "e": 38.925
+        },
+        {
+          "word": "instantly?",
+          "spoken": "instantly?",
+          "s": 38.925,
+          "e": 39.59
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "But here's the twist.",
+      "spoken": "But here's the twist.",
+      "s": 39.72,
+      "e": 41.545,
+      "words": [
+        {
+          "word": "But",
+          "spoken": "But",
+          "s": 39.72,
+          "e": 40.062
+        },
+        {
+          "word": "here's",
+          "spoken": "here's",
+          "s": 40.062,
+          "e": 40.633
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 40.633,
+          "e": 40.975
+        },
+        {
+          "word": "twist.",
+          "spoken": "twist.",
+          "s": 40.975,
+          "e": 41.545
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "You don't wait for one electron to travel from the wall to your pocket.",
+      "spoken": "You don't wait for one electron to travel from the wall to your pocket.",
+      "s": 41.605,
+      "e": 45.93,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 41.605,
+          "e": 41.837
+        },
+        {
+          "word": "don't",
+          "spoken": "don't",
+          "s": 41.837,
+          "e": 42.146
+        },
+        {
+          "word": "wait",
+          "spoken": "wait",
+          "s": 42.146,
+          "e": 42.455
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 42.455,
+          "e": 42.686
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 42.686,
+          "e": 42.918
+        },
+        {
+          "word": "electron",
+          "spoken": "electron",
+          "s": 42.918,
+          "e": 43.536
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 43.536,
+          "e": 43.69
+        },
+        {
+          "word": "travel",
+          "spoken": "travel",
+          "s": 43.69,
+          "e": 44.154
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 44.154,
+          "e": 44.463
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 44.463,
+          "e": 44.694
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 44.694,
+          "e": 45.003
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 45.003,
+          "e": 45.158
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 45.158,
+          "e": 45.467
+        },
+        {
+          "word": "pocket.",
+          "spoken": "pocket.",
+          "s": 45.467,
+          "e": 45.93
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "An invisible electromagnetic wave races around the wire at [two hundred thousand kilometers per second|200,000 km/s].",
+      "spoken": "An invisible electromagnetic wave races around the wire at two hundred thousand kilometers per second.",
+      "s": 45.99,
+      "e": 52.59,
+      "words": [
+        {
+          "word": "An",
+          "spoken": "An",
+          "s": 45.99,
+          "e": 46.138
+        },
+        {
+          "word": "invisible",
+          "spoken": "invisible",
+          "s": 46.138,
+          "e": 46.806
+        },
+        {
+          "word": "electromagnetic",
+          "spoken": "electromagnetic",
+          "s": 46.806,
+          "e": 47.918
+        },
+        {
+          "word": "wave",
+          "spoken": "wave",
+          "s": 47.918,
+          "e": 48.215
+        },
+        {
+          "word": "races",
+          "spoken": "races",
+          "s": 48.215,
+          "e": 48.586
+        },
+        {
+          "word": "around",
+          "spoken": "around",
+          "s": 48.586,
+          "e": 49.03
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 49.03,
+          "e": 49.253
+        },
+        {
+          "word": "wire",
+          "spoken": "wire",
+          "s": 49.253,
+          "e": 49.55
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 49.55,
+          "e": 49.698
+        },
+        {
+          "word": "200,000 km/s",
+          "spoken": "two hundred thousand kilometers per second",
+          "s": 49.698,
+          "e": 52.442
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 52.442,
+          "e": 52.59
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "It shoves every marble in that packed pipe forward within billionths of a second.",
+      "spoken": "It shoves every marble in that packed pipe forward within billionths of a second.",
+      "s": 52.65,
+      "e": 57.55,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 52.65,
+          "e": 52.794
+        },
+        {
+          "word": "shoves",
+          "spoken": "shoves",
+          "s": 52.794,
+          "e": 53.226
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 53.226,
+          "e": 53.587
+        },
+        {
+          "word": "marble",
+          "spoken": "marble",
+          "s": 53.587,
+          "e": 54.019
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 54.019,
+          "e": 54.163
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 54.163,
+          "e": 54.451
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 54.451,
+          "e": 54.884
+        },
+        {
+          "word": "pipe",
+          "spoken": "pipe",
+          "s": 54.884,
+          "e": 55.172
+        },
+        {
+          "word": "forward",
+          "spoken": "forward",
+          "s": 55.172,
+          "e": 55.676
+        },
+        {
+          "word": "within",
+          "spoken": "within",
+          "s": 55.676,
+          "e": 56.109
+        },
+        {
+          "word": "billionths",
+          "spoken": "billionths",
+          "s": 56.109,
+          "e": 56.829
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 56.829,
+          "e": 56.974
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 56.974,
+          "e": 57.118
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 57.118,
+          "e": 57.55
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "The first marble barely moves [one millimeter|1 mm] in a second, while electrons at the tip flow through your phone.",
+      "spoken": "The first marble barely moves one millimeter in a second, while electrons at the tip flow through your phone.",
+      "s": 57.61,
+      "e": 63.935,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 57.61,
+          "e": 57.821
+        },
+        {
+          "word": "first",
+          "spoken": "first",
+          "s": 57.821,
+          "e": 58.172
+        },
+        {
+          "word": "marble",
+          "spoken": "marble",
+          "s": 58.172,
+          "e": 58.594
+        },
+        {
+          "word": "barely",
+          "spoken": "barely",
+          "s": 58.594,
+          "e": 59.016
+        },
+        {
+          "word": "moves",
+          "spoken": "moves",
+          "s": 59.016,
+          "e": 59.367
+        },
+        {
+          "word": "1 mm",
+          "spoken": "one millimeter",
+          "s": 59.367,
+          "e": 60.281
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 60.281,
+          "e": 60.421
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 60.421,
+          "e": 60.562
+        },
+        {
+          "word": "second,",
+          "spoken": "second,",
+          "s": 60.562,
+          "e": 60.983
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 60.983,
+          "e": 61.335
+        },
+        {
+          "word": "electrons",
+          "spoken": "electrons",
+          "s": 61.335,
+          "e": 61.967
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 61.967,
+          "e": 62.108
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 62.108,
+          "e": 62.319
+        },
+        {
+          "word": "tip",
+          "spoken": "tip",
+          "s": 62.319,
+          "e": 62.529
+        },
+        {
+          "word": "flow",
+          "spoken": "flow",
+          "s": 62.529,
+          "e": 62.811
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 62.811,
+          "e": 63.303
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 63.303,
+          "e": 63.584
+        },
+        {
+          "word": "phone.",
+          "spoken": "phone.",
+          "s": 63.584,
+          "e": 63.935
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Your charger never sprints — it shoves.",
+      "spoken": "Your charger never sprints — it shoves.",
+      "s": 63.995,
+      "e": 66.695,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 63.995,
+          "e": 64.322
+        },
+        {
+          "word": "charger",
+          "spoken": "charger",
+          "s": 64.322,
+          "e": 64.895
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 64.895,
+          "e": 65.304
+        },
+        {
+          "word": "sprints",
+          "spoken": "sprints",
+          "s": 65.304,
+          "e": 65.877
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 65.877,
+          "e": 66.04
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 66.04,
+          "e": 66.204
+        },
+        {
+          "word": "shoves.",
+          "spoken": "shoves.",
+          "s": 66.204,
+          "e": 66.695
+        }
+      ]
+    }
+  ]
+}

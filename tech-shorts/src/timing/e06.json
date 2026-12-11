@@ -1,0 +1,986 @@
+{
+  "episode": "e06",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 62.535,
+  "lines": [
+    {
+      "index": 0,
+      "text": "You use Google every day — would you flip one hidden switch?",
+      "spoken": "You use Google every day — would you flip one hidden switch?",
+      "s": 0,
+      "e": 4.25,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 0,
+          "e": 0.26
+        },
+        {
+          "word": "use",
+          "spoken": "use",
+          "s": 0.26,
+          "e": 0.52
+        },
+        {
+          "word": "Google",
+          "spoken": "Google",
+          "s": 0.52,
+          "e": 1.041
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 1.041,
+          "e": 1.474
+        },
+        {
+          "word": "day",
+          "spoken": "day",
+          "s": 1.474,
+          "e": 1.735
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 1.735,
+          "e": 1.908
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 1.908,
+          "e": 2.342
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 2.342,
+          "e": 2.602
+        },
+        {
+          "word": "flip",
+          "spoken": "flip",
+          "s": 2.602,
+          "e": 2.949
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 2.949,
+          "e": 3.209
+        },
+        {
+          "word": "hidden",
+          "spoken": "hidden",
+          "s": 3.209,
+          "e": 3.73
+        },
+        {
+          "word": "switch?",
+          "spoken": "switch?",
+          "s": 3.73,
+          "e": 4.25
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Wait — one tap stops [A I|AI] from learning your searches.",
+      "spoken": "Wait — one tap stops A I from learning your searches.",
+      "s": 4.37,
+      "e": 8.22,
+      "words": [
+        {
+          "word": "Wait",
+          "spoken": "Wait",
+          "s": 4.37,
+          "e": 4.728
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 4.728,
+          "e": 4.907
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 4.907,
+          "e": 5.176
+        },
+        {
+          "word": "tap",
+          "spoken": "tap",
+          "s": 5.176,
+          "e": 5.444
+        },
+        {
+          "word": "stops",
+          "spoken": "stops",
+          "s": 5.444,
+          "e": 5.892
+        },
+        {
+          "word": "AI",
+          "spoken": "A I",
+          "s": 5.892,
+          "e": 6.071
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 6.071,
+          "e": 6.429
+        },
+        {
+          "word": "learning",
+          "spoken": "learning",
+          "s": 6.429,
+          "e": 7.146
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 7.146,
+          "e": 7.504
+        },
+        {
+          "word": "searches.",
+          "spoken": "searches.",
+          "s": 7.504,
+          "e": 8.22
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Check your phone, because you're probably feeding it right now.",
+      "spoken": "Check your phone, because you're probably feeding it right now.",
+      "s": 8.34,
+      "e": 12.39,
+      "words": [
+        {
+          "word": "Check",
+          "spoken": "Check",
+          "s": 8.34,
+          "e": 8.737
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.737,
+          "e": 9.055
+        },
+        {
+          "word": "phone,",
+          "spoken": "phone,",
+          "s": 9.055,
+          "e": 9.452
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 9.452,
+          "e": 10.008
+        },
+        {
+          "word": "you're",
+          "spoken": "you're",
+          "s": 10.008,
+          "e": 10.405
+        },
+        {
+          "word": "probably",
+          "spoken": "probably",
+          "s": 10.405,
+          "e": 11.04
+        },
+        {
+          "word": "feeding",
+          "spoken": "feeding",
+          "s": 11.04,
+          "e": 11.596
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 11.596,
+          "e": 11.755
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 11.755,
+          "e": 12.152
+        },
+        {
+          "word": "now.",
+          "spoken": "now.",
+          "s": 12.152,
+          "e": 12.39
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Be honest — you never open privacy settings, do you?",
+      "spoken": "Be honest — you never open privacy settings, do you?",
+      "s": 12.51,
+      "e": 16.585,
+      "words": [
+        {
+          "word": "Be",
+          "spoken": "Be",
+          "s": 12.51,
+          "e": 12.704
+        },
+        {
+          "word": "honest",
+          "spoken": "honest",
+          "s": 12.704,
+          "e": 13.286
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 13.286,
+          "e": 13.48
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 13.48,
+          "e": 13.771
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 13.771,
+          "e": 14.256
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 14.256,
+          "e": 14.645
+        },
+        {
+          "word": "privacy",
+          "spoken": "privacy",
+          "s": 14.645,
+          "e": 15.324
+        },
+        {
+          "word": "settings,",
+          "spoken": "settings,",
+          "s": 15.324,
+          "e": 16.1
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 16.1,
+          "e": 16.294
+        },
+        {
+          "word": "you?",
+          "spoken": "you?",
+          "s": 16.294,
+          "e": 16.585
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Most people leave default tracking running for years without thinking.",
+      "spoken": "Most people leave default tracking running for years without thinking.",
+      "s": 16.705,
+      "e": 21.58,
+      "words": [
+        {
+          "word": "Most",
+          "spoken": "Most",
+          "s": 16.705,
+          "e": 17.03
+        },
+        {
+          "word": "people",
+          "spoken": "people",
+          "s": 17.03,
+          "e": 17.517
+        },
+        {
+          "word": "leave",
+          "spoken": "leave",
+          "s": 17.517,
+          "e": 17.924
+        },
+        {
+          "word": "default",
+          "spoken": "default",
+          "s": 17.924,
+          "e": 18.492
+        },
+        {
+          "word": "tracking",
+          "spoken": "tracking",
+          "s": 18.492,
+          "e": 19.142
+        },
+        {
+          "word": "running",
+          "spoken": "running",
+          "s": 19.142,
+          "e": 19.711
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 19.711,
+          "e": 19.955
+        },
+        {
+          "word": "years",
+          "spoken": "years",
+          "s": 19.955,
+          "e": 20.361
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 20.361,
+          "e": 20.93
+        },
+        {
+          "word": "thinking.",
+          "spoken": "thinking.",
+          "s": 20.93,
+          "e": 21.58
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Hold on — it gets way crazier when you opt out.",
+      "spoken": "Hold on — it gets way crazier when you opt out.",
+      "s": 21.7,
+      "e": 25.375,
+      "words": [
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 21.7,
+          "e": 22.097
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 22.097,
+          "e": 22.296
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 22.296,
+          "e": 22.495
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 22.495,
+          "e": 22.693
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 22.693,
+          "e": 23.091
+        },
+        {
+          "word": "way",
+          "spoken": "way",
+          "s": 23.091,
+          "e": 23.389
+        },
+        {
+          "word": "crazier",
+          "spoken": "crazier",
+          "s": 23.389,
+          "e": 24.084
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 24.084,
+          "e": 24.481
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 24.481,
+          "e": 24.779
+        },
+        {
+          "word": "opt",
+          "spoken": "opt",
+          "s": 24.779,
+          "e": 25.077
+        },
+        {
+          "word": "out.",
+          "spoken": "out.",
+          "s": 25.077,
+          "e": 25.375
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "For months, blocking [A I|AI] training felt like a total trap.",
+      "spoken": "For months, blocking A I training felt like a total trap.",
+      "s": 25.495,
+      "e": 29.97,
+      "words": [
+        {
+          "word": "For",
+          "spoken": "For",
+          "s": 25.495,
+          "e": 25.787
+        },
+        {
+          "word": "months,",
+          "spoken": "months,",
+          "s": 25.787,
+          "e": 26.371
+        },
+        {
+          "word": "blocking",
+          "spoken": "blocking",
+          "s": 26.371,
+          "e": 27.149
+        },
+        {
+          "word": "AI",
+          "spoken": "A I",
+          "s": 27.149,
+          "e": 27.343
+        },
+        {
+          "word": "training",
+          "spoken": "training",
+          "s": 27.343,
+          "e": 28.122
+        },
+        {
+          "word": "felt",
+          "spoken": "felt",
+          "s": 28.122,
+          "e": 28.511
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 28.511,
+          "e": 28.9
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 28.9,
+          "e": 29.094
+        },
+        {
+          "word": "total",
+          "spoken": "total",
+          "s": 29.094,
+          "e": 29.581
+        },
+        {
+          "word": "trap.",
+          "spoken": "trap.",
+          "s": 29.581,
+          "e": 29.97
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Comment KEEP if you stayed in just to keep saving new searches.",
+      "spoken": "Comment KEEP if you stayed in just to keep saving new searches.",
+      "s": 30.09,
+      "e": 34.44,
+      "words": [
+        {
+          "word": "Comment",
+          "spoken": "Comment",
+          "s": 30.09,
+          "e": 30.687
+        },
+        {
+          "word": "KEEP",
+          "spoken": "KEEP",
+          "s": 30.687,
+          "e": 31.028
+        },
+        {
+          "word": "if",
+          "spoken": "if",
+          "s": 31.028,
+          "e": 31.199
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 31.199,
+          "e": 31.455
+        },
+        {
+          "word": "stayed",
+          "spoken": "stayed",
+          "s": 31.455,
+          "e": 31.966
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 31.966,
+          "e": 32.137
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 32.137,
+          "e": 32.478
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 32.478,
+          "e": 32.649
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 32.649,
+          "e": 32.99
+        },
+        {
+          "word": "saving",
+          "spoken": "saving",
+          "s": 32.99,
+          "e": 33.502
+        },
+        {
+          "word": "new",
+          "spoken": "new",
+          "s": 33.502,
+          "e": 33.758
+        },
+        {
+          "word": "searches.",
+          "spoken": "searches.",
+          "s": 33.758,
+          "e": 34.44
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Here's the sneaky twist almost nobody realizes until right now.",
+      "spoken": "Here's the sneaky twist almost nobody realizes until right now.",
+      "s": 34.56,
+      "e": 39.735,
+      "words": [
+        {
+          "word": "Here's",
+          "spoken": "Here's",
+          "s": 34.56,
+          "e": 35.058
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 35.058,
+          "e": 35.356
+        },
+        {
+          "word": "sneaky",
+          "spoken": "sneaky",
+          "s": 35.356,
+          "e": 35.953
+        },
+        {
+          "word": "twist",
+          "spoken": "twist",
+          "s": 35.953,
+          "e": 36.451
+        },
+        {
+          "word": "almost",
+          "spoken": "almost",
+          "s": 36.451,
+          "e": 37.048
+        },
+        {
+          "word": "nobody",
+          "spoken": "nobody",
+          "s": 37.048,
+          "e": 37.645
+        },
+        {
+          "word": "realizes",
+          "spoken": "realizes",
+          "s": 37.645,
+          "e": 38.441
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 38.441,
+          "e": 38.939
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 38.939,
+          "e": 39.436
+        },
+        {
+          "word": "now.",
+          "spoken": "now.",
+          "s": 39.436,
+          "e": 39.735
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Google finally split [A I|AI] training from your saved search history.",
+      "spoken": "Google finally split A I training from your saved search history.",
+      "s": 39.855,
+      "e": 44.405,
+      "words": [
+        {
+          "word": "Google",
+          "spoken": "Google",
+          "s": 39.855,
+          "e": 40.361
+        },
+        {
+          "word": "finally",
+          "spoken": "finally",
+          "s": 40.361,
+          "e": 40.95
+        },
+        {
+          "word": "split",
+          "spoken": "split",
+          "s": 40.95,
+          "e": 41.372
+        },
+        {
+          "word": "AI",
+          "spoken": "A I",
+          "s": 41.372,
+          "e": 41.54
+        },
+        {
+          "word": "training",
+          "spoken": "training",
+          "s": 41.54,
+          "e": 42.214
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 42.214,
+          "e": 42.551
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 42.551,
+          "e": 42.888
+        },
+        {
+          "word": "saved",
+          "spoken": "saved",
+          "s": 42.888,
+          "e": 43.31
+        },
+        {
+          "word": "search",
+          "spoken": "search",
+          "s": 43.31,
+          "e": 43.815
+        },
+        {
+          "word": "history.",
+          "spoken": "history.",
+          "s": 43.815,
+          "e": 44.405
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Before, both controls were bundled into one frustrating package.",
+      "spoken": "Before, both controls were bundled into one frustrating package.",
+      "s": 44.525,
+      "e": 49.35,
+      "words": [
+        {
+          "word": "Before,",
+          "spoken": "Before,",
+          "s": 44.525,
+          "e": 45.061
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 45.061,
+          "e": 45.419
+        },
+        {
+          "word": "controls",
+          "spoken": "controls",
+          "s": 45.419,
+          "e": 46.133
+        },
+        {
+          "word": "were",
+          "spoken": "were",
+          "s": 46.133,
+          "e": 46.491
+        },
+        {
+          "word": "bundled",
+          "spoken": "bundled",
+          "s": 46.491,
+          "e": 47.116
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 47.116,
+          "e": 47.474
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 47.474,
+          "e": 47.742
+        },
+        {
+          "word": "frustrating",
+          "spoken": "frustrating",
+          "s": 47.742,
+          "e": 48.725
+        },
+        {
+          "word": "package.",
+          "spoken": "package.",
+          "s": 48.725,
+          "e": 49.35
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Now? Keep your history, and block future searches from [A I|AI] training.",
+      "spoken": "Now? Keep your history, and block future searches from A I training.",
+      "s": 49.47,
+      "e": 54.295,
+      "words": [
+        {
+          "word": "Now?",
+          "spoken": "Now?",
+          "s": 49.47,
+          "e": 49.738
+        },
+        {
+          "word": "Keep",
+          "spoken": "Keep",
+          "s": 49.738,
+          "e": 50.095
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 50.095,
+          "e": 50.453
+        },
+        {
+          "word": "history,",
+          "spoken": "history,",
+          "s": 50.453,
+          "e": 51.078
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 51.078,
+          "e": 51.346
+        },
+        {
+          "word": "block",
+          "spoken": "block",
+          "s": 51.346,
+          "e": 51.793
+        },
+        {
+          "word": "future",
+          "spoken": "future",
+          "s": 51.793,
+          "e": 52.329
+        },
+        {
+          "word": "searches",
+          "spoken": "searches",
+          "s": 52.329,
+          "e": 53.044
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 53.044,
+          "e": 53.401
+        },
+        {
+          "word": "AI",
+          "spoken": "A I",
+          "s": 53.401,
+          "e": 53.58
+        },
+        {
+          "word": "training.",
+          "spoken": "training.",
+          "s": 53.58,
+          "e": 54.295
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Keep your personalization and saved searches — just flip one toggle.",
+      "spoken": "Keep your personalization and saved searches — just flip one toggle.",
+      "s": 54.415,
+      "e": 59.49,
+      "words": [
+        {
+          "word": "Keep",
+          "spoken": "Keep",
+          "s": 54.415,
+          "e": 54.765
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 54.765,
+          "e": 55.115
+        },
+        {
+          "word": "personalization",
+          "spoken": "personalization",
+          "s": 55.115,
+          "e": 56.428
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 56.428,
+          "e": 56.69
+        },
+        {
+          "word": "saved",
+          "spoken": "saved",
+          "s": 56.69,
+          "e": 57.128
+        },
+        {
+          "word": "searches",
+          "spoken": "searches",
+          "s": 57.128,
+          "e": 57.828
+        },
+        {
+          "word": "—",
+          "spoken": "—",
+          "s": 57.828,
+          "e": 58.003
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 58.003,
+          "e": 58.353
+        },
+        {
+          "word": "flip",
+          "spoken": "flip",
+          "s": 58.353,
+          "e": 58.703
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 58.703,
+          "e": 58.965
+        },
+        {
+          "word": "toggle.",
+          "spoken": "toggle.",
+          "s": 58.965,
+          "e": 59.49
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "And the wildest part? Even though...",
+      "spoken": "And the wildest part? Even though...",
+      "s": 59.61,
+      "e": 62.535,
+      "words": [
+        {
+          "word": "And",
+          "spoken": "And",
+          "s": 59.61,
+          "e": 59.935
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 59.935,
+          "e": 60.26
+        },
+        {
+          "word": "wildest",
+          "spoken": "wildest",
+          "s": 60.26,
+          "e": 61.018
+        },
+        {
+          "word": "part?",
+          "spoken": "part?",
+          "s": 61.018,
+          "e": 61.452
+        },
+        {
+          "word": "Even",
+          "spoken": "Even",
+          "s": 61.452,
+          "e": 61.885
+        },
+        {
+          "word": "though...",
+          "spoken": "though...",
+          "s": 61.885,
+          "e": 62.535
+        }
+      ]
+    }
+  ]
+}
