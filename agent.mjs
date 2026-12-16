@@ -203,7 +203,7 @@ async function main() {
       break;
     }
     case "dashboard":
-      (await import("./lib/dashboard.mjs")).serve(Number(arg) || 4777);
+      (await import("./lib/dashboard.mjs")).serve(Number(arg) || 4778);
       break;
     case "approve":
       approvalGate.approveLocal(arg);

@@ -16,7 +16,7 @@ Because the external `../tech-shorts` repository is unavailable publicly, a comp
 - Isolates Chrome profile data in `.cache/browser/youtube-profile/` and downloads in `temp/downloads/`.
 - Extracts Shorts titles, URLs, and view counts deterministically from DOM, captures PNG screenshots inside `data/research-shots/<date>/`, computes channel medians in Node.js, and passes raw candidates inside `<untrusted_data>` tags to Antigravity (`textOnly`) strictly for `onTopic` filtering and discovery ranking. View counts are re-grounded against the DOM extraction so the model can never alter numbers.
 
-## Local Dashboard (`http://127.0.0.1:4777`)
+## Local Dashboard (`http://127.0.0.1:4778`)
 
 Launch with:
 ```powershell

@@ -59,7 +59,7 @@ All external keys are optional; missing keys activate local fallbacks:
 # some tests temporarily rewrite today's run file, data/posted.json and tech-shorts/src/scripts.json.
 npm test
 
-# Start local dashboard at http://127.0.0.1:4777
+# Start local dashboard at http://127.0.0.1:4778
 node agent.mjs dashboard
 
 # Run Research -> Style dry test with agy + Chrome

@@ -1,0 +1,551 @@
+{
+  "episode": "e101",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.77,
+  "lines": [
+    {
+      "index": 0,
+      "text": "A platinum-alloy wire hugs your spinal cord, blasting [ten thousand|10,000] pulses against pain.",
+      "spoken": "A platinum-alloy wire hugs your spinal cord, blasting ten thousand pulses against pain.",
+      "s": 0,
+      "e": 6.3,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 0,
+          "e": 0.173
+        },
+        {
+          "word": "platinum-alloy",
+          "spoken": "platinum-alloy",
+          "s": 0.173,
+          "e": 1.295
+        },
+        {
+          "word": "wire",
+          "spoken": "wire",
+          "s": 1.295,
+          "e": 1.64
+        },
+        {
+          "word": "hugs",
+          "spoken": "hugs",
+          "s": 1.64,
+          "e": 1.985
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.985,
+          "e": 2.33
+        },
+        {
+          "word": "spinal",
+          "spoken": "spinal",
+          "s": 2.33,
+          "e": 2.848
+        },
+        {
+          "word": "cord,",
+          "spoken": "cord,",
+          "s": 2.848,
+          "e": 3.193
+        },
+        {
+          "word": "blasting",
+          "spoken": "blasting",
+          "s": 3.193,
+          "e": 3.884
+        },
+        {
+          "word": "10,000",
+          "spoken": "ten thousand",
+          "s": 3.884,
+          "e": 4.833
+        },
+        {
+          "word": "pulses",
+          "spoken": "pulses",
+          "s": 4.833,
+          "e": 5.351
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 5.351,
+          "e": 5.955
+        },
+        {
+          "word": "pain.",
+          "spoken": "pain.",
+          "s": 5.955,
+          "e": 6.3
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Jagged red pain bolts crawl up leg nerves at [two meters|2 m] per second.",
+      "spoken": "Jagged red pain bolts crawl up leg nerves at two meters per second.",
+      "s": 6.345,
+      "e": 10.845,
+      "words": [
+        {
+          "word": "Jagged",
+          "spoken": "Jagged",
+          "s": 6.345,
+          "e": 6.845
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 6.845,
+          "e": 7.095
+        },
+        {
+          "word": "pain",
+          "spoken": "pain",
+          "s": 7.095,
+          "e": 7.428
+        },
+        {
+          "word": "bolts",
+          "spoken": "bolts",
+          "s": 7.428,
+          "e": 7.845
+        },
+        {
+          "word": "crawl",
+          "spoken": "crawl",
+          "s": 7.845,
+          "e": 8.262
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 8.262,
+          "e": 8.428
+        },
+        {
+          "word": "leg",
+          "spoken": "leg",
+          "s": 8.428,
+          "e": 8.678
+        },
+        {
+          "word": "nerves",
+          "spoken": "nerves",
+          "s": 8.678,
+          "e": 9.178
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 9.178,
+          "e": 9.345
+        },
+        {
+          "word": "2 m",
+          "spoken": "two meters",
+          "s": 9.345,
+          "e": 10.095
+        },
+        {
+          "word": "per",
+          "spoken": "per",
+          "s": 10.095,
+          "e": 10.345
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 10.345,
+          "e": 10.845
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside your [four-millimeter|4 mm] epidural space, glowing paddles flood the dorsal column.",
+      "spoken": "Inside your four-millimeter epidural space, glowing paddles flood the dorsal column.",
+      "s": 10.89,
+      "e": 17.04,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 10.89,
+          "e": 11.41
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 11.41,
+          "e": 11.756
+        },
+        {
+          "word": "4 mm",
+          "spoken": "four-millimeter",
+          "s": 11.756,
+          "e": 12.969
+        },
+        {
+          "word": "epidural",
+          "spoken": "epidural",
+          "s": 12.969,
+          "e": 13.662
+        },
+        {
+          "word": "space,",
+          "spoken": "space,",
+          "s": 13.662,
+          "e": 14.095
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 14.095,
+          "e": 14.701
+        },
+        {
+          "word": "paddles",
+          "spoken": "paddles",
+          "s": 14.701,
+          "e": 15.308
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 15.308,
+          "e": 15.741
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 15.741,
+          "e": 16.001
+        },
+        {
+          "word": "dorsal",
+          "spoken": "dorsal",
+          "s": 16.001,
+          "e": 16.52
+        },
+        {
+          "word": "column.",
+          "spoken": "column.",
+          "s": 16.52,
+          "e": 17.04
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Fast fibers carry blue static upward at [fifty meters|50 m] per second.",
+      "spoken": "Fast fibers carry blue static upward at fifty meters per second.",
+      "s": 17.085,
+      "e": 21.71,
+      "words": [
+        {
+          "word": "Fast",
+          "spoken": "Fast",
+          "s": 17.085,
+          "e": 17.434
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 17.434,
+          "e": 17.958
+        },
+        {
+          "word": "carry",
+          "spoken": "carry",
+          "s": 17.958,
+          "e": 18.394
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 18.394,
+          "e": 18.743
+        },
+        {
+          "word": "static",
+          "spoken": "static",
+          "s": 18.743,
+          "e": 19.267
+        },
+        {
+          "word": "upward",
+          "spoken": "upward",
+          "s": 19.267,
+          "e": 19.79
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 19.79,
+          "e": 19.965
+        },
+        {
+          "word": "50 m",
+          "spoken": "fifty meters",
+          "s": 19.965,
+          "e": 20.925
+        },
+        {
+          "word": "per",
+          "spoken": "per",
+          "s": 20.925,
+          "e": 21.186
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 21.186,
+          "e": 21.71
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "The implant never heals tissue or numbs a single nerve chemically.",
+      "spoken": "The implant never heals tissue or numbs a single nerve chemically.",
+      "s": 21.755,
+      "e": 26.48,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 21.755,
+          "e": 22.008
+        },
+        {
+          "word": "implant",
+          "spoken": "implant",
+          "s": 22.008,
+          "e": 22.599
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 22.599,
+          "e": 23.021
+        },
+        {
+          "word": "heals",
+          "spoken": "heals",
+          "s": 23.021,
+          "e": 23.442
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 23.442,
+          "e": 23.949
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 23.949,
+          "e": 24.117
+        },
+        {
+          "word": "numbs",
+          "spoken": "numbs",
+          "s": 24.117,
+          "e": 24.539
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 24.539,
+          "e": 24.708
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 24.708,
+          "e": 25.214
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 25.214,
+          "e": 25.636
+        },
+        {
+          "word": "chemically.",
+          "spoken": "chemically.",
+          "s": 25.636,
+          "e": 26.48
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Its static clogs the spinal gate, drowning pain before your brain hears it.",
+      "spoken": "Its static clogs the spinal gate, drowning pain before your brain hears it.",
+      "s": 26.525,
+      "e": 31.975,
+      "words": [
+        {
+          "word": "Its",
+          "spoken": "Its",
+          "s": 26.525,
+          "e": 26.793
+        },
+        {
+          "word": "static",
+          "spoken": "static",
+          "s": 26.793,
+          "e": 27.329
+        },
+        {
+          "word": "clogs",
+          "spoken": "clogs",
+          "s": 27.329,
+          "e": 27.776
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.776,
+          "e": 28.044
+        },
+        {
+          "word": "spinal",
+          "spoken": "spinal",
+          "s": 28.044,
+          "e": 28.58
+        },
+        {
+          "word": "gate,",
+          "spoken": "gate,",
+          "s": 28.58,
+          "e": 28.937
+        },
+        {
+          "word": "drowning",
+          "spoken": "drowning",
+          "s": 28.937,
+          "e": 29.652
+        },
+        {
+          "word": "pain",
+          "spoken": "pain",
+          "s": 29.652,
+          "e": 30.009
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 30.009,
+          "e": 30.545
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 30.545,
+          "e": 30.903
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 30.903,
+          "e": 31.35
+        },
+        {
+          "word": "hears",
+          "spoken": "hears",
+          "s": 31.35,
+          "e": 31.796
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 31.796,
+          "e": 31.975
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Would you wire [ten thousand|10,000] hertz into your spine, or take painkillers?",
+      "spoken": "Would you wire ten thousand hertz into your spine, or take painkillers?",
+      "s": 32.02,
+      "e": 36.77,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 32.02,
+          "e": 32.429
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.429,
+          "e": 32.675
+        },
+        {
+          "word": "wire",
+          "spoken": "wire",
+          "s": 32.675,
+          "e": 33.003
+        },
+        {
+          "word": "10,000",
+          "spoken": "ten thousand",
+          "s": 33.003,
+          "e": 33.904
+        },
+        {
+          "word": "hertz",
+          "spoken": "hertz",
+          "s": 33.904,
+          "e": 34.313
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 34.313,
+          "e": 34.641
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.641,
+          "e": 34.968
+        },
+        {
+          "word": "spine,",
+          "spoken": "spine,",
+          "s": 34.968,
+          "e": 35.378
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.378,
+          "e": 35.542
+        },
+        {
+          "word": "take",
+          "spoken": "take",
+          "s": 35.542,
+          "e": 35.869
+        },
+        {
+          "word": "painkillers?",
+          "spoken": "painkillers?",
+          "s": 35.869,
+          "e": 36.77
+        }
+      ]
+    }
+  ]
+}

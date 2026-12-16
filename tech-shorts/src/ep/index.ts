@@ -28,6 +28,9 @@ import e27 from "./e27.tsx";
 import e28 from "./e28.tsx";
 import e29 from "./e29.tsx";
 import e30 from "./e30.tsx";
+import e99 from "./e99.tsx";
+import e100 from "./e100.tsx";
+import e101 from "./e101.tsx";
 import type { EpisodeDef } from "../types.ts";
 
 export const EPISODES: Record<string, EpisodeDef> = {
@@ -61,6 +64,9 @@ export const EPISODES: Record<string, EpisodeDef> = {
   e28,
   e29,
   e30,
+  e99,
+  e100,
+  e101,
 };
 
 export default EPISODES;

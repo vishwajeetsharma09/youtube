@@ -1,0 +1,536 @@
+{
+  "episode": "e100",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.865,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your femur survives [four thousand newtons|4,000 N] of press crush, yet one twist snaps it.",
+      "spoken": "Your femur survives four thousand newtons of press crush, yet one twist snaps it.",
+      "s": 0,
+      "e": 5.5,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.333
+        },
+        {
+          "word": "femur",
+          "spoken": "femur",
+          "s": 0.333,
+          "e": 0.75
+        },
+        {
+          "word": "survives",
+          "spoken": "survives",
+          "s": 0.75,
+          "e": 1.417
+        },
+        {
+          "word": "4,000 N",
+          "spoken": "four thousand newtons",
+          "s": 1.417,
+          "e": 3
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 3,
+          "e": 3.167
+        },
+        {
+          "word": "press",
+          "spoken": "press",
+          "s": 3.167,
+          "e": 3.583
+        },
+        {
+          "word": "crush,",
+          "spoken": "crush,",
+          "s": 3.583,
+          "e": 4
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 4,
+          "e": 4.25
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 4.25,
+          "e": 4.5
+        },
+        {
+          "word": "twist",
+          "spoken": "twist",
+          "s": 4.5,
+          "e": 4.917
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 4.917,
+          "e": 5.333
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 5.333,
+          "e": 5.5
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Slice its outer wall—inside sits a hollow marrow tube.",
+      "spoken": "Slice its outer wall—inside sits a hollow marrow tube.",
+      "s": 5.545,
+      "e": 9.97,
+      "words": [
+        {
+          "word": "Slice",
+          "spoken": "Slice",
+          "s": 5.545,
+          "e": 6.037
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 6.037,
+          "e": 6.332
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 6.332,
+          "e": 6.823
+        },
+        {
+          "word": "wall—inside",
+          "spoken": "wall—inside",
+          "s": 6.823,
+          "e": 7.807
+        },
+        {
+          "word": "sits",
+          "spoken": "sits",
+          "s": 7.807,
+          "e": 8.2
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 8.2,
+          "e": 8.397
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 8.397,
+          "e": 8.987
+        },
+        {
+          "word": "marrow",
+          "spoken": "marrow",
+          "s": 8.987,
+          "e": 9.577
+        },
+        {
+          "word": "tube.",
+          "spoken": "tube.",
+          "s": 9.577,
+          "e": 9.97
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Honeycomb trabeculae catch descending force and scatter it outward.",
+      "spoken": "Honeycomb trabeculae catch descending force and scatter it outward.",
+      "s": 10.015,
+      "e": 14.59,
+      "words": [
+        {
+          "word": "Honeycomb",
+          "spoken": "Honeycomb",
+          "s": 10.015,
+          "e": 10.725
+        },
+        {
+          "word": "trabeculae",
+          "spoken": "trabeculae",
+          "s": 10.725,
+          "e": 11.514
+        },
+        {
+          "word": "catch",
+          "spoken": "catch",
+          "s": 11.514,
+          "e": 11.908
+        },
+        {
+          "word": "descending",
+          "spoken": "descending",
+          "s": 11.908,
+          "e": 12.697
+        },
+        {
+          "word": "force",
+          "spoken": "force",
+          "s": 12.697,
+          "e": 13.091
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 13.091,
+          "e": 13.328
+        },
+        {
+          "word": "scatter",
+          "spoken": "scatter",
+          "s": 13.328,
+          "e": 13.88
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 13.88,
+          "e": 14.038
+        },
+        {
+          "word": "outward.",
+          "spoken": "outward.",
+          "s": 14.038,
+          "e": 14.59
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Flexible collagen ropes weave through brittle calcium-phosphate crystals.",
+      "spoken": "Flexible collagen ropes weave through brittle calcium-phosphate crystals.",
+      "s": 14.635,
+      "e": 19.735,
+      "words": [
+        {
+          "word": "Flexible",
+          "spoken": "Flexible",
+          "s": 14.635,
+          "e": 15.272
+        },
+        {
+          "word": "collagen",
+          "spoken": "collagen",
+          "s": 15.272,
+          "e": 15.91
+        },
+        {
+          "word": "ropes",
+          "spoken": "ropes",
+          "s": 15.91,
+          "e": 16.308
+        },
+        {
+          "word": "weave",
+          "spoken": "weave",
+          "s": 16.308,
+          "e": 16.707
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 16.707,
+          "e": 17.265
+        },
+        {
+          "word": "brittle",
+          "spoken": "brittle",
+          "s": 17.265,
+          "e": 17.822
+        },
+        {
+          "word": "calcium-phosphate",
+          "spoken": "calcium-phosphate",
+          "s": 17.822,
+          "e": 19.097
+        },
+        {
+          "word": "crystals.",
+          "spoken": "crystals.",
+          "s": 19.097,
+          "e": 19.735
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Pound for pound, that lattice resists [one hundred seventy megapascals|170 MPa] straight down.",
+      "spoken": "Pound for pound, that lattice resists one hundred seventy megapascals straight down.",
+      "s": 19.78,
+      "e": 25.48,
+      "words": [
+        {
+          "word": "Pound",
+          "spoken": "Pound",
+          "s": 19.78,
+          "e": 20.181
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 20.181,
+          "e": 20.422
+        },
+        {
+          "word": "pound,",
+          "spoken": "pound,",
+          "s": 20.422,
+          "e": 20.824
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 20.824,
+          "e": 21.145
+        },
+        {
+          "word": "lattice",
+          "spoken": "lattice",
+          "s": 21.145,
+          "e": 21.707
+        },
+        {
+          "word": "resists",
+          "spoken": "resists",
+          "s": 21.707,
+          "e": 22.269
+        },
+        {
+          "word": "170 MPa",
+          "spoken": "one hundred seventy megapascals",
+          "s": 22.269,
+          "e": 24.517
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 24.517,
+          "e": 25.159
+        },
+        {
+          "word": "down.",
+          "spoken": "down.",
+          "s": 25.159,
+          "e": 25.48
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Twist the shaft, and shear tolerance drops to [fifty megapascals|50 MPa].",
+      "spoken": "Twist the shaft, and shear tolerance drops to fifty megapascals.",
+      "s": 25.525,
+      "e": 30.2,
+      "words": [
+        {
+          "word": "Twist",
+          "spoken": "Twist",
+          "s": 25.525,
+          "e": 25.95
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 25.95,
+          "e": 26.205
+        },
+        {
+          "word": "shaft,",
+          "spoken": "shaft,",
+          "s": 26.205,
+          "e": 26.63
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 26.63,
+          "e": 26.885
+        },
+        {
+          "word": "shear",
+          "spoken": "shear",
+          "s": 26.885,
+          "e": 27.31
+        },
+        {
+          "word": "tolerance",
+          "spoken": "tolerance",
+          "s": 27.31,
+          "e": 28.075
+        },
+        {
+          "word": "drops",
+          "spoken": "drops",
+          "s": 28.075,
+          "e": 28.5
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 28.5,
+          "e": 28.67
+        },
+        {
+          "word": "50 MPa",
+          "spoken": "fifty megapascals",
+          "s": 28.67,
+          "e": 30.03
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 30.03,
+          "e": 30.2
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Locked crystals funnel torque into one zipping spiral crack.",
+      "spoken": "Locked crystals funnel torque into one zipping spiral crack.",
+      "s": 30.245,
+      "e": 34.67,
+      "words": [
+        {
+          "word": "Locked",
+          "spoken": "Locked",
+          "s": 30.245,
+          "e": 30.766
+        },
+        {
+          "word": "crystals",
+          "spoken": "crystals",
+          "s": 30.766,
+          "e": 31.46
+        },
+        {
+          "word": "funnel",
+          "spoken": "funnel",
+          "s": 31.46,
+          "e": 31.98
+        },
+        {
+          "word": "torque",
+          "spoken": "torque",
+          "s": 31.98,
+          "e": 32.501
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 32.501,
+          "e": 32.848
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 32.848,
+          "e": 33.108
+        },
+        {
+          "word": "zipping",
+          "spoken": "zipping",
+          "s": 33.108,
+          "e": 33.716
+        },
+        {
+          "word": "spiral",
+          "spoken": "spiral",
+          "s": 33.716,
+          "e": 34.236
+        },
+        {
+          "word": "crack.",
+          "spoken": "crack.",
+          "s": 34.236,
+          "e": 34.67
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Choose your champion under the press: hollow bone or steel.",
+      "spoken": "Choose your champion under the press: hollow bone or steel.",
+      "s": 34.715,
+      "e": 38.865,
+      "words": [
+        {
+          "word": "Choose",
+          "spoken": "Choose",
+          "s": 34.715,
+          "e": 35.234
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 35.234,
+          "e": 35.58
+        },
+        {
+          "word": "champion",
+          "spoken": "champion",
+          "s": 35.58,
+          "e": 36.271
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 36.271,
+          "e": 36.704
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 36.704,
+          "e": 36.963
+        },
+        {
+          "word": "press:",
+          "spoken": "press:",
+          "s": 36.963,
+          "e": 37.395
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 37.395,
+          "e": 37.914
+        },
+        {
+          "word": "bone",
+          "spoken": "bone",
+          "s": 37.914,
+          "e": 38.26
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 38.26,
+          "e": 38.433
+        },
+        {
+          "word": "steel.",
+          "spoken": "steel.",
+          "s": 38.433,
+          "e": 38.865
+        }
+      ]
+    }
+  ]
+}

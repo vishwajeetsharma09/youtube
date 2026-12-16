@@ -1,0 +1,584 @@
+{
+  "episode": "e99",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 37.465,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Surgeons saw your femur in half, yet a spinning screw grows it [three inches|3 in].",
+      "spoken": "Surgeons saw your femur in half, yet a spinning screw grows it three inches.",
+      "s": 0,
+      "e": 5.075,
+      "words": [
+        {
+          "word": "Surgeons",
+          "spoken": "Surgeons",
+          "s": 0,
+          "e": 0.634
+        },
+        {
+          "word": "saw",
+          "spoken": "saw",
+          "s": 0.634,
+          "e": 0.872
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.872,
+          "e": 1.189
+        },
+        {
+          "word": "femur",
+          "spoken": "femur",
+          "s": 1.189,
+          "e": 1.586
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 1.586,
+          "e": 1.745
+        },
+        {
+          "word": "half,",
+          "spoken": "half,",
+          "s": 1.745,
+          "e": 2.062
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.062,
+          "e": 2.3
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 2.3,
+          "e": 2.458
+        },
+        {
+          "word": "spinning",
+          "spoken": "spinning",
+          "s": 2.458,
+          "e": 3.093
+        },
+        {
+          "word": "screw",
+          "spoken": "screw",
+          "s": 3.093,
+          "e": 3.489
+        },
+        {
+          "word": "grows",
+          "spoken": "grows",
+          "s": 3.489,
+          "e": 3.886
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 3.886,
+          "e": 4.044
+        },
+        {
+          "word": "3 in",
+          "spoken": "three inches",
+          "s": 4.044,
+          "e": 4.916
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 4.916,
+          "e": 5.075
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "They lock a titanium telescopic rod inside your marrow cavity.",
+      "spoken": "They lock a titanium telescopic rod inside your marrow cavity.",
+      "s": 5.12,
+      "e": 10.295,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 5.12,
+          "e": 5.511
+        },
+        {
+          "word": "lock",
+          "spoken": "lock",
+          "s": 5.511,
+          "e": 5.901
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 5.901,
+          "e": 6.096
+        },
+        {
+          "word": "titanium",
+          "spoken": "titanium",
+          "s": 6.096,
+          "e": 6.878
+        },
+        {
+          "word": "telescopic",
+          "spoken": "telescopic",
+          "s": 6.878,
+          "e": 7.854
+        },
+        {
+          "word": "rod",
+          "spoken": "rod",
+          "s": 7.854,
+          "e": 8.147
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 8.147,
+          "e": 8.733
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.733,
+          "e": 9.123
+        },
+        {
+          "word": "marrow",
+          "spoken": "marrow",
+          "s": 9.123,
+          "e": 9.709
+        },
+        {
+          "word": "cavity.",
+          "spoken": "cavity.",
+          "s": 9.709,
+          "e": 10.295
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "An external magnet spins an internal gear through your skin.",
+      "spoken": "An external magnet spins an internal gear through your skin.",
+      "s": 10.34,
+      "e": 14.49,
+      "words": [
+        {
+          "word": "An",
+          "spoken": "An",
+          "s": 10.34,
+          "e": 10.506
+        },
+        {
+          "word": "external",
+          "spoken": "external",
+          "s": 10.506,
+          "e": 11.17
+        },
+        {
+          "word": "magnet",
+          "spoken": "magnet",
+          "s": 11.17,
+          "e": 11.668
+        },
+        {
+          "word": "spins",
+          "spoken": "spins",
+          "s": 11.668,
+          "e": 12.083
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 12.083,
+          "e": 12.249
+        },
+        {
+          "word": "internal",
+          "spoken": "internal",
+          "s": 12.249,
+          "e": 12.913
+        },
+        {
+          "word": "gear",
+          "spoken": "gear",
+          "s": 12.913,
+          "e": 13.245
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 13.245,
+          "e": 13.826
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.826,
+          "e": 14.158
+        },
+        {
+          "word": "skin.",
+          "spoken": "skin.",
+          "s": 14.158,
+          "e": 14.49
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Each day, tiny clicks pry the snapped ends apart by [one millimeter|1 mm].",
+      "spoken": "Each day, tiny clicks pry the snapped ends apart by one millimeter.",
+      "s": 14.535,
+      "e": 19.31,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 14.535,
+          "e": 14.876
+        },
+        {
+          "word": "day,",
+          "spoken": "day,",
+          "s": 14.876,
+          "e": 15.132
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 15.132,
+          "e": 15.473
+        },
+        {
+          "word": "clicks",
+          "spoken": "clicks",
+          "s": 15.473,
+          "e": 15.985
+        },
+        {
+          "word": "pry",
+          "spoken": "pry",
+          "s": 15.985,
+          "e": 16.24
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 16.24,
+          "e": 16.496
+        },
+        {
+          "word": "snapped",
+          "spoken": "snapped",
+          "s": 16.496,
+          "e": 17.093
+        },
+        {
+          "word": "ends",
+          "spoken": "ends",
+          "s": 17.093,
+          "e": 17.434
+        },
+        {
+          "word": "apart",
+          "spoken": "apart",
+          "s": 17.434,
+          "e": 17.86
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 17.86,
+          "e": 18.031
+        },
+        {
+          "word": "1 mm",
+          "spoken": "one millimeter",
+          "s": 18.031,
+          "e": 19.139
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 19.139,
+          "e": 19.31
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "You never stretch old bone—you hijack a fracture-healing panic.",
+      "spoken": "You never stretch old bone—you hijack a fracture-healing panic.",
+      "s": 19.355,
+      "e": 24.03,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 19.355,
+          "e": 19.62
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 19.62,
+          "e": 20.061
+        },
+        {
+          "word": "stretch",
+          "spoken": "stretch",
+          "s": 20.061,
+          "e": 20.678
+        },
+        {
+          "word": "old",
+          "spoken": "old",
+          "s": 20.678,
+          "e": 20.943
+        },
+        {
+          "word": "bone—you",
+          "spoken": "bone—you",
+          "s": 20.943,
+          "e": 21.56
+        },
+        {
+          "word": "hijack",
+          "spoken": "hijack",
+          "s": 21.56,
+          "e": 22.089
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 22.089,
+          "e": 22.266
+        },
+        {
+          "word": "fracture-healing",
+          "spoken": "fracture-healing",
+          "s": 22.266,
+          "e": 23.589
+        },
+        {
+          "word": "panic.",
+          "spoken": "panic.",
+          "s": 23.589,
+          "e": 24.03
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Osteoblasts pour soft liquid bone into the widening void daily.",
+      "spoken": "Osteoblasts pour soft liquid bone into the widening void daily.",
+      "s": 24.075,
+      "e": 29.125,
+      "words": [
+        {
+          "word": "Osteoblasts",
+          "spoken": "Osteoblasts",
+          "s": 24.075,
+          "e": 25.123
+        },
+        {
+          "word": "pour",
+          "spoken": "pour",
+          "s": 25.123,
+          "e": 25.504
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 25.504,
+          "e": 25.885
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 25.885,
+          "e": 26.457
+        },
+        {
+          "word": "bone",
+          "spoken": "bone",
+          "s": 26.457,
+          "e": 26.838
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 26.838,
+          "e": 27.219
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.219,
+          "e": 27.505
+        },
+        {
+          "word": "widening",
+          "spoken": "widening",
+          "s": 27.505,
+          "e": 28.267
+        },
+        {
+          "word": "void",
+          "spoken": "void",
+          "s": 28.267,
+          "e": 28.649
+        },
+        {
+          "word": "daily.",
+          "spoken": "daily.",
+          "s": 28.649,
+          "e": 29.125
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Over [eighty days|80 days], muscles and nerves stretch without tearing.",
+      "spoken": "Over eighty days, muscles and nerves stretch without tearing.",
+      "s": 29.17,
+      "e": 33.52,
+      "words": [
+        {
+          "word": "Over",
+          "spoken": "Over",
+          "s": 29.17,
+          "e": 29.498
+        },
+        {
+          "word": "80 days",
+          "spoken": "eighty days",
+          "s": 29.498,
+          "e": 30.319
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 30.319,
+          "e": 30.483
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 30.483,
+          "e": 31.058
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 31.058,
+          "e": 31.304
+        },
+        {
+          "word": "nerves",
+          "spoken": "nerves",
+          "s": 31.304,
+          "e": 31.796
+        },
+        {
+          "word": "stretch",
+          "spoken": "stretch",
+          "s": 31.796,
+          "e": 32.371
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 32.371,
+          "e": 32.945
+        },
+        {
+          "word": "tearing.",
+          "spoken": "tearing.",
+          "s": 32.945,
+          "e": 33.52
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you saw healthy bone for height, or stay natural?",
+      "spoken": "Would you saw healthy bone for height, or stay natural?",
+      "s": 33.565,
+      "e": 37.465,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 33.565,
+          "e": 34.008
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 34.008,
+          "e": 34.274
+        },
+        {
+          "word": "saw",
+          "spoken": "saw",
+          "s": 34.274,
+          "e": 34.54
+        },
+        {
+          "word": "healthy",
+          "spoken": "healthy",
+          "s": 34.54,
+          "e": 35.16
+        },
+        {
+          "word": "bone",
+          "spoken": "bone",
+          "s": 35.16,
+          "e": 35.515
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 35.515,
+          "e": 35.781
+        },
+        {
+          "word": "height,",
+          "spoken": "height,",
+          "s": 35.781,
+          "e": 36.313
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 36.313,
+          "e": 36.49
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 36.49,
+          "e": 36.845
+        },
+        {
+          "word": "natural?",
+          "spoken": "natural?",
+          "s": 36.845,
+          "e": 37.465
+        }
+      ]
+    }
+  ]
+}

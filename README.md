@@ -71,7 +71,7 @@ All npm caches stay in `.cache/npm/`, Playwright profiles in `.cache/browser/`, 
 
 | Command | Description |
 |---------|-------------|
-| `node agent.mjs dashboard` | Launch local node-graph UI at `http://127.0.0.1:4777` |
+| `node agent.mjs dashboard` | Launch local node-graph UI at `http://127.0.0.1:4778` |
 | `node agent.mjs status` | Check Antigravity CLI, safety locks, video engine, and keys |
 | `node agent.mjs plan` | Run `research` → `style` only (no video render) |
 | `node agent.mjs run` | Run full local pipeline (resumes automatically) |

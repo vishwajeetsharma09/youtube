@@ -1,526 +1,567 @@
 {
-  "e01": {
-    "slug": "cold-phone-battery",
-    "title": "Why does your phone die at 30 percent in the cold?",
-    "lines": [
-      "Your phone says thirty percent, you step outside in winter, and it dies instantly. Why?",
-      "Inside your pocket, the battery sits warm and steady.",
-      "The second freezing air hits the case, the chemistry slows down.",
-      "Lithium ions have to swim through liquid electrolyte from one side to the other.",
-      "Cold turns that liquid sluggish, like honey straight out of a fridge.",
-      "Because ions arrive slowly, internal resistance shoots up fast.",
-      "That extra resistance makes the voltage sag below the chip's safe cutoff.",
-      "The phone panics and shuts off to protect the battery from damage.",
-      "But here is the part everybody gets wrong.",
-      "The battery is not actually empty.",
-      "Warm it back up in your hand, and those trapped ions move freely again.",
-      "Plug it in for one second and it jumps straight back to thirty percent.",
-      "Wait — that same cold slowdown happens even faster when"
-    ]
-  },
-  "e02": {
-    "slug": "touchscreen-electric-grid",
-    "title": "How do touchscreens know where you touched?",
-    "lines": [
-      "You touch your phone over [twenty-six hundred|2,600] times a day—so why does a winter glove completely break it?",
-      "Tap, tap, tap. You poke the glass with your wool glove, and nothing happens.",
-      "Pull the glove off, touch the exact same spot with bare skin—zing, it opens.",
-      "Peel back that top layer of glass, and you find two invisible sheets of clear metal.",
-      "One sheet runs vertical wires, the other runs horizontal wires, forming a microscopic electrical grid.",
-      "Your phone pumps a tiny voltage through those wires, projecting an invisible electric field above the glass.",
-      "Your body is mostly salty water, which means your bare finger naturally conducts electricity.",
-      "The instant your skin touches the screen, you steal a tiny drop of charge from that spot.",
-      "A chip measures that voltage drop across the grid and pinpoints your finger in [five|5] milliseconds.",
-      "But here's the part everybody gets wrong: your screen isn't feeling pressure or body heat.",
-      "It only cares about electricity—so thick wool blocks your body's charge. Nope, dead screen.",
-      "Meanwhile, a cold hot dog has salt and moisture, so it completes the circuit and scrolls just fine.",
-      "Which is pretty wild when..."
-    ]
-  },
-  "e03": {
-    "slug": "india-phone-prices",
-    "title": "फोन ₹10,000 तक महंगे क्यों हो गए?",
-    "lines": [
-      "आप रोज़ नया [स्मार्टफोन|Smartphone] देखते हैं, लेकिन क्या आपने कभी सोचा है कि फोन इतने महंगे क्यों हो गए?",
-      "आप [ऑनलाइन|Online] ऐप खोलकर कोई नया फोन देख रहे होते हैं।",
-      "तभी दिखता है कि [सैमसंग|Samsung], [मोटोरोला|Motorola], [वनप्लस|OnePlus] और [पोको|Poco] [दस हज़ार|₹10,000] तक महंगे हो गए।",
-      "लोग सोचते हैं कि ये कंपनियों का लालच है या आम महंगाई।",
-      "दरअसल आपके फोन के [रैम|RAM] और [प्रोसेसर|Processor] की कीमत तेज़ी से बढ़ी है।",
-      "टेक रिपोर्ट्स के मुताबिक [चिप|Chip] फैक्ट्रियां अब अपना माल कहीं और भेज रही हैं।",
-      "वो जगह है बड़े [ए आई|AI] [डेटा सेंटर|Data Centers], जिन्हें लाखों [चिप्स|Chips] चाहिए।",
-      "जब फैक्ट्रियां [ए आई|AI] के लिए [रैम|RAM] बनाती हैं, तो फोन की सप्लाई घट जाती है।",
-      "सप्लाई घटते ही [हार्डवेयर|Hardware] महंगा होता है, और बिल आपका बढ़ता है।",
-      "लेकिन ज़्यादातर लोग नहीं जानते कि असली खेल यहीं छुपा है।",
-      "[ए आई|AI] की इस दौड़ ने आपके [बजट|Budget] वाले फोन को भी महंगा कर दिया।",
-      "इसलिए नया [मॉडल|Model] लेने से पहले पिछले साल के [डिस्काउंट|Discount] वाले फोन ज़रूर देखें।",
-      "और अगली बार जब [शॉपिंग|Shopping] ऐप खोलें, तो याद रखिए कि..."
-    ]
-  },
-  "e04": {
-    "slug": "india-phone-prices",
-    "title": "फोन ₹10,000 तक महंगे क्यों हो गए?",
-    "lines": [
-      "आप रोज़ नया [स्मार्टफोन|Smartphone] देखते हैं, लेकिन क्या आपने कभी सोचा है कि फोन इतने महंगे क्यों हो गए?",
-      "आप [ऑनलाइन|Online] ऐप खोलकर कोई नया फोन देख रहे होते हैं।",
-      "तभी दिखता है कि [सैमसंग|Samsung], [मोटोरोला|Motorola], [वनप्लस|OnePlus] और [पोको|Poco] [दस हज़ार|₹10,000] तक महंगे हो गए।",
-      "लोग सोचते हैं कि ये कंपनियों का लालच है या आम महंगाई।",
-      "दरअसल आपके फोन के [रैम|RAM] और [प्रोसेसर|Processor] की कीमत तेज़ी से बढ़ी है।",
-      "टेक रिपोर्ट्स के मुताबिक [चिप|Chip] फैक्ट्रियां अब अपना माल कहीं और भेज रही हैं।",
-      "वो जगह है बड़े [ए आई|AI] [डेटा सेंटर|Data Centers], जिन्हें लाखों [चिप्स|Chips] चाहिए।",
-      "जब फैक्ट्रियां [ए आई|AI] के लिए [रैम|RAM] बनाती हैं, तो फोन की सप्लाई घट जाती है।",
-      "सप्लाई घटते ही [हार्डवेयर|Hardware] महंगा होता है, और बिल आपका बढ़ता है।",
-      "लेकिन ज़्यादातर लोग नहीं जानते कि असली खेल यहीं छुपा है।",
-      "[ए आई|AI] की इस दौड़ ने आपके [बजट|Budget] वाले फोन को भी महंगा कर दिया।",
-      "इसलिए नया [मॉडल|Model] लेने से पहले पिछले साल के [डिस्काउंट|Discount] वाले फोन ज़रूर देखें।",
-      "और अगली बार जब [शॉपिंग|Shopping] ऐप खोलें, तो याद रखिए कि..."
-    ]
-  },
-  "e05": {
-    "slug": "whatsapp-ios-lockout",
-    "title": "Why Is WhatsApp Blocking Older iPhones?",
-    "lines": [
-      "You open WhatsApp every single day — yet why is it blocking outdated iOS versions right now?",
-      "You grab your phone, tap that green icon, and text a friend before coffee.",
-      "Then a warning hits — update [eye oh ess|iOS], or lose access.",
-      "Wait — it gets weirder.",
-      "Reports show this isn't about a bug inside WhatsApp itself.",
-      "Web-based malware is spreading through links — no app download required.",
-      "Watch what happens next.",
-      "Tap any link, and your iPhone loads Apple's built-in system web engine.",
-      "Hackers exploit that hidden engine, turning one normal webpage into a silent backdoor.",
-      "But here's the part almost everybody misses.",
-      "Because Apple controls that engine, WhatsApp can't patch it alone.",
-      "Zero shady downloads — just one bad link, and unpatched phones stay exposed.",
-      "So WhatsApp has to force an Apple system update — or cut unpatched phones off.",
-      "Because even if you never install a single shady app,"
-    ]
-  },
-  "e06": {
-    "slug": "google-ai-optout",
-    "title": "Stop Google AI Training Without Losing History?",
-    "lines": [
-      "You use Google every day — would you flip one hidden switch?",
-      "Wait — one tap stops [A I|AI] from learning your searches.",
-      "Check your phone, because you're probably feeding it right now.",
-      "Be honest — you never open privacy settings, do you?",
-      "Most people leave default tracking running for years without thinking.",
-      "Hold on — it gets way crazier when you opt out.",
-      "For months, blocking [A I|AI] training felt like a total trap.",
-      "Comment KEEP if you stayed in just to keep saving new searches.",
-      "Here's the sneaky twist almost nobody realizes until right now.",
-      "Google finally split [A I|AI] training from your saved search history.",
-      "Before, both controls were bundled into one frustrating package.",
-      "Now? Keep your history, and block future searches from [A I|AI] training.",
-      "Keep your personalization and saved searches — just flip one toggle.",
-      "And the wildest part? Even though..."
-    ]
-  },
-  "e07": {
-    "slug": "snail-speed-electrons",
-    "title": "Why Your Charger Is Slower Than a Snail",
-    "lines": [
-      "A literal snail outruns the electrons in your phone charger — and you picture a lightning bolt sprinting down the wire.",
-      "Actually, zoom inside that copper cable.",
-      "You see trillions of electrons packed shoulder to shoulder like marbles in a tight metal pipe.",
-      "So you plug your phone into the wall.",
-      "You expect those electrons to rocket straight into your battery at light speed.",
-      "Instead, they barely budge.",
-      "Each electron slams into copper atoms, bounces backward, and drifts at roughly [one millimeter per second|1 mm/s].",
-      "No faster than a crawling garden snail.",
-      "Wait — then why does your screen light up instantly?",
-      "But here's the twist.",
-      "You don't wait for one electron to travel from the wall to your pocket.",
-      "An invisible electromagnetic wave races around the wire at [two hundred thousand kilometers per second|200,000 km/s].",
-      "It shoves every marble in that packed pipe forward within billionths of a second.",
-      "The first marble barely moves [one millimeter|1 mm] in a second, while electrons at the tip flow through your phone.",
-      "Your charger never sprints — it shoves."
-    ]
-  },
-  "e08": {
-    "slug": "exploding-tin-chips",
-    "title": "Why AI Chips Need Exploding Tin",
-    "lines": [
-      "You probably picture a tiny needle carving this Nvidia [A I|AI] chip, until you see the melted tin.",
-      "No blade touches that silicon.",
-      "Instead, you step inside a [two hundred million dollar|$200M] vacuum chamber.",
-      "You drop [fifty thousand|50,000] microscopic beads of liquid tin every single second.",
-      "As each bead falls, you blast it with a laser to flatten it into a pancake.",
-      "Microseconds later, a second laser vaporizes that tin into a blinding ball of plasma.",
-      "[Fifty thousand|50,000] explosions a second.",
-      "That plasma flashes with ultraviolet light just [thirteen point five|13.5] nanometers wide.",
-      "Normal glass swallows this light whole, so you bounce it off mirrors inside a vacuum.",
-      "Wait — here's the twist.",
-      "You aren't carving the chip; you are photo-printing circuits onto it with liquid-metal plasma.",
-      "Every flash stamps wires thinner than a virus across the silicon.",
-      "Billions of switches lock into place.",
-      "Your [A I|AI] isn't carved by a needle.",
-      "It's printed by exploding tin."
-    ]
-  },
-  "e09": {
-    "slug": "usb-killer-physics",
-    "title": "Why This Flash Drive Melts Your Laptop",
-    "lines": [
-      "Both of these [U S B|USB] drives look identical, yet nobody ever pulls this one out of a working laptop — why?",
-      "You plug it in, expecting a normal folder of files to pop up.",
-      "Inside the plastic shell, there is no memory chip at all.",
-      "Instead, a tiny circuit sips 5 volts straight from your laptop.",
-      "It pumps that power into hidden capacitors, stacking the charge higher.",
-      "In milliseconds, 5 volts multiply to over 200 volts.",
-      "Wait — it gets worse.",
-      "The instant those capacitors fill, a switch snaps shut and fires 200 volts backward.",
-      "That surge slams into delicate data pins built for just 3.3 volts.",
-      "Microscopic silicon inside your motherboard's chips instantly shorts out and burns.",
-      "Your screen snaps black.",
-      "Here's the twist: you probably picture a digital virus wiping your hard drive.",
-      "Actually, it carries zero code and never even touches your storage.",
-      "It turns your laptop's own battery into a tiny lightning bolt aimed at its brain.",
-      "Your laptop wasn't hacked — it was electrocuted."
-    ]
-  },
-  "e10": {
-    "slug": "buried-tunnel-drills",
-    "title": "Where Do Giant Tunnel Drills Go?",
-    "lines": [
-      "You picture a [one thousand ton|1,000-ton] tunnel drill backing out like a car when the dig is done — except it physically can't reverse.",
-      "Look behind the spinning cutterhead.",
-      "You're staring at a [three hundred foot|300-foot] steel factory wedged tight inside solid rock.",
-      "As you chew forward, massive hydraulic jacks push off concrete wall rings behind you.",
-      "Each ring locks the tunnel smaller than the drill's own steel shield.",
-      "No reverse gear.",
-      "No room to turn [one eighty|180] degrees.",
-      "If you tried dragging it back [five miles|5 miles], you'd rip the new subway apart.",
-      "So how do you get a [thirty foot|30-foot] monster out of the ground?",
-      "Here's the twist — when there's no exit shaft, you don't.",
-      "Crews with torches strip out salvageable motors, pumps, and wiring.",
-      "They haul the guts out through the finished tunnel on rail cars.",
-      "Before stripping it, operators steer the drill slightly off-path into raw rock.",
-      "They pump it full of concrete and seal the wall shut.",
-      "Next time you ride the subway, you're rolling right past its grave."
-    ]
-  },
-  "e11": {
-    "slug": "air-breathing-satellite",
-    "title": "This Satellite Eats Air in Space",
-    "lines": [
-      "You picture space as a perfect vacuum. Then this satellite takes a breath.",
-      "Park it next to a jet engine, and its funnel-shaped mouth looks almost identical.",
-      "Now zoom inside: stray nitrogen and oxygen molecules come rattling down that funnel.",
-      "An electric charge rips electrons off them, turning the trapped air into glowing plasma.",
-      "Then an electric field flings those charged atoms out the back.",
-      "Push. A tiny shove, with no fuel tank.",
-      "Except there is one massive problem.",
-      "At [two hundred kilometers|200 km], the air is roughly [five billion|5 billion] times thinner than at sea level.",
-      "But you're slamming through it at nearly [eight kilometers|8 km] every second.",
-      "Every molecule smacks your front face and bleeds off a little speed.",
-      "A normal satellite down here sinks, then burns up within days or weeks.",
-      "But here's the twist.",
-      "The same air dragging you down is the only fuel you need.",
-      "So the engine has to swallow enough air to out-push its own drag.",
-      "Space was never empty. You just needed lungs."
-    ]
-  },
-  "e12": {
-    "slug": "diamond-melts-ice",
-    "title": "This Diamond Melts Ice With Room Heat",
-    "lines": [
-      "This diamond slices through an ice cube using only room heat.",
-      "Beside it, a plastic plate the same size just sits there.",
-      "Press your fingertip on the diamond, and it feels like ice.",
-      "Zoom inside: every carbon atom is locked to four neighbors in a stiff lattice.",
-      "Shake one atom, and the vibration races through the grid like a struck bell.",
-      "No free electrons needed — the heat rides the atoms themselves.",
-      "Copper scores [four hundred|400 W/m·K]. Diamond scores [two thousand|2,000 W/m·K].",
-      "But here's the twist: that diamond was never cold.",
-      "It's room temperature — it just yanks heat from your skin.",
-      "Now someone finally built an [A I G P U|AI GPU] that pulls [a thousand watts|1,000 W] — except there's one massive problem.",
-      "That heat piles into tiny hot spots glowing hotter than the silicon around them.",
-      "Silicon can't spread it fast enough, so the chip throttles itself.",
-      "So engineers bond a thin diamond layer straight onto the chip.",
-      "Watch the glowing spot bleed out sideways and fade.",
-      "Meanwhile, that diamond is already through the ice."
-    ]
-  },
-  "e13": {
-    "slug": "bagger-288-highway",
-    "title": "How Bagger 288 Crossed a Highway",
-    "lines": [
-      "If you stood beside this autobahn, you'd bet the road dies first.",
-      "You probably picture this [thirteen-thousand-five-hundred-ton|13,500-ton] digger crushing it flat — watch the gauges.",
-      "Your hatchback's tyre presses about [two point two|2.2] kilos on every square centimetre.",
-      "[Bagger two eighty-eight|Bagger 288]'s crawler track? Just [one point seven|1.7].",
-      "Lighter than your car.",
-      "So you slice the steel open.",
-      "Underneath sit [twelve|12] crawler units, each [three point eight|3.8] metres wide, sharing the load.",
-      "Together they lay roughly [eight hundred square metres|800 m²] of track on the ground — three tennis courts.",
-      "In [two thousand one|2001], it crawled [twenty-two kilometres|22 km] from the Hambach mine to Garzweiler.",
-      "It crossed the Erft river, then a railway line, then the [A sixty-one|A61] autobahn.",
-      "But here's the twist: the asphalt was never the problem.",
-      "Bridges were — they feel total weight, and no highway bridge is built to carry [thirteen and a half thousand|13,500] tonnes.",
-      "Power lines were — this machine stands [ninety-six metres|96 m] tall.",
-      "And soft road edges could crumble under one crawler's corner.",
-      "The autobahn survived. Your car presses it harder."
-    ]
-  },
-  "e14": {
-    "slug": "space-mirror-sunlight",
-    "title": "This Satellite Beams Sunlight After Dark",
-    "lines": [
-      "You picture this satellite as a giant spotlight, but it has no bulb and still lights the ground at night.",
-      "A tennis-court-sized foil mirror hangs over this dark solar farm.",
-      "Swing sideways: [six hundred kilometres|600 km] up, sunlight still blazes, but the ground below is dark.",
-      "So where does daylight go once your day is finished? Onto this mirror.",
-      "It tilts and flings that beam back down onto the panels.",
-      "The first test craft, [Earendil one|EARENDIL-1], is built to carry it.",
-      "So you'd aim it at one rooftop, like a laser pointer.",
-      "But here's the twist.",
-      "The sun is a disc [half a degree|0.5°] wide, so every bounced ray fans out.",
-      "From [six hundred kilometres|600 km], that cone lands at least [five kilometres|5 km] across.",
-      "You just lit a whole town, not one roof.",
-      "That glow spills into the night sky — why astronomers are pushing back.",
-      "Each mirror also streaks overhead in minutes, dragging its patch away.",
-      "So for steady light, the company wants about [four thousand|4,000] mirrors.",
-      "No bulb anywhere — just the sun, bounced back."
-    ]
-  },
-  "e15": {
-    "slug": "carbon-jet-brakes",
-    "title": "This Jet Brake Thrives at 1,500°C",
-    "lines": [
-      "You picture this 400-ton airliner stopping with screaming engines and rubber tires — until its hidden wheel discs glow hotter than lava and refuse to melt.",
-      "Peel back the wheel hub, and you find stacked carbon-carbon discs clamping shut at 160 miles an hour.",
-      "Friction slams that 400-ton momentum straight into heat, spiking the stack past [fifteen hundred degrees Celsius|1,500°C].",
-      "Steel brakes would liquefy on the runway. Carbon doesn't.",
-      "While heat shakes metal atoms apart, carbon fibers lock tighter under extreme pressure.",
-      "Here's the twist: carbon-composite discs actually get stronger as they heat up.",
-      "In an aborted takeoff, those glowing stacks absorb over [one gigajoule|1 GJ] of kinetic energy in seconds.",
-      "Reverse thrust only slows the air — the carbon inside the wheels takes the brutal hit.",
-      "Next time a giant airliner touches down, it's white-hot carbon locking tight inside the hub."
-    ]
-  },
-  "e16": {
-    "slug": "self-destructing-saw",
-    "title": "This Saw Destroys Itself to Save a Finger",
-    "lines": [
-      "You picture this spinning table saw blade slicing the hot dog in half — until it stops cold without tearing the skin.",
-      "Cutting motor power fails, because at [four thousand R P M|4,000 RPM] the steel carries too much momentum to coast.",
-      "Instead, a tiny electrical signal runs through the blade, and conductive skin drains it on contact.",
-      "That voltage drop releases a heavy spring, firing an aluminum brake block straight into the teeth.",
-      "The blade's own momentum rams it deeper into the soft aluminum, locking the teeth in [five milliseconds|5 ms].",
-      "That violent collision wrecks the steel and yanks the entire assembly below the table.",
-      "The saw destroys its own blade so the hot dog never gets a scratch."
-    ]
-  },
-  "e17": {
-    "slug": "prince-rupert-drop",
-    "title": "This Glass Drop Shatters Bullets",
-    "lines": [
-      "You picture this tiny glass bead snapping under a lead bullet — until the bullet explodes on impact instead.",
-      "Yet pinch its hair-thin tail with two fingers, and the entire teardrop detonates into powder.",
-      "Molten glass drips straight into freezing water at over 1,000 degrees.",
-      "The outside freezes instantly, locking into a rigid, compressed shell.",
-      "Meanwhile, the red-hot core cools slowly and shrinks, pulling inward against that frozen armor.",
-      "Two opposite forces get trapped inside one piece: an outer shield squeezed tight, and a stretched core ready to snap.",
-      "When a bullet slams the thick head, that outer compression absorbs the shock and crushes the lead.",
-      "Nick the thin tail, and a crack races through the stretched core at over 1,400 meters per second.",
-      "The trapped energy rips the drop apart from the inside out, turning bulletproof glass into dust."
-    ]
-  },
-  "e18": {
-    "slug": "self-eating-skyscraper",
-    "title": "This 40-Story Skyscraper Eats Itself",
-    "lines": [
-      "You picture this [one hundred thirty-nine meter|139-meter] Tokyo hotel exploding in dynamite smoke — except its roof just sank one floor in dead silence.",
-      "No blast.",
-      "Zero falling rubble next to city traffic.",
-      "You slice through that sealed steel cap to see how [forty|40] stories vanish from the top down.",
-      "[Fifteen|15] hydraulic jacks hold the entire roof up like a giant umbrella.",
-      "Inside that dark box, you watch saws carve the top floor into concrete blocks.",
-      "Overhead cranes hook each heavy slab and drop it straight down an internal shaft.",
-      "Every descending ton spins the crane motors backward, turning falling weight into free electricity for the lights.",
-      "Trapped inside, dust never reaches the street.",
-      "But here's the twist: once you clear a floor, all [fifteen|15] jacks retract.",
-      "The entire roof cap sinks onto the next level down.",
-      "You repeat that silent drop [forty|40] times until the Grand Prince Hotel Akasaka is gone.",
-      "This tower eats [forty|40] stories without a single blast."
-    ]
-  },
-  "e19": {
-    "slug": "undersea-cable-volts",
-    "title": "Why Undersea Cables Carry 10,000 Volts",
-    "lines": [
-      "This sliced ocean cable beats satellites — you picture a weightless cloud until steel armor locks your internet underwater forever.",
-      "Inside sit hair-thin glass fibers carrying [ninety-five percent|95%] of global data as pulsing lasers.",
-      "But glass dims light every [fifty to eighty kilometers|50-80 km].",
-      "So shore stations pump [ten thousand volts|10,000V] of [D C|DC] power through a copper sleeve around the glass.",
-      "Steady [D C|DC] power surges through the cable into torpedo-shaped titanium repeaters.",
-      "Inside each titanium shell, powered amplifiers blast fading lasers back to full strength.",
-      "No return wire exists — seawater itself completes the circuit back to land.",
-      "Every tap rides this live ocean hose — would you trust satellites or [ten thousand volts|10,000V]?"
-    ]
-  },
-  "e20": {
-    "slug": "rocket-water-deluge",
-    "title": "Why Rockets Need a Flood Before Liftoff",
-    "lines": [
-      "This orbital rocket can't leave the pad without drowning—yet fire isn't what shatters it.",
-      "Before ignition, [three hundred thousand gallons|300,000 gal] of water erupt across the concrete.",
-      "Peel under the boosters and you see why: exhaust blasts at [two hundred decibels|200 dB].",
-      "On dry concrete, those shockwaves bounce straight back into the rocket hull.",
-      "That reflected roar hits hard enough to rip metal and crush satellites.",
-      "So those jets aren't fighting fire—they're building an acoustic shield.",
-      "As pressure arcs slam the water curtain, the liquid absorbs the sound.",
-      "Instead of tearing the hull apart, that energy flashes into white steam.",
-      "Watching that pad flood before liftoff, which is deadlier: the flame, or the echo?"
-    ]
-  },
-  "e21": {
-    "slug": "jet-thrust-reverser",
-    "title": "This Jet Engine Blasts Forward to Stop",
-    "lines": [
-      "This airliner's turbofan looks like it reverses on touchdown, except its fan physically can't spin backward.",
-      "Instead, at [one hundred sixty miles per hour|160 mph], an outer metal sleeve slides open.",
-      "Inside, hydraulic blocker doors slam shut across the bypass duct.",
-      "That traps the cold fan air—[eighty percent|80%] of your thrust—with nowhere to escape.",
-      "Pressurized air hits angled cascade vanes, deflecting [forty-five degrees|45°] toward the cockpit.",
-      "Your core still pushes ahead, yet that redirected blast brakes a [four hundred ton|400-ton] jet.",
-      "Runway spray blasts forward as that wall of air scrubs off speed.",
-      "On a wet runway, would you trust red-hot wheel brakes or redirected air to stop this turbofan?"
-    ]
-  },
-  "e22": {
-    "slug": "buried-stadium-grass",
-    "title": "This Stadium Buries Its Own Grass Alive",
-    "lines": [
-      "Someone built a [ten-thousand-ton|10,000-ton] football pitch, except covering it rots the turf in days.",
-      "Lock concert flooring over your grass, and trapped heat suffocates the roots.",
-      "Resodding every event wrecks root stability and costs hundreds of thousands.",
-      "So hydraulic rails slice the field into six [fifteen-hundred-ton|1,500-ton] trays.",
-      "They stack inside a [thirty-meter|30-meter] vault like a six-story greenhouse.",
-      "Purple [L E D|LED] rigs blast artificial sunlight across the buried grass.",
-      "Misting nozzles water the soil while forced air keeps roots breathing.",
-      "Above the slab, rock concerts and [N F L|NFL] games run on concrete.",
-      "Then hydraulic lifts raise the pitch whole—prefer buried grass or fake turf?"
-    ]
-  },
-  "e23": {
-    "slug": "airliner-tail-engine",
-    "title": "This Airliner Hides a 3rd Jet in Its Tail",
-    "lines": [
-      "This [two-hundred-ton|200-ton] airliner packs twin wing engines, yet neither one can start itself.",
-      "A [twenty-eight-volt|28V] battery drains flat before spinning fan blades that heavy.",
-      "Instead, peel back the tail cone to expose a hidden third jet.",
-      "This [A P U|APU] is a miniature turbine that starts on battery power.",
-      "It burns fuel, blasting [forty P S I|40 PSI] air forward through fuselage pipes.",
-      "That gale slams into air starters bolted onto each silent wing engine.",
-      "It spins their cores to [twenty-five percent|25%] speed so fuel can finally ignite.",
-      "If both main engines fail mid-air, that tail jet becomes your last power lifeline.",
-      "At that tail exhaust, would you trust compressed air or giant batteries?"
-    ]
-  },
-  "e24": {
-    "slug": "maglev-rubber-tires",
-    "title": "Why Maglev Trains Need Tires to Float",
-    "lines": [
-      "This bullet train outruns highway cars, yet it crashes without chunky airplane wheels.",
-      "Static opposing magnets flip sideways into the rail within milliseconds.",
-      "Inside this hull, liquid helium chills superconducting coils to [minus two sixty-nine Celsius|-269°C].",
-      "They sweep past figure-eight copper loops built into the guideway walls.",
-      "Stopped, they generate zero lift, so you roll on tires to [one fifty K P H|150 km/h].",
-      "At speed, opposing eddy currents turn wall loops into magnetic spring cushions.",
-      "[Four hundred tons|400 tons] lift off, wheels retract, and you hit [six hundred K P H|600 km/h].",
-      "Brake below [one fifty|150] and those wheels drop again—would you trust floating magnets or steel rails?"
-    ]
-  },
-  "e25": {
-    "slug": "exploding-rocket-bolts",
-    "title": "This Rocket Blows Its Own Bolts to Fly",
-    "lines": [
-      "These steel studs pin [two thousand tons|2,000 TONS] of shuttle, yet twin blasts shatter them.",
-      "Push inside the skirt onto a [three-point-five-inch|3.5-INCH] stud under tension.",
-      "Your main engines fire seconds before the side boosters ignite.",
-      "Unbolted, off-center thrust would slam the stack onto the pad.",
-      "Pinned down, the rocket flexes forward, then snaps back vertical.",
-      "Right at rebound, twin charges detonate inside each frangible nut.",
-      "Steel collars split in milliseconds, freeing the stack.",
-      "Pick your lock: explosive-split studs, or mechanical clamps that jam."
-    ]
-  },
-  "e26": {
-    "slug": "f14-compressor-stall",
-    "title": "This Jet Engine Fires Backward Mid-Air",
-    "lines": [
-      "Both [F fourteen|F-14] turbines look harmless, yet one blasts fire forward in milliseconds.",
-      "Fire a missile, and [two thousand degree|2,000°C] exhaust chokes your intake.",
-      "Spinning blades normally squeeze cool air backward into the burner.",
-      "Hot gas starves those blades, stalling them like tiny wings.",
-      "With pressure gone, [fifteen hundred degree|1,500°C] combustion violently reverses direction.",
-      "Orange shockwaves blast out the nose, killing thrust mid-air.",
-      "Your surviving engine whips the jet toward a flat spin.",
-      "Would you cut your last engine, or eject before both fail?"
-    ]
-  },
-  "e27": {
-    "slug": "gelsight-robot-finger",
-    "title": "This Robot Finger Sees With Touch",
-    "lines": [
-      "Both robot hands look identical, yet one million-dollar claw crushes this raw egg.",
-      "Rigid steel linkages squeeze blind, missing microscopic slip on contact.",
-      "Inside this fingertip, steel becomes a glowing silicone gel pad.",
-      "Red, green, and blue [L E Ds|LEDs] flood the metallic-coated elastomer.",
-      "An embedded micro-camera reads deforming ripples, mapping [three-D|3D] touch in milliseconds.",
-      "Color shifts expose shear waves before motors over-grip.",
-      "Pressure eases instantly, holding the raw shell intact.",
-      "Would you trust camera-gel skin or force-sensing steel on delicate tasks?"
-    ]
-  },
-  "e28": {
-    "slug": "deep-earth-drill",
-    "title": "Why Earth Crushes Deepest Drills",
-    "lines": [
-      "This tungsten bit chews granite [twelve kilometers|12 km] down — until [three fifty Celsius|350°C] softens steel.",
-      "A surface rig drives the shaft through glowing heat waves.",
-      "Harder rock isn't what snaps the drill.",
-      "Heat strips the pipe's temper, twisting steel like taffy.",
-      "Under [three hundred megapascals|300 MPa], plastic rock flows inward and crushes the hole shut.",
-      "Now a gyrotron fires millimeter waves down the borehole.",
-      "Zero contact — [two thousand Celsius|2,000°C] beams vaporize granite into rising ash.",
-      "Better steel or contactless beams — which beats this melting bit?"
-    ]
-  },
-  "e29": {
-    "slug": "rocket-fuel-cooling",
-    "title": "This Rocket Cools Fire With Fuel",
-    "lines": [
-      "This bell holds [thirty-three hundred degree|3,300°C] exhaust with no radiators—one clog melts it.",
-      "Slice the glowing metal to expose hundreds of hair-thin, 3D-printed channels.",
-      "Exhaust burns at double the alloy's melting point, attacking the thin wall.",
-      "Freezing [minus two fifty-three degree|-253°C] fuel races upward through those blue veins.",
-      "The nozzle becomes a heat exchanger, boiling fuel to keep metal solid.",
-      "Superheated fuel then shoots into the chamber to ignite and thrust.",
-      "Pick a side: fragile fuel channels or heavy radiators—without them, this bell melts."
-    ]
-  },
-  "e30": {
-    "slug": "shuttle-silica-tile",
-    "title": "This 1,200°C Space Brick Won't Burn Hands",
-    "lines": [
-      "This Shuttle tile packs no metal, only air—yet bare fingers pinch it glowing.",
-      "Dive through [twelve sixty degree|1,260°C] plasma into the orbiter's black belly.",
-      "Silica fibers weave around [ninety-four percent|94%] empty air pockets.",
-      "Heat waves slam the skin, hunting along thin glass strands.",
-      "Trapped air chokes conduction; sparse fiber joints stall heat dead.",
-      "The outer [half-millimeter|0.5mm] glass skin radiates heat back into space before it soaks.",
-      "Your fingers and aluminum hull stay cool.",
-      "Trust fragile air tiles or heavy metal shields on re-entry?"
-    ]
-  },
-  "e98": {
-    "slug": "english-male-test",
-    "title": "Why Phones Cost More",
-    "lines": [
-      "Both cables fit your phone — one costs $70. Why?",
-      "Here is the twist: your battery is blind at 63%."
-    ]
-  }
+ "e01": {
+  "slug": "cold-phone-battery",
+  "title": "Why does your phone die at 30 percent in the cold?",
+  "lines": [
+   "Your phone says thirty percent, you step outside in winter, and it dies instantly. Why?",
+   "Inside your pocket, the battery sits warm and steady.",
+   "The second freezing air hits the case, the chemistry slows down.",
+   "Lithium ions have to swim through liquid electrolyte from one side to the other.",
+   "Cold turns that liquid sluggish, like honey straight out of a fridge.",
+   "Because ions arrive slowly, internal resistance shoots up fast.",
+   "That extra resistance makes the voltage sag below the chip's safe cutoff.",
+   "The phone panics and shuts off to protect the battery from damage.",
+   "But here is the part everybody gets wrong.",
+   "The battery is not actually empty.",
+   "Warm it back up in your hand, and those trapped ions move freely again.",
+   "Plug it in for one second and it jumps straight back to thirty percent.",
+   "Wait — that same cold slowdown happens even faster when"
+  ]
+ },
+ "e02": {
+  "slug": "touchscreen-electric-grid",
+  "title": "How do touchscreens know where you touched?",
+  "lines": [
+   "You touch your phone over [twenty-six hundred|2,600] times a day—so why does a winter glove completely break it?",
+   "Tap, tap, tap. You poke the glass with your wool glove, and nothing happens.",
+   "Pull the glove off, touch the exact same spot with bare skin—zing, it opens.",
+   "Peel back that top layer of glass, and you find two invisible sheets of clear metal.",
+   "One sheet runs vertical wires, the other runs horizontal wires, forming a microscopic electrical grid.",
+   "Your phone pumps a tiny voltage through those wires, projecting an invisible electric field above the glass.",
+   "Your body is mostly salty water, which means your bare finger naturally conducts electricity.",
+   "The instant your skin touches the screen, you steal a tiny drop of charge from that spot.",
+   "A chip measures that voltage drop across the grid and pinpoints your finger in [five|5] milliseconds.",
+   "But here's the part everybody gets wrong: your screen isn't feeling pressure or body heat.",
+   "It only cares about electricity—so thick wool blocks your body's charge. Nope, dead screen.",
+   "Meanwhile, a cold hot dog has salt and moisture, so it completes the circuit and scrolls just fine.",
+   "Which is pretty wild when..."
+  ]
+ },
+ "e03": {
+  "slug": "india-phone-prices",
+  "title": "फोन ₹10,000 तक महंगे क्यों हो गए?",
+  "lines": [
+   "आप रोज़ नया [स्मार्टफोन|Smartphone] देखते हैं, लेकिन क्या आपने कभी सोचा है कि फोन इतने महंगे क्यों हो गए?",
+   "आप [ऑनलाइन|Online] ऐप खोलकर कोई नया फोन देख रहे होते हैं।",
+   "तभी दिखता है कि [सैमसंग|Samsung], [मोटोरोला|Motorola], [वनप्लस|OnePlus] और [पोको|Poco] [दस हज़ार|₹10,000] तक महंगे हो गए।",
+   "लोग सोचते हैं कि ये कंपनियों का लालच है या आम महंगाई।",
+   "दरअसल आपके फोन के [रैम|RAM] और [प्रोसेसर|Processor] की कीमत तेज़ी से बढ़ी है।",
+   "टेक रिपोर्ट्स के मुताबिक [चिप|Chip] फैक्ट्रियां अब अपना माल कहीं और भेज रही हैं।",
+   "वो जगह है बड़े [ए आई|AI] [डेटा सेंटर|Data Centers], जिन्हें लाखों [चिप्स|Chips] चाहिए।",
+   "जब फैक्ट्रियां [ए आई|AI] के लिए [रैम|RAM] बनाती हैं, तो फोन की सप्लाई घट जाती है।",
+   "सप्लाई घटते ही [हार्डवेयर|Hardware] महंगा होता है, और बिल आपका बढ़ता है।",
+   "लेकिन ज़्यादातर लोग नहीं जानते कि असली खेल यहीं छुपा है।",
+   "[ए आई|AI] की इस दौड़ ने आपके [बजट|Budget] वाले फोन को भी महंगा कर दिया।",
+   "इसलिए नया [मॉडल|Model] लेने से पहले पिछले साल के [डिस्काउंट|Discount] वाले फोन ज़रूर देखें।",
+   "और अगली बार जब [शॉपिंग|Shopping] ऐप खोलें, तो याद रखिए कि..."
+  ]
+ },
+ "e04": {
+  "slug": "india-phone-prices",
+  "title": "फोन ₹10,000 तक महंगे क्यों हो गए?",
+  "lines": [
+   "आप रोज़ नया [स्मार्टफोन|Smartphone] देखते हैं, लेकिन क्या आपने कभी सोचा है कि फोन इतने महंगे क्यों हो गए?",
+   "आप [ऑनलाइन|Online] ऐप खोलकर कोई नया फोन देख रहे होते हैं।",
+   "तभी दिखता है कि [सैमसंग|Samsung], [मोटोरोला|Motorola], [वनप्लस|OnePlus] और [पोको|Poco] [दस हज़ार|₹10,000] तक महंगे हो गए।",
+   "लोग सोचते हैं कि ये कंपनियों का लालच है या आम महंगाई।",
+   "दरअसल आपके फोन के [रैम|RAM] और [प्रोसेसर|Processor] की कीमत तेज़ी से बढ़ी है।",
+   "टेक रिपोर्ट्स के मुताबिक [चिप|Chip] फैक्ट्रियां अब अपना माल कहीं और भेज रही हैं।",
+   "वो जगह है बड़े [ए आई|AI] [डेटा सेंटर|Data Centers], जिन्हें लाखों [चिप्स|Chips] चाहिए।",
+   "जब फैक्ट्रियां [ए आई|AI] के लिए [रैम|RAM] बनाती हैं, तो फोन की सप्लाई घट जाती है।",
+   "सप्लाई घटते ही [हार्डवेयर|Hardware] महंगा होता है, और बिल आपका बढ़ता है।",
+   "लेकिन ज़्यादातर लोग नहीं जानते कि असली खेल यहीं छुपा है।",
+   "[ए आई|AI] की इस दौड़ ने आपके [बजट|Budget] वाले फोन को भी महंगा कर दिया।",
+   "इसलिए नया [मॉडल|Model] लेने से पहले पिछले साल के [डिस्काउंट|Discount] वाले फोन ज़रूर देखें।",
+   "और अगली बार जब [शॉपिंग|Shopping] ऐप खोलें, तो याद रखिए कि..."
+  ]
+ },
+ "e05": {
+  "slug": "whatsapp-ios-lockout",
+  "title": "Why Is WhatsApp Blocking Older iPhones?",
+  "lines": [
+   "You open WhatsApp every single day — yet why is it blocking outdated iOS versions right now?",
+   "You grab your phone, tap that green icon, and text a friend before coffee.",
+   "Then a warning hits — update [eye oh ess|iOS], or lose access.",
+   "Wait — it gets weirder.",
+   "Reports show this isn't about a bug inside WhatsApp itself.",
+   "Web-based malware is spreading through links — no app download required.",
+   "Watch what happens next.",
+   "Tap any link, and your iPhone loads Apple's built-in system web engine.",
+   "Hackers exploit that hidden engine, turning one normal webpage into a silent backdoor.",
+   "But here's the part almost everybody misses.",
+   "Because Apple controls that engine, WhatsApp can't patch it alone.",
+   "Zero shady downloads — just one bad link, and unpatched phones stay exposed.",
+   "So WhatsApp has to force an Apple system update — or cut unpatched phones off.",
+   "Because even if you never install a single shady app,"
+  ]
+ },
+ "e06": {
+  "slug": "google-ai-optout",
+  "title": "Stop Google AI Training Without Losing History?",
+  "lines": [
+   "You use Google every day — would you flip one hidden switch?",
+   "Wait — one tap stops [A I|AI] from learning your searches.",
+   "Check your phone, because you're probably feeding it right now.",
+   "Be honest — you never open privacy settings, do you?",
+   "Most people leave default tracking running for years without thinking.",
+   "Hold on — it gets way crazier when you opt out.",
+   "For months, blocking [A I|AI] training felt like a total trap.",
+   "Comment KEEP if you stayed in just to keep saving new searches.",
+   "Here's the sneaky twist almost nobody realizes until right now.",
+   "Google finally split [A I|AI] training from your saved search history.",
+   "Before, both controls were bundled into one frustrating package.",
+   "Now? Keep your history, and block future searches from [A I|AI] training.",
+   "Keep your personalization and saved searches — just flip one toggle.",
+   "And the wildest part? Even though..."
+  ]
+ },
+ "e07": {
+  "slug": "snail-speed-electrons",
+  "title": "Why Your Charger Is Slower Than a Snail",
+  "lines": [
+   "A literal snail outruns the electrons in your phone charger — and you picture a lightning bolt sprinting down the wire.",
+   "Actually, zoom inside that copper cable.",
+   "You see trillions of electrons packed shoulder to shoulder like marbles in a tight metal pipe.",
+   "So you plug your phone into the wall.",
+   "You expect those electrons to rocket straight into your battery at light speed.",
+   "Instead, they barely budge.",
+   "Each electron slams into copper atoms, bounces backward, and drifts at roughly [one millimeter per second|1 mm/s].",
+   "No faster than a crawling garden snail.",
+   "Wait — then why does your screen light up instantly?",
+   "But here's the twist.",
+   "You don't wait for one electron to travel from the wall to your pocket.",
+   "An invisible electromagnetic wave races around the wire at [two hundred thousand kilometers per second|200,000 km/s].",
+   "It shoves every marble in that packed pipe forward within billionths of a second.",
+   "The first marble barely moves [one millimeter|1 mm] in a second, while electrons at the tip flow through your phone.",
+   "Your charger never sprints — it shoves."
+  ]
+ },
+ "e08": {
+  "slug": "exploding-tin-chips",
+  "title": "Why AI Chips Need Exploding Tin",
+  "lines": [
+   "You probably picture a tiny needle carving this Nvidia [A I|AI] chip, until you see the melted tin.",
+   "No blade touches that silicon.",
+   "Instead, you step inside a [two hundred million dollar|$200M] vacuum chamber.",
+   "You drop [fifty thousand|50,000] microscopic beads of liquid tin every single second.",
+   "As each bead falls, you blast it with a laser to flatten it into a pancake.",
+   "Microseconds later, a second laser vaporizes that tin into a blinding ball of plasma.",
+   "[Fifty thousand|50,000] explosions a second.",
+   "That plasma flashes with ultraviolet light just [thirteen point five|13.5] nanometers wide.",
+   "Normal glass swallows this light whole, so you bounce it off mirrors inside a vacuum.",
+   "Wait — here's the twist.",
+   "You aren't carving the chip; you are photo-printing circuits onto it with liquid-metal plasma.",
+   "Every flash stamps wires thinner than a virus across the silicon.",
+   "Billions of switches lock into place.",
+   "Your [A I|AI] isn't carved by a needle.",
+   "It's printed by exploding tin."
+  ]
+ },
+ "e09": {
+  "slug": "usb-killer-physics",
+  "title": "Why This Flash Drive Melts Your Laptop",
+  "lines": [
+   "Both of these [U S B|USB] drives look identical, yet nobody ever pulls this one out of a working laptop — why?",
+   "You plug it in, expecting a normal folder of files to pop up.",
+   "Inside the plastic shell, there is no memory chip at all.",
+   "Instead, a tiny circuit sips 5 volts straight from your laptop.",
+   "It pumps that power into hidden capacitors, stacking the charge higher.",
+   "In milliseconds, 5 volts multiply to over 200 volts.",
+   "Wait — it gets worse.",
+   "The instant those capacitors fill, a switch snaps shut and fires 200 volts backward.",
+   "That surge slams into delicate data pins built for just 3.3 volts.",
+   "Microscopic silicon inside your motherboard's chips instantly shorts out and burns.",
+   "Your screen snaps black.",
+   "Here's the twist: you probably picture a digital virus wiping your hard drive.",
+   "Actually, it carries zero code and never even touches your storage.",
+   "It turns your laptop's own battery into a tiny lightning bolt aimed at its brain.",
+   "Your laptop wasn't hacked — it was electrocuted."
+  ]
+ },
+ "e10": {
+  "slug": "buried-tunnel-drills",
+  "title": "Where Do Giant Tunnel Drills Go?",
+  "lines": [
+   "You picture a [one thousand ton|1,000-ton] tunnel drill backing out like a car when the dig is done — except it physically can't reverse.",
+   "Look behind the spinning cutterhead.",
+   "You're staring at a [three hundred foot|300-foot] steel factory wedged tight inside solid rock.",
+   "As you chew forward, massive hydraulic jacks push off concrete wall rings behind you.",
+   "Each ring locks the tunnel smaller than the drill's own steel shield.",
+   "No reverse gear.",
+   "No room to turn [one eighty|180] degrees.",
+   "If you tried dragging it back [five miles|5 miles], you'd rip the new subway apart.",
+   "So how do you get a [thirty foot|30-foot] monster out of the ground?",
+   "Here's the twist — when there's no exit shaft, you don't.",
+   "Crews with torches strip out salvageable motors, pumps, and wiring.",
+   "They haul the guts out through the finished tunnel on rail cars.",
+   "Before stripping it, operators steer the drill slightly off-path into raw rock.",
+   "They pump it full of concrete and seal the wall shut.",
+   "Next time you ride the subway, you're rolling right past its grave."
+  ]
+ },
+ "e11": {
+  "slug": "air-breathing-satellite",
+  "title": "This Satellite Eats Air in Space",
+  "lines": [
+   "You picture space as a perfect vacuum. Then this satellite takes a breath.",
+   "Park it next to a jet engine, and its funnel-shaped mouth looks almost identical.",
+   "Now zoom inside: stray nitrogen and oxygen molecules come rattling down that funnel.",
+   "An electric charge rips electrons off them, turning the trapped air into glowing plasma.",
+   "Then an electric field flings those charged atoms out the back.",
+   "Push. A tiny shove, with no fuel tank.",
+   "Except there is one massive problem.",
+   "At [two hundred kilometers|200 km], the air is roughly [five billion|5 billion] times thinner than at sea level.",
+   "But you're slamming through it at nearly [eight kilometers|8 km] every second.",
+   "Every molecule smacks your front face and bleeds off a little speed.",
+   "A normal satellite down here sinks, then burns up within days or weeks.",
+   "But here's the twist.",
+   "The same air dragging you down is the only fuel you need.",
+   "So the engine has to swallow enough air to out-push its own drag.",
+   "Space was never empty. You just needed lungs."
+  ]
+ },
+ "e12": {
+  "slug": "diamond-melts-ice",
+  "title": "This Diamond Melts Ice With Room Heat",
+  "lines": [
+   "This diamond slices through an ice cube using only room heat.",
+   "Beside it, a plastic plate the same size just sits there.",
+   "Press your fingertip on the diamond, and it feels like ice.",
+   "Zoom inside: every carbon atom is locked to four neighbors in a stiff lattice.",
+   "Shake one atom, and the vibration races through the grid like a struck bell.",
+   "No free electrons needed — the heat rides the atoms themselves.",
+   "Copper scores [four hundred|400 W/m·K]. Diamond scores [two thousand|2,000 W/m·K].",
+   "But here's the twist: that diamond was never cold.",
+   "It's room temperature — it just yanks heat from your skin.",
+   "Now someone finally built an [A I G P U|AI GPU] that pulls [a thousand watts|1,000 W] — except there's one massive problem.",
+   "That heat piles into tiny hot spots glowing hotter than the silicon around them.",
+   "Silicon can't spread it fast enough, so the chip throttles itself.",
+   "So engineers bond a thin diamond layer straight onto the chip.",
+   "Watch the glowing spot bleed out sideways and fade.",
+   "Meanwhile, that diamond is already through the ice."
+  ]
+ },
+ "e13": {
+  "slug": "bagger-288-highway",
+  "title": "How Bagger 288 Crossed a Highway",
+  "lines": [
+   "If you stood beside this autobahn, you'd bet the road dies first.",
+   "You probably picture this [thirteen-thousand-five-hundred-ton|13,500-ton] digger crushing it flat — watch the gauges.",
+   "Your hatchback's tyre presses about [two point two|2.2] kilos on every square centimetre.",
+   "[Bagger two eighty-eight|Bagger 288]'s crawler track? Just [one point seven|1.7].",
+   "Lighter than your car.",
+   "So you slice the steel open.",
+   "Underneath sit [twelve|12] crawler units, each [three point eight|3.8] metres wide, sharing the load.",
+   "Together they lay roughly [eight hundred square metres|800 m²] of track on the ground — three tennis courts.",
+   "In [two thousand one|2001], it crawled [twenty-two kilometres|22 km] from the Hambach mine to Garzweiler.",
+   "It crossed the Erft river, then a railway line, then the [A sixty-one|A61] autobahn.",
+   "But here's the twist: the asphalt was never the problem.",
+   "Bridges were — they feel total weight, and no highway bridge is built to carry [thirteen and a half thousand|13,500] tonnes.",
+   "Power lines were — this machine stands [ninety-six metres|96 m] tall.",
+   "And soft road edges could crumble under one crawler's corner.",
+   "The autobahn survived. Your car presses it harder."
+  ]
+ },
+ "e14": {
+  "slug": "space-mirror-sunlight",
+  "title": "This Satellite Beams Sunlight After Dark",
+  "lines": [
+   "You picture this satellite as a giant spotlight, but it has no bulb and still lights the ground at night.",
+   "A tennis-court-sized foil mirror hangs over this dark solar farm.",
+   "Swing sideways: [six hundred kilometres|600 km] up, sunlight still blazes, but the ground below is dark.",
+   "So where does daylight go once your day is finished? Onto this mirror.",
+   "It tilts and flings that beam back down onto the panels.",
+   "The first test craft, [Earendil one|EARENDIL-1], is built to carry it.",
+   "So you'd aim it at one rooftop, like a laser pointer.",
+   "But here's the twist.",
+   "The sun is a disc [half a degree|0.5°] wide, so every bounced ray fans out.",
+   "From [six hundred kilometres|600 km], that cone lands at least [five kilometres|5 km] across.",
+   "You just lit a whole town, not one roof.",
+   "That glow spills into the night sky — why astronomers are pushing back.",
+   "Each mirror also streaks overhead in minutes, dragging its patch away.",
+   "So for steady light, the company wants about [four thousand|4,000] mirrors.",
+   "No bulb anywhere — just the sun, bounced back."
+  ]
+ },
+ "e15": {
+  "slug": "carbon-jet-brakes",
+  "title": "This Jet Brake Thrives at 1,500°C",
+  "lines": [
+   "You picture this 400-ton airliner stopping with screaming engines and rubber tires — until its hidden wheel discs glow hotter than lava and refuse to melt.",
+   "Peel back the wheel hub, and you find stacked carbon-carbon discs clamping shut at 160 miles an hour.",
+   "Friction slams that 400-ton momentum straight into heat, spiking the stack past [fifteen hundred degrees Celsius|1,500°C].",
+   "Steel brakes would liquefy on the runway. Carbon doesn't.",
+   "While heat shakes metal atoms apart, carbon fibers lock tighter under extreme pressure.",
+   "Here's the twist: carbon-composite discs actually get stronger as they heat up.",
+   "In an aborted takeoff, those glowing stacks absorb over [one gigajoule|1 GJ] of kinetic energy in seconds.",
+   "Reverse thrust only slows the air — the carbon inside the wheels takes the brutal hit.",
+   "Next time a giant airliner touches down, it's white-hot carbon locking tight inside the hub."
+  ]
+ },
+ "e16": {
+  "slug": "self-destructing-saw",
+  "title": "This Saw Destroys Itself to Save a Finger",
+  "lines": [
+   "You picture this spinning table saw blade slicing the hot dog in half — until it stops cold without tearing the skin.",
+   "Cutting motor power fails, because at [four thousand R P M|4,000 RPM] the steel carries too much momentum to coast.",
+   "Instead, a tiny electrical signal runs through the blade, and conductive skin drains it on contact.",
+   "That voltage drop releases a heavy spring, firing an aluminum brake block straight into the teeth.",
+   "The blade's own momentum rams it deeper into the soft aluminum, locking the teeth in [five milliseconds|5 ms].",
+   "That violent collision wrecks the steel and yanks the entire assembly below the table.",
+   "The saw destroys its own blade so the hot dog never gets a scratch."
+  ]
+ },
+ "e17": {
+  "slug": "prince-rupert-drop",
+  "title": "This Glass Drop Shatters Bullets",
+  "lines": [
+   "You picture this tiny glass bead snapping under a lead bullet — until the bullet explodes on impact instead.",
+   "Yet pinch its hair-thin tail with two fingers, and the entire teardrop detonates into powder.",
+   "Molten glass drips straight into freezing water at over 1,000 degrees.",
+   "The outside freezes instantly, locking into a rigid, compressed shell.",
+   "Meanwhile, the red-hot core cools slowly and shrinks, pulling inward against that frozen armor.",
+   "Two opposite forces get trapped inside one piece: an outer shield squeezed tight, and a stretched core ready to snap.",
+   "When a bullet slams the thick head, that outer compression absorbs the shock and crushes the lead.",
+   "Nick the thin tail, and a crack races through the stretched core at over 1,400 meters per second.",
+   "The trapped energy rips the drop apart from the inside out, turning bulletproof glass into dust."
+  ]
+ },
+ "e18": {
+  "slug": "self-eating-skyscraper",
+  "title": "This 40-Story Skyscraper Eats Itself",
+  "lines": [
+   "You picture this [one hundred thirty-nine meter|139-meter] Tokyo hotel exploding in dynamite smoke — except its roof just sank one floor in dead silence.",
+   "No blast.",
+   "Zero falling rubble next to city traffic.",
+   "You slice through that sealed steel cap to see how [forty|40] stories vanish from the top down.",
+   "[Fifteen|15] hydraulic jacks hold the entire roof up like a giant umbrella.",
+   "Inside that dark box, you watch saws carve the top floor into concrete blocks.",
+   "Overhead cranes hook each heavy slab and drop it straight down an internal shaft.",
+   "Every descending ton spins the crane motors backward, turning falling weight into free electricity for the lights.",
+   "Trapped inside, dust never reaches the street.",
+   "But here's the twist: once you clear a floor, all [fifteen|15] jacks retract.",
+   "The entire roof cap sinks onto the next level down.",
+   "You repeat that silent drop [forty|40] times until the Grand Prince Hotel Akasaka is gone.",
+   "This tower eats [forty|40] stories without a single blast."
+  ]
+ },
+ "e19": {
+  "slug": "undersea-cable-volts",
+  "title": "Why Undersea Cables Carry 10,000 Volts",
+  "lines": [
+   "This sliced ocean cable beats satellites — you picture a weightless cloud until steel armor locks your internet underwater forever.",
+   "Inside sit hair-thin glass fibers carrying [ninety-five percent|95%] of global data as pulsing lasers.",
+   "But glass dims light every [fifty to eighty kilometers|50-80 km].",
+   "So shore stations pump [ten thousand volts|10,000V] of [D C|DC] power through a copper sleeve around the glass.",
+   "Steady [D C|DC] power surges through the cable into torpedo-shaped titanium repeaters.",
+   "Inside each titanium shell, powered amplifiers blast fading lasers back to full strength.",
+   "No return wire exists — seawater itself completes the circuit back to land.",
+   "Every tap rides this live ocean hose — would you trust satellites or [ten thousand volts|10,000V]?"
+  ]
+ },
+ "e20": {
+  "slug": "rocket-water-deluge",
+  "title": "Why Rockets Need a Flood Before Liftoff",
+  "lines": [
+   "This orbital rocket can't leave the pad without drowning—yet fire isn't what shatters it.",
+   "Before ignition, [three hundred thousand gallons|300,000 gal] of water erupt across the concrete.",
+   "Peel under the boosters and you see why: exhaust blasts at [two hundred decibels|200 dB].",
+   "On dry concrete, those shockwaves bounce straight back into the rocket hull.",
+   "That reflected roar hits hard enough to rip metal and crush satellites.",
+   "So those jets aren't fighting fire—they're building an acoustic shield.",
+   "As pressure arcs slam the water curtain, the liquid absorbs the sound.",
+   "Instead of tearing the hull apart, that energy flashes into white steam.",
+   "Watching that pad flood before liftoff, which is deadlier: the flame, or the echo?"
+  ]
+ },
+ "e21": {
+  "slug": "jet-thrust-reverser",
+  "title": "This Jet Engine Blasts Forward to Stop",
+  "lines": [
+   "This airliner's turbofan looks like it reverses on touchdown, except its fan physically can't spin backward.",
+   "Instead, at [one hundred sixty miles per hour|160 mph], an outer metal sleeve slides open.",
+   "Inside, hydraulic blocker doors slam shut across the bypass duct.",
+   "That traps the cold fan air—[eighty percent|80%] of your thrust—with nowhere to escape.",
+   "Pressurized air hits angled cascade vanes, deflecting [forty-five degrees|45°] toward the cockpit.",
+   "Your core still pushes ahead, yet that redirected blast brakes a [four hundred ton|400-ton] jet.",
+   "Runway spray blasts forward as that wall of air scrubs off speed.",
+   "On a wet runway, would you trust red-hot wheel brakes or redirected air to stop this turbofan?"
+  ]
+ },
+ "e22": {
+  "slug": "buried-stadium-grass",
+  "title": "This Stadium Buries Its Own Grass Alive",
+  "lines": [
+   "Someone built a [ten-thousand-ton|10,000-ton] football pitch, except covering it rots the turf in days.",
+   "Lock concert flooring over your grass, and trapped heat suffocates the roots.",
+   "Resodding every event wrecks root stability and costs hundreds of thousands.",
+   "So hydraulic rails slice the field into six [fifteen-hundred-ton|1,500-ton] trays.",
+   "They stack inside a [thirty-meter|30-meter] vault like a six-story greenhouse.",
+   "Purple [L E D|LED] rigs blast artificial sunlight across the buried grass.",
+   "Misting nozzles water the soil while forced air keeps roots breathing.",
+   "Above the slab, rock concerts and [N F L|NFL] games run on concrete.",
+   "Then hydraulic lifts raise the pitch whole—prefer buried grass or fake turf?"
+  ]
+ },
+ "e23": {
+  "slug": "airliner-tail-engine",
+  "title": "This Airliner Hides a 3rd Jet in Its Tail",
+  "lines": [
+   "This [two-hundred-ton|200-ton] airliner packs twin wing engines, yet neither one can start itself.",
+   "A [twenty-eight-volt|28V] battery drains flat before spinning fan blades that heavy.",
+   "Instead, peel back the tail cone to expose a hidden third jet.",
+   "This [A P U|APU] is a miniature turbine that starts on battery power.",
+   "It burns fuel, blasting [forty P S I|40 PSI] air forward through fuselage pipes.",
+   "That gale slams into air starters bolted onto each silent wing engine.",
+   "It spins their cores to [twenty-five percent|25%] speed so fuel can finally ignite.",
+   "If both main engines fail mid-air, that tail jet becomes your last power lifeline.",
+   "At that tail exhaust, would you trust compressed air or giant batteries?"
+  ]
+ },
+ "e24": {
+  "slug": "maglev-rubber-tires",
+  "title": "Why Maglev Trains Need Tires to Float",
+  "lines": [
+   "This bullet train outruns highway cars, yet it crashes without chunky airplane wheels.",
+   "Static opposing magnets flip sideways into the rail within milliseconds.",
+   "Inside this hull, liquid helium chills superconducting coils to [minus two sixty-nine Celsius|-269°C].",
+   "They sweep past figure-eight copper loops built into the guideway walls.",
+   "Stopped, they generate zero lift, so you roll on tires to [one fifty K P H|150 km/h].",
+   "At speed, opposing eddy currents turn wall loops into magnetic spring cushions.",
+   "[Four hundred tons|400 tons] lift off, wheels retract, and you hit [six hundred K P H|600 km/h].",
+   "Brake below [one fifty|150] and those wheels drop again—would you trust floating magnets or steel rails?"
+  ]
+ },
+ "e25": {
+  "slug": "exploding-rocket-bolts",
+  "title": "This Rocket Blows Its Own Bolts to Fly",
+  "lines": [
+   "These steel studs pin [two thousand tons|2,000 TONS] of shuttle, yet twin blasts shatter them.",
+   "Push inside the skirt onto a [three-point-five-inch|3.5-INCH] stud under tension.",
+   "Your main engines fire seconds before the side boosters ignite.",
+   "Unbolted, off-center thrust would slam the stack onto the pad.",
+   "Pinned down, the rocket flexes forward, then snaps back vertical.",
+   "Right at rebound, twin charges detonate inside each frangible nut.",
+   "Steel collars split in milliseconds, freeing the stack.",
+   "Pick your lock: explosive-split studs, or mechanical clamps that jam."
+  ]
+ },
+ "e26": {
+  "slug": "f14-compressor-stall",
+  "title": "This Jet Engine Fires Backward Mid-Air",
+  "lines": [
+   "Both [F fourteen|F-14] turbines look harmless, yet one blasts fire forward in milliseconds.",
+   "Fire a missile, and [two thousand degree|2,000°C] exhaust chokes your intake.",
+   "Spinning blades normally squeeze cool air backward into the burner.",
+   "Hot gas starves those blades, stalling them like tiny wings.",
+   "With pressure gone, [fifteen hundred degree|1,500°C] combustion violently reverses direction.",
+   "Orange shockwaves blast out the nose, killing thrust mid-air.",
+   "Your surviving engine whips the jet toward a flat spin.",
+   "Would you cut your last engine, or eject before both fail?"
+  ]
+ },
+ "e27": {
+  "slug": "gelsight-robot-finger",
+  "title": "This Robot Finger Sees With Touch",
+  "lines": [
+   "Both robot hands look identical, yet one million-dollar claw crushes this raw egg.",
+   "Rigid steel linkages squeeze blind, missing microscopic slip on contact.",
+   "Inside this fingertip, steel becomes a glowing silicone gel pad.",
+   "Red, green, and blue [L E Ds|LEDs] flood the metallic-coated elastomer.",
+   "An embedded micro-camera reads deforming ripples, mapping [three-D|3D] touch in milliseconds.",
+   "Color shifts expose shear waves before motors over-grip.",
+   "Pressure eases instantly, holding the raw shell intact.",
+   "Would you trust camera-gel skin or force-sensing steel on delicate tasks?"
+  ]
+ },
+ "e28": {
+  "slug": "deep-earth-drill",
+  "title": "Why Earth Crushes Deepest Drills",
+  "lines": [
+   "This tungsten bit chews granite [twelve kilometers|12 km] down — until [three fifty Celsius|350°C] softens steel.",
+   "A surface rig drives the shaft through glowing heat waves.",
+   "Harder rock isn't what snaps the drill.",
+   "Heat strips the pipe's temper, twisting steel like taffy.",
+   "Under [three hundred megapascals|300 MPa], plastic rock flows inward and crushes the hole shut.",
+   "Now a gyrotron fires millimeter waves down the borehole.",
+   "Zero contact — [two thousand Celsius|2,000°C] beams vaporize granite into rising ash.",
+   "Better steel or contactless beams — which beats this melting bit?"
+  ]
+ },
+ "e29": {
+  "slug": "rocket-fuel-cooling",
+  "title": "This Rocket Cools Fire With Fuel",
+  "lines": [
+   "This bell holds [thirty-three hundred degree|3,300°C] exhaust with no radiators—one clog melts it.",
+   "Slice the glowing metal to expose hundreds of hair-thin, 3D-printed channels.",
+   "Exhaust burns at double the alloy's melting point, attacking the thin wall.",
+   "Freezing [minus two fifty-three degree|-253°C] fuel races upward through those blue veins.",
+   "The nozzle becomes a heat exchanger, boiling fuel to keep metal solid.",
+   "Superheated fuel then shoots into the chamber to ignite and thrust.",
+   "Pick a side: fragile fuel channels or heavy radiators—without them, this bell melts."
+  ]
+ },
+ "e30": {
+  "slug": "shuttle-silica-tile",
+  "title": "This 1,200°C Space Brick Won't Burn Hands",
+  "lines": [
+   "This Shuttle tile packs no metal, only air—yet bare fingers pinch it glowing.",
+   "Dive through [twelve sixty degree|1,260°C] plasma into the orbiter's black belly.",
+   "Silica fibers weave around [ninety-four percent|94%] empty air pockets.",
+   "Heat waves slam the skin, hunting along thin glass strands.",
+   "Trapped air chokes conduction; sparse fiber joints stall heat dead.",
+   "The outer [half-millimeter|0.5mm] glass skin radiates heat back into space before it soaks.",
+   "Your fingers and aluminum hull stay cool.",
+   "Trust fragile air tiles or heavy metal shields on re-entry?"
+  ]
+ },
+ "e98": {
+  "slug": "english-male-test",
+  "title": "Why Phones Cost More",
+  "lines": [
+   "Both cables fit your phone — one costs $70. Why?",
+   "Here is the twist: your battery is blind at 63%."
+  ]
+ },
+ "e99": {
+  "slug": "femur-lengthening-rod",
+  "title": "This Magnetic Rod Tricks Broken Bones",
+  "lines": [
+   "Surgeons saw your femur in half, yet a spinning screw grows it [three inches|3 in].",
+   "They lock a titanium telescopic rod inside your marrow cavity.",
+   "An external magnet spins an internal gear through your skin.",
+   "Each day, tiny clicks pry the snapped ends apart by [one millimeter|1 mm].",
+   "You never stretch old bone—you hijack a fracture-healing panic.",
+   "Osteoblasts pour soft liquid bone into the widening void daily.",
+   "Over [eighty days|80 days], muscles and nerves stretch without tearing.",
+   "Would you saw healthy bone for height, or stay natural?"
+  ]
+ },
+ "e100": {
+  "slug": "femur-vs-steel",
+  "title": "Why Your Femur Outlasts Solid Steel",
+  "lines": [
+   "Your femur survives [four thousand newtons|4,000 N] of press crush, yet one twist snaps it.",
+   "Slice its outer wall—inside sits a hollow marrow tube.",
+   "Honeycomb trabeculae catch descending force and scatter it outward.",
+   "Flexible collagen ropes weave through brittle calcium-phosphate crystals.",
+   "Pound for pound, that lattice resists [one hundred seventy megapascals|170 MPa] straight down.",
+   "Twist the shaft, and shear tolerance drops to [fifty megapascals|50 MPa].",
+   "Locked crystals funnel torque into one zipping spiral crack.",
+   "Choose your champion under the press: hollow bone or steel."
+  ]
+ },
+ "e101": {
+  "slug": "spine-pain-jammer",
+  "title": "Why Surgeons Jam Your Spine With Static",
+  "lines": [
+   "A platinum-alloy wire hugs your spinal cord, blasting [ten thousand|10,000] pulses against pain.",
+   "Jagged red pain bolts crawl up leg nerves at [two meters|2 m] per second.",
+   "Inside your [four-millimeter|4 mm] epidural space, glowing paddles flood the dorsal column.",
+   "Fast fibers carry blue static upward at [fifty meters|50 m] per second.",
+   "The implant never heals tissue or numbs a single nerve chemically.",
+   "Its static clogs the spinal gate, drowning pain before your brain hears it.",
+   "Would you wire [ten thousand|10,000] hertz into your spine, or take painkillers?"
+  ]
+ }
 }
