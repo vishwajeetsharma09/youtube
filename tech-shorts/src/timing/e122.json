@@ -1,0 +1,584 @@
+{
+  "episode": "e122",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 39.215,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your killer cells shred germs, yet one wall shields your eyes.",
+      "spoken": "Your killer cells shred germs, yet one wall shields your eyes.",
+      "s": 0,
+      "e": 4.45,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.356
+        },
+        {
+          "word": "killer",
+          "spoken": "killer",
+          "s": 0.356,
+          "e": 0.89
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 0.89,
+          "e": 1.335
+        },
+        {
+          "word": "shred",
+          "spoken": "shred",
+          "s": 1.335,
+          "e": 1.78
+        },
+        {
+          "word": "germs,",
+          "spoken": "germs,",
+          "s": 1.78,
+          "e": 2.225
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.225,
+          "e": 2.492
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 2.492,
+          "e": 2.759
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 2.759,
+          "e": 3.115
+        },
+        {
+          "word": "shields",
+          "spoken": "shields",
+          "s": 3.115,
+          "e": 3.738
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.738,
+          "e": 4.094
+        },
+        {
+          "word": "eyes.",
+          "spoken": "eyes.",
+          "s": 4.094,
+          "e": 4.45
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "White cells race through red vessels and slam that shimmering barrier.",
+      "spoken": "White cells race through red vessels and slam that shimmering barrier.",
+      "s": 4.495,
+      "e": 9.12,
+      "words": [
+        {
+          "word": "White",
+          "spoken": "White",
+          "s": 4.495,
+          "e": 4.887
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 4.887,
+          "e": 5.279
+        },
+        {
+          "word": "race",
+          "spoken": "race",
+          "s": 5.279,
+          "e": 5.592
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 5.592,
+          "e": 6.141
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 6.141,
+          "e": 6.376
+        },
+        {
+          "word": "vessels",
+          "spoken": "vessels",
+          "s": 6.376,
+          "e": 6.925
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 6.925,
+          "e": 7.16
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 7.16,
+          "e": 7.474
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 7.474,
+          "e": 7.787
+        },
+        {
+          "word": "shimmering",
+          "spoken": "shimmering",
+          "s": 7.787,
+          "e": 8.571
+        },
+        {
+          "word": "barrier.",
+          "spoken": "barrier.",
+          "s": 8.571,
+          "e": 9.12
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Slicing the [twenty four millimeter|24mm] eye reveals a blind zone blocking [T cells|T-cells].",
+      "spoken": "Slicing the twenty four millimeter eye reveals a blind zone blocking T cells.",
+      "s": 9.165,
+      "e": 15.09,
+      "words": [
+        {
+          "word": "Slicing",
+          "spoken": "Slicing",
+          "s": 9.165,
+          "e": 9.784
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 9.784,
+          "e": 10.049
+        },
+        {
+          "word": "24mm",
+          "spoken": "twenty four millimeter",
+          "s": 10.049,
+          "e": 11.818
+        },
+        {
+          "word": "eye",
+          "spoken": "eye",
+          "s": 11.818,
+          "e": 12.083
+        },
+        {
+          "word": "reveals",
+          "spoken": "reveals",
+          "s": 12.083,
+          "e": 12.702
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 12.702,
+          "e": 12.879
+        },
+        {
+          "word": "blind",
+          "spoken": "blind",
+          "s": 12.879,
+          "e": 13.321
+        },
+        {
+          "word": "zone",
+          "spoken": "zone",
+          "s": 13.321,
+          "e": 13.675
+        },
+        {
+          "word": "blocking",
+          "spoken": "blocking",
+          "s": 13.675,
+          "e": 14.383
+        },
+        {
+          "word": "T-cells",
+          "spoken": "T cells",
+          "s": 14.383,
+          "e": 14.913
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 14.913,
+          "e": 15.09
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Normal swelling inside this sealed sphere scars your retina blind.",
+      "spoken": "Normal swelling inside this sealed sphere scars your retina blind.",
+      "s": 15.135,
+      "e": 20.11,
+      "words": [
+        {
+          "word": "Normal",
+          "spoken": "Normal",
+          "s": 15.135,
+          "e": 15.668
+        },
+        {
+          "word": "swelling",
+          "spoken": "swelling",
+          "s": 15.668,
+          "e": 16.379
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 16.379,
+          "e": 16.912
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 16.912,
+          "e": 17.267
+        },
+        {
+          "word": "sealed",
+          "spoken": "sealed",
+          "s": 17.267,
+          "e": 17.8
+        },
+        {
+          "word": "sphere",
+          "spoken": "sphere",
+          "s": 17.8,
+          "e": 18.333
+        },
+        {
+          "word": "scars",
+          "spoken": "scars",
+          "s": 18.333,
+          "e": 18.777
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 18.777,
+          "e": 19.133
+        },
+        {
+          "word": "retina",
+          "spoken": "retina",
+          "s": 19.133,
+          "e": 19.666
+        },
+        {
+          "word": "blind.",
+          "spoken": "blind.",
+          "s": 19.666,
+          "e": 20.11
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "One microscopic tear breaches the shield, flooding white cells inside.",
+      "spoken": "One microscopic tear breaches the shield, flooding white cells inside.",
+      "s": 20.155,
+      "e": 25.33,
+      "words": [
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 20.155,
+          "e": 20.418
+        },
+        {
+          "word": "microscopic",
+          "spoken": "microscopic",
+          "s": 20.418,
+          "e": 21.383
+        },
+        {
+          "word": "tear",
+          "spoken": "tear",
+          "s": 21.383,
+          "e": 21.734
+        },
+        {
+          "word": "breaches",
+          "spoken": "breaches",
+          "s": 21.734,
+          "e": 22.436
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 22.436,
+          "e": 22.699
+        },
+        {
+          "word": "shield,",
+          "spoken": "shield,",
+          "s": 22.699,
+          "e": 23.225
+        },
+        {
+          "word": "flooding",
+          "spoken": "flooding",
+          "s": 23.225,
+          "e": 23.927
+        },
+        {
+          "word": "white",
+          "spoken": "white",
+          "s": 23.927,
+          "e": 24.365
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 24.365,
+          "e": 24.804
+        },
+        {
+          "word": "inside.",
+          "spoken": "inside.",
+          "s": 24.804,
+          "e": 25.33
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "They scan unfamiliar eye proteins, mistaking your tissue for parasites.",
+      "spoken": "They scan unfamiliar eye proteins, mistaking your tissue for parasites.",
+      "s": 25.375,
+      "e": 30.75,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 25.375,
+          "e": 25.733
+        },
+        {
+          "word": "scan",
+          "spoken": "scan",
+          "s": 25.733,
+          "e": 26.092
+        },
+        {
+          "word": "unfamiliar",
+          "spoken": "unfamiliar",
+          "s": 26.092,
+          "e": 26.988
+        },
+        {
+          "word": "eye",
+          "spoken": "eye",
+          "s": 26.988,
+          "e": 27.256
+        },
+        {
+          "word": "proteins,",
+          "spoken": "proteins,",
+          "s": 27.256,
+          "e": 27.973
+        },
+        {
+          "word": "mistaking",
+          "spoken": "mistaking",
+          "s": 27.973,
+          "e": 28.779
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 28.779,
+          "e": 29.137
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 29.137,
+          "e": 29.675
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 29.675,
+          "e": 29.944
+        },
+        {
+          "word": "parasites.",
+          "spoken": "parasites.",
+          "s": 29.944,
+          "e": 30.75
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Marching across your skull, they attack your healthy eye too.",
+      "spoken": "Marching across your skull, they attack your healthy eye too.",
+      "s": 30.795,
+      "e": 34.845,
+      "words": [
+        {
+          "word": "Marching",
+          "spoken": "Marching",
+          "s": 30.795,
+          "e": 31.443
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 31.443,
+          "e": 31.929
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 31.929,
+          "e": 32.253
+        },
+        {
+          "word": "skull,",
+          "spoken": "skull,",
+          "s": 32.253,
+          "e": 32.658
+        },
+        {
+          "word": "they",
+          "spoken": "they",
+          "s": 32.658,
+          "e": 32.982
+        },
+        {
+          "word": "attack",
+          "spoken": "attack",
+          "s": 32.982,
+          "e": 33.468
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 33.468,
+          "e": 33.792
+        },
+        {
+          "word": "healthy",
+          "spoken": "healthy",
+          "s": 33.792,
+          "e": 34.359
+        },
+        {
+          "word": "eye",
+          "spoken": "eye",
+          "s": 34.359,
+          "e": 34.602
+        },
+        {
+          "word": "too.",
+          "spoken": "too.",
+          "s": 34.602,
+          "e": 34.845
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you trust a shield one scratch turns against both eyes?",
+      "spoken": "Would you trust a shield one scratch turns against both eyes?",
+      "s": 34.89,
+      "e": 39.215,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 34.89,
+          "e": 35.314
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.314,
+          "e": 35.568
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 35.568,
+          "e": 35.992
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 35.992,
+          "e": 36.162
+        },
+        {
+          "word": "shield",
+          "spoken": "shield",
+          "s": 36.162,
+          "e": 36.671
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 36.671,
+          "e": 36.925
+        },
+        {
+          "word": "scratch",
+          "spoken": "scratch",
+          "s": 36.925,
+          "e": 37.519
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 37.519,
+          "e": 37.943
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 37.943,
+          "e": 38.537
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 38.537,
+          "e": 38.876
+        },
+        {
+          "word": "eyes?",
+          "spoken": "eyes?",
+          "s": 38.876,
+          "e": 39.215
+        }
+      ]
+    }
+  ]
+}

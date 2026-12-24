@@ -1,0 +1,557 @@
+{
+  "episode": "e107",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 40.045,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Surgeons fire [two thousand|2,000] shockwaves into your back, yet your organs never tear.",
+      "spoken": "Surgeons fire two thousand shockwaves into your back, yet your organs never tear.",
+      "s": 0,
+      "e": 5.675,
+      "words": [
+        {
+          "word": "Surgeons",
+          "spoken": "Surgeons",
+          "s": 0,
+          "e": 0.678
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 0.678,
+          "e": 1.016
+        },
+        {
+          "word": "2,000",
+          "spoken": "two thousand",
+          "s": 1.016,
+          "e": 1.948
+        },
+        {
+          "word": "shockwaves",
+          "spoken": "shockwaves",
+          "s": 1.948,
+          "e": 2.795
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 2.795,
+          "e": 3.134
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.134,
+          "e": 3.473
+        },
+        {
+          "word": "back,",
+          "spoken": "back,",
+          "s": 3.473,
+          "e": 3.812
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 3.812,
+          "e": 4.066
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 4.066,
+          "e": 4.404
+        },
+        {
+          "word": "organs",
+          "spoken": "organs",
+          "s": 4.404,
+          "e": 4.913
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 4.913,
+          "e": 5.336
+        },
+        {
+          "word": "tear.",
+          "spoken": "tear.",
+          "s": 5.336,
+          "e": 5.675
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Inside your swollen kidney, a jagged [six-millimeter|6mm] calcium crystal blocks the tube.",
+      "spoken": "Inside your swollen kidney, a jagged six-millimeter calcium crystal blocks the tube.",
+      "s": 5.72,
+      "e": 11.845,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 5.72,
+          "e": 6.238
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.238,
+          "e": 6.583
+        },
+        {
+          "word": "swollen",
+          "spoken": "swollen",
+          "s": 6.583,
+          "e": 7.187
+        },
+        {
+          "word": "kidney,",
+          "spoken": "kidney,",
+          "s": 7.187,
+          "e": 7.704
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.704,
+          "e": 7.877
+        },
+        {
+          "word": "jagged",
+          "spoken": "jagged",
+          "s": 7.877,
+          "e": 8.394
+        },
+        {
+          "word": "6mm",
+          "spoken": "six-millimeter",
+          "s": 8.394,
+          "e": 9.516
+        },
+        {
+          "word": "calcium",
+          "spoken": "calcium",
+          "s": 9.516,
+          "e": 10.12
+        },
+        {
+          "word": "crystal",
+          "spoken": "crystal",
+          "s": 10.12,
+          "e": 10.724
+        },
+        {
+          "word": "blocks",
+          "spoken": "blocks",
+          "s": 10.724,
+          "e": 11.241
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.241,
+          "e": 11.5
+        },
+        {
+          "word": "tube.",
+          "spoken": "tube.",
+          "s": 11.5,
+          "e": 11.845
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "A water-filled dome on your skin aims focused acoustic arcs straight inward.",
+      "spoken": "A water-filled dome on your skin aims focused acoustic arcs straight inward.",
+      "s": 11.89,
+      "e": 16.965,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 11.89,
+          "e": 12.049
+        },
+        {
+          "word": "water-filled",
+          "spoken": "water-filled",
+          "s": 12.049,
+          "e": 12.921
+        },
+        {
+          "word": "dome",
+          "spoken": "dome",
+          "s": 12.921,
+          "e": 13.238
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 13.238,
+          "e": 13.397
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.397,
+          "e": 13.714
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 13.714,
+          "e": 14.031
+        },
+        {
+          "word": "aims",
+          "spoken": "aims",
+          "s": 14.031,
+          "e": 14.348
+        },
+        {
+          "word": "focused",
+          "spoken": "focused",
+          "s": 14.348,
+          "e": 14.903
+        },
+        {
+          "word": "acoustic",
+          "spoken": "acoustic",
+          "s": 14.903,
+          "e": 15.538
+        },
+        {
+          "word": "arcs",
+          "spoken": "arcs",
+          "s": 15.538,
+          "e": 15.855
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 15.855,
+          "e": 16.489
+        },
+        {
+          "word": "inward.",
+          "spoken": "inward.",
+          "s": 16.489,
+          "e": 16.965
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Soft tissue matches water's density, so those waves glide through unharmed.",
+      "spoken": "Soft tissue matches water's density, so those waves glide through unharmed.",
+      "s": 17.01,
+      "e": 22.435,
+      "words": [
+        {
+          "word": "Soft",
+          "spoken": "Soft",
+          "s": 17.01,
+          "e": 17.36
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 17.36,
+          "e": 17.885
+        },
+        {
+          "word": "matches",
+          "spoken": "matches",
+          "s": 17.885,
+          "e": 18.498
+        },
+        {
+          "word": "water's",
+          "spoken": "water's",
+          "s": 18.498,
+          "e": 19.023
+        },
+        {
+          "word": "density,",
+          "spoken": "density,",
+          "s": 19.023,
+          "e": 19.635
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 19.635,
+          "e": 19.81
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 19.81,
+          "e": 20.248
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 20.248,
+          "e": 20.685
+        },
+        {
+          "word": "glide",
+          "spoken": "glide",
+          "s": 20.685,
+          "e": 21.123
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 21.123,
+          "e": 21.735
+        },
+        {
+          "word": "unharmed.",
+          "spoken": "unharmed.",
+          "s": 21.735,
+          "e": 22.435
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Hitting rigid calcium, the mismatch spawns microscopic cavitation bubbles across the stone.",
+      "spoken": "Hitting rigid calcium, the mismatch spawns microscopic cavitation bubbles across the stone.",
+      "s": 22.48,
+      "e": 29.13,
+      "words": [
+        {
+          "word": "Hitting",
+          "spoken": "Hitting",
+          "s": 22.48,
+          "e": 23.077
+        },
+        {
+          "word": "rigid",
+          "spoken": "rigid",
+          "s": 23.077,
+          "e": 23.503
+        },
+        {
+          "word": "calcium,",
+          "spoken": "calcium,",
+          "s": 23.503,
+          "e": 24.1
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.1,
+          "e": 24.356
+        },
+        {
+          "word": "mismatch",
+          "spoken": "mismatch",
+          "s": 24.356,
+          "e": 25.038
+        },
+        {
+          "word": "spawns",
+          "spoken": "spawns",
+          "s": 25.038,
+          "e": 25.549
+        },
+        {
+          "word": "microscopic",
+          "spoken": "microscopic",
+          "s": 25.549,
+          "e": 26.487
+        },
+        {
+          "word": "cavitation",
+          "spoken": "cavitation",
+          "s": 26.487,
+          "e": 27.34
+        },
+        {
+          "word": "bubbles",
+          "spoken": "bubbles",
+          "s": 27.34,
+          "e": 27.936
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 27.936,
+          "e": 28.448
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 28.448,
+          "e": 28.704
+        },
+        {
+          "word": "stone.",
+          "spoken": "stone.",
+          "s": 28.704,
+          "e": 29.13
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Each bubble violently implodes, pulverizing that crystal into passable sand.",
+      "spoken": "Each bubble violently implodes, pulverizing that crystal into passable sand.",
+      "s": 29.175,
+      "e": 34.825,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 29.175,
+          "e": 29.523
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 29.523,
+          "e": 30.044
+        },
+        {
+          "word": "violently",
+          "spoken": "violently",
+          "s": 30.044,
+          "e": 30.827
+        },
+        {
+          "word": "implodes,",
+          "spoken": "implodes,",
+          "s": 30.827,
+          "e": 31.522
+        },
+        {
+          "word": "pulverizing",
+          "spoken": "pulverizing",
+          "s": 31.522,
+          "e": 32.478
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 32.478,
+          "e": 32.826
+        },
+        {
+          "word": "crystal",
+          "spoken": "crystal",
+          "s": 32.826,
+          "e": 33.434
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 33.434,
+          "e": 33.782
+        },
+        {
+          "word": "passable",
+          "spoken": "passable",
+          "s": 33.782,
+          "e": 34.477
+        },
+        {
+          "word": "sand.",
+          "spoken": "sand.",
+          "s": 34.477,
+          "e": 34.825
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Would you trust shockwaves to shatter stones inside you, or demand surgery?",
+      "spoken": "Would you trust shockwaves to shatter stones inside you, or demand surgery?",
+      "s": 34.87,
+      "e": 40.045,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 34.87,
+          "e": 35.287
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.287,
+          "e": 35.538
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 35.538,
+          "e": 35.955
+        },
+        {
+          "word": "shockwaves",
+          "spoken": "shockwaves",
+          "s": 35.955,
+          "e": 36.79
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 36.79,
+          "e": 36.957
+        },
+        {
+          "word": "shatter",
+          "spoken": "shatter",
+          "s": 36.957,
+          "e": 37.541
+        },
+        {
+          "word": "stones",
+          "spoken": "stones",
+          "s": 37.541,
+          "e": 38.042
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 38.042,
+          "e": 38.543
+        },
+        {
+          "word": "you,",
+          "spoken": "you,",
+          "s": 38.543,
+          "e": 38.793
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 38.793,
+          "e": 38.96
+        },
+        {
+          "word": "demand",
+          "spoken": "demand",
+          "s": 38.96,
+          "e": 39.461
+        },
+        {
+          "word": "surgery?",
+          "spoken": "surgery?",
+          "s": 39.461,
+          "e": 40.045
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "episode": "e128",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.335,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Pulling your finger snaps a gas cavity open without touching bone.",
+      "spoken": "Pulling your finger snaps a gas cavity open without touching bone.",
+      "s": 0,
+      "e": 4.8,
+      "words": [
+        {
+          "word": "Pulling",
+          "spoken": "Pulling",
+          "s": 0,
+          "e": 0.6
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.6,
+          "e": 0.943
+        },
+        {
+          "word": "finger",
+          "spoken": "finger",
+          "s": 0.943,
+          "e": 1.457
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 1.457,
+          "e": 1.886
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.886,
+          "e": 2.057
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 2.057,
+          "e": 2.314
+        },
+        {
+          "word": "cavity",
+          "spoken": "cavity",
+          "s": 2.314,
+          "e": 2.829
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 2.829,
+          "e": 3.171
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 3.171,
+          "e": 3.771
+        },
+        {
+          "word": "touching",
+          "spoken": "touching",
+          "s": 3.771,
+          "e": 4.457
+        },
+        {
+          "word": "bone.",
+          "spoken": "bone.",
+          "s": 4.457,
+          "e": 4.8
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Tension stretches the sealed capsule, pulling glowing blue fluid apart.",
+      "spoken": "Tension stretches the sealed capsule, pulling glowing blue fluid apart.",
+      "s": 4.845,
+      "e": 9.77,
+      "words": [
+        {
+          "word": "Tension",
+          "spoken": "Tension",
+          "s": 4.845,
+          "e": 5.42
+        },
+        {
+          "word": "stretches",
+          "spoken": "stretches",
+          "s": 5.42,
+          "e": 6.158
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 6.158,
+          "e": 6.405
+        },
+        {
+          "word": "sealed",
+          "spoken": "sealed",
+          "s": 6.405,
+          "e": 6.897
+        },
+        {
+          "word": "capsule,",
+          "spoken": "capsule,",
+          "s": 6.897,
+          "e": 7.472
+        },
+        {
+          "word": "pulling",
+          "spoken": "pulling",
+          "s": 7.472,
+          "e": 8.046
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 8.046,
+          "e": 8.621
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 8.621,
+          "e": 8.949
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 8.949,
+          "e": 9.36
+        },
+        {
+          "word": "apart.",
+          "spoken": "apart.",
+          "s": 9.36,
+          "e": 9.77
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside that sac, pressure plunges in a split second.",
+      "spoken": "Inside that sac, pressure plunges in a split second.",
+      "s": 9.815,
+      "e": 13.79,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 9.815,
+          "e": 10.37
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 10.37,
+          "e": 10.739
+        },
+        {
+          "word": "sac,",
+          "spoken": "sac,",
+          "s": 10.739,
+          "e": 11.017
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 11.017,
+          "e": 11.756
+        },
+        {
+          "word": "plunges",
+          "spoken": "plunges",
+          "s": 11.756,
+          "e": 12.403
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 12.403,
+          "e": 12.588
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 12.588,
+          "e": 12.773
+        },
+        {
+          "word": "split",
+          "spoken": "split",
+          "s": 12.773,
+          "e": 13.235
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 13.235,
+          "e": 13.79
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "That vacuum rips dissolved nitrogen gas straight out of the liquid.",
+      "spoken": "That vacuum rips dissolved nitrogen gas straight out of the liquid.",
+      "s": 13.835,
+      "e": 18.485,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 13.835,
+          "e": 14.167
+        },
+        {
+          "word": "vacuum",
+          "spoken": "vacuum",
+          "s": 14.167,
+          "e": 14.665
+        },
+        {
+          "word": "rips",
+          "spoken": "rips",
+          "s": 14.665,
+          "e": 14.998
+        },
+        {
+          "word": "dissolved",
+          "spoken": "dissolved",
+          "s": 14.998,
+          "e": 15.745
+        },
+        {
+          "word": "nitrogen",
+          "spoken": "nitrogen",
+          "s": 15.745,
+          "e": 16.409
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 16.409,
+          "e": 16.658
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 16.658,
+          "e": 17.322
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 17.322,
+          "e": 17.572
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 17.572,
+          "e": 17.738
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 17.738,
+          "e": 17.987
+        },
+        {
+          "word": "liquid.",
+          "spoken": "liquid.",
+          "s": 17.987,
+          "e": 18.485
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your bones never grind; the pop is that bubble snapping open.",
+      "spoken": "Your bones never grind; the pop is that bubble snapping open.",
+      "s": 18.53,
+      "e": 23.28,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 18.53,
+          "e": 18.918
+        },
+        {
+          "word": "bones",
+          "spoken": "bones",
+          "s": 18.918,
+          "e": 19.402
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 19.402,
+          "e": 19.887
+        },
+        {
+          "word": "grind;",
+          "spoken": "grind;",
+          "s": 19.887,
+          "e": 20.372
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 20.372,
+          "e": 20.663
+        },
+        {
+          "word": "pop",
+          "spoken": "pop",
+          "s": 20.663,
+          "e": 20.953
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 20.953,
+          "e": 21.147
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 21.147,
+          "e": 21.535
+        },
+        {
+          "word": "bubble",
+          "spoken": "bubble",
+          "s": 21.535,
+          "e": 22.117
+        },
+        {
+          "word": "snapping",
+          "spoken": "snapping",
+          "s": 22.117,
+          "e": 22.892
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 22.892,
+          "e": 23.28
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "For [twenty minutes|20 min], you cannot crack that same joint twice.",
+      "spoken": "For twenty minutes, you cannot crack that same joint twice.",
+      "s": 23.325,
+      "e": 27.45,
+      "words": [
+        {
+          "word": "For",
+          "spoken": "For",
+          "s": 23.325,
+          "e": 23.572
+        },
+        {
+          "word": "20 min",
+          "spoken": "twenty minutes",
+          "s": 23.572,
+          "e": 24.645
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 24.645,
+          "e": 24.81
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 24.81,
+          "e": 25.057
+        },
+        {
+          "word": "cannot",
+          "spoken": "cannot",
+          "s": 25.057,
+          "e": 25.552
+        },
+        {
+          "word": "crack",
+          "spoken": "crack",
+          "s": 25.552,
+          "e": 25.965
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 25.965,
+          "e": 26.295
+        },
+        {
+          "word": "same",
+          "spoken": "same",
+          "s": 26.295,
+          "e": 26.625
+        },
+        {
+          "word": "joint",
+          "spoken": "joint",
+          "s": 26.625,
+          "e": 27.037
+        },
+        {
+          "word": "twice.",
+          "spoken": "twice.",
+          "s": 27.037,
+          "e": 27.45
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "The gas slowly dissolves back into liquid until the capsule resets.",
+      "spoken": "The gas slowly dissolves back into liquid until the capsule resets.",
+      "s": 27.495,
+      "e": 32.345,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 27.495,
+          "e": 27.755
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 27.755,
+          "e": 28.015
+        },
+        {
+          "word": "slowly",
+          "spoken": "slowly",
+          "s": 28.015,
+          "e": 28.534
+        },
+        {
+          "word": "dissolves",
+          "spoken": "dissolves",
+          "s": 28.534,
+          "e": 29.314
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 29.314,
+          "e": 29.66
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 29.66,
+          "e": 30.007
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 30.007,
+          "e": 30.526
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 30.526,
+          "e": 30.959
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.959,
+          "e": 31.219
+        },
+        {
+          "word": "capsule",
+          "spoken": "capsule",
+          "s": 31.219,
+          "e": 31.825
+        },
+        {
+          "word": "resets.",
+          "spoken": "resets.",
+          "s": 31.825,
+          "e": 32.345
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So will you keep pulling your fingers, or stop cracking them?",
+      "spoken": "So will you keep pulling your fingers, or stop cracking them?",
+      "s": 32.435,
+      "e": 36.335,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 32.435,
+          "e": 32.594
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 32.594,
+          "e": 32.913
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.913,
+          "e": 33.151
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 33.151,
+          "e": 33.47
+        },
+        {
+          "word": "pulling",
+          "spoken": "pulling",
+          "s": 33.47,
+          "e": 34.027
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.027,
+          "e": 34.345
+        },
+        {
+          "word": "fingers,",
+          "spoken": "fingers,",
+          "s": 34.345,
+          "e": 34.902
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.902,
+          "e": 35.062
+        },
+        {
+          "word": "stop",
+          "spoken": "stop",
+          "s": 35.062,
+          "e": 35.38
+        },
+        {
+          "word": "cracking",
+          "spoken": "cracking",
+          "s": 35.38,
+          "e": 36.017
+        },
+        {
+          "word": "them?",
+          "spoken": "them?",
+          "s": 36.017,
+          "e": 36.335
+        }
+      ]
+    }
+  ]
+}

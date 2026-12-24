@@ -5,7 +5,7 @@ import { bundle } from "@remotion/bundler";
 import { openBrowser, selectComposition, renderStill } from "@remotion/renderer";
 import sharp from "sharp";
 import {
-  TECH_SHORTS_DIR, TEMP_DIR, OUTPUTS_DIR, findChromeForRemotion,
+  TECH_SHORTS_DIR, TEMP_DIR, OUTPUTS_DIR, findChromeForRemotion, getRemotionGpuOptions,
   resolveInsideRoot, assertSafeWritePath, assertSafeDeletePath,
 } from "./paths.mjs";
 
@@ -41,12 +41,14 @@ export async function generateContactSheet(ep, count = 36) {
       onProgress: () => {},
     });
 
-    browser = await openBrowser("chrome", { browserExecutable });
+    const gpuOpts = getRemotionGpuOptions();
+    browser = await openBrowser("chrome", { browserExecutable, ...gpuOpts });
 
     const composition = await selectComposition({
       serveUrl,
       id: compId,
       puppeteerInstance: browser,
+      ...gpuOpts,
       inputProps: timing ? { episode: ep, script: entry, timing } : undefined,
     });
 

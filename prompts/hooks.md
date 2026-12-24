@@ -1,10 +1,11 @@
-These tech/innovation YouTube Shorts got far more views than their channel normally gets (outliers). Convert each outlier into a **Contrast** or **Myth / Shock-number** spoken opening TEMPLATE for our niche ({{niche}}) in crisp **spoken English** (10–22 words).
+These viral human-body, medical, brain, and 3D science YouTube Shorts got far more views than their channel normally gets (outliers). Convert each outlier into a **Contrast**, **Shock-number**, or **What-If Failure** spoken opening hook for our niche ({{niche}}) in crisp **spoken English** (8–14 words).
 
-CHANNEL DATA RULES (STRICT):
-- On our channel, **100% of breakouts (`583`–`1,306` views) used `Contrast` hooks**, while generic `Question` (`"Why does..."`, `"Have you..."`) and soft `Personal-claim` hooks stalled at `18`–`46` views.
-- Classify EVERY extracted template primarily as `"Contrast"` (putting two contrasting objects/scales side-by-side or opening straight on an impossible physical clash), or `"Shock-number"` / `"Myth"`. **Do NOT use generic `"Question"` hooks ending in `?`, and AVOID stale `"You picture..."` / `"You probably picture..."` openings.**
-- Start direct & kinetic: name the concrete `[object]` within the first **6–8 words** and land a violent verb, scale clash, or shock number under `15` words (e.g., `"This 1,000-ton drill chews solid rock, yet physically cannot reverse."`).
-- Infer the opening directly from each outlier's title and note. Always return 4–8 sharp templates.
+VIRAL CHANNEL RULES (STRICT — MODELED ON @ZackDFilms, @NucleusMedicalMedia, @SmartDoctor1, @medicalanimationmedia, @ZeckFelms, @InsiderScience):
+- **Zero template brackets:** Write a complete, natural spoken sentence with concrete nouns — NEVER output `[placeholder]` brackets!
+- **0–2s Visceral Scroll-Stop (<12 spoken words ideal):** Put the viewer's own body or an unmistakable survival stake inside the **first 5 words** using a single-clause physical action or "what happens if" failure (e.g., `"When your windpipe swells shut, surgeons cut a shortcut through your neck."`, `"Holding in pee physically stretches these two bladder muscles to breaking."`).
+- **Zero opaque medical acronyms or device jargon in the hook:** Never open with ECMO, MRI, CPR, or Latin anatomy names; use plain English (`"breathing tube"`, `"heart valve"`, `"stomach acid"`).
+- **Classify EVERY extracted hook as `"Contrast"`, `"Shock-number"`, or `"Myth"`** — avoid weak `"Have you ever wondered..."` or trailing `"— why?"` questions.
+- Infer the hook directly from each outlier's title and note. Always return 4–8 sharp hooks.
 
 Outliers:
 {{outliers}}

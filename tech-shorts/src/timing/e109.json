@@ -1,0 +1,533 @@
+{
+  "episode": "e109",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 41.47,
+  "lines": [
+    {
+      "index": 0,
+      "text": "A barbed dart pierces skin, collapsing awareness in [several minutes|minutes] while neurons stay live.",
+      "spoken": "A barbed dart pierces skin, collapsing awareness in several minutes while neurons stay live.",
+      "s": 0,
+      "e": 6.425,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 0,
+          "e": 0.165
+        },
+        {
+          "word": "barbed",
+          "spoken": "barbed",
+          "s": 0.165,
+          "e": 0.659
+        },
+        {
+          "word": "dart",
+          "spoken": "dart",
+          "s": 0.659,
+          "e": 0.988
+        },
+        {
+          "word": "pierces",
+          "spoken": "pierces",
+          "s": 0.988,
+          "e": 1.565
+        },
+        {
+          "word": "skin,",
+          "spoken": "skin,",
+          "s": 1.565,
+          "e": 1.895
+        },
+        {
+          "word": "collapsing",
+          "spoken": "collapsing",
+          "s": 1.895,
+          "e": 2.718
+        },
+        {
+          "word": "awareness",
+          "spoken": "awareness",
+          "s": 2.718,
+          "e": 3.46
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 3.46,
+          "e": 3.624
+        },
+        {
+          "word": "minutes",
+          "spoken": "several minutes",
+          "s": 3.624,
+          "e": 4.778
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 4.778,
+          "e": 5.189
+        },
+        {
+          "word": "neurons",
+          "spoken": "neurons",
+          "s": 5.189,
+          "e": 5.766
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 5.766,
+          "e": 6.096
+        },
+        {
+          "word": "live.",
+          "spoken": "live.",
+          "s": 6.096,
+          "e": 6.425
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Sedative molecules ride your bloodstream straight into [twenty-nanometer|20nm] brain synapses.",
+      "spoken": "Sedative molecules ride your bloodstream straight into twenty-nanometer brain synapses.",
+      "s": 6.47,
+      "e": 12.845,
+      "words": [
+        {
+          "word": "Sedative",
+          "spoken": "Sedative",
+          "s": 6.47,
+          "e": 7.141
+        },
+        {
+          "word": "molecules",
+          "spoken": "molecules",
+          "s": 7.141,
+          "e": 7.896
+        },
+        {
+          "word": "ride",
+          "spoken": "ride",
+          "s": 7.896,
+          "e": 8.232
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.232,
+          "e": 8.567
+        },
+        {
+          "word": "bloodstream",
+          "spoken": "bloodstream",
+          "s": 8.567,
+          "e": 9.49
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 9.49,
+          "e": 10.161
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 10.161,
+          "e": 10.496
+        },
+        {
+          "word": "20nm",
+          "spoken": "twenty-nanometer",
+          "s": 10.496,
+          "e": 11.755
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 11.755,
+          "e": 12.174
+        },
+        {
+          "word": "synapses.",
+          "spoken": "synapses.",
+          "s": 12.174,
+          "e": 12.845
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "They jam [G A B A|GABA] ports, forcing millions of chloride gates open.",
+      "spoken": "They jam G A B A ports, forcing millions of chloride gates open.",
+      "s": 12.89,
+      "e": 17.94,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 12.89,
+          "e": 13.294
+        },
+        {
+          "word": "jam",
+          "spoken": "jam",
+          "s": 13.294,
+          "e": 13.597
+        },
+        {
+          "word": "GABA",
+          "spoken": "G A B A",
+          "s": 13.597,
+          "e": 14.001
+        },
+        {
+          "word": "ports,",
+          "spoken": "ports,",
+          "s": 14.001,
+          "e": 14.506
+        },
+        {
+          "word": "forcing",
+          "spoken": "forcing",
+          "s": 14.506,
+          "e": 15.213
+        },
+        {
+          "word": "millions",
+          "spoken": "millions",
+          "s": 15.213,
+          "e": 16.021
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 16.021,
+          "e": 16.223
+        },
+        {
+          "word": "chloride",
+          "spoken": "chloride",
+          "s": 16.223,
+          "e": 17.031
+        },
+        {
+          "word": "gates",
+          "spoken": "gates",
+          "s": 17.031,
+          "e": 17.536
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 17.536,
+          "e": 17.94
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Negative chloride ions flood inward, dropping neuron voltage past [minus seventy millivolts|-70mV].",
+      "spoken": "Negative chloride ions flood inward, dropping neuron voltage past minus seventy millivolts.",
+      "s": 17.985,
+      "e": 24.81,
+      "words": [
+        {
+          "word": "Negative",
+          "spoken": "Negative",
+          "s": 17.985,
+          "e": 18.668
+        },
+        {
+          "word": "chloride",
+          "spoken": "chloride",
+          "s": 18.668,
+          "e": 19.35
+        },
+        {
+          "word": "ions",
+          "spoken": "ions",
+          "s": 19.35,
+          "e": 19.691
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 19.691,
+          "e": 20.118
+        },
+        {
+          "word": "inward,",
+          "spoken": "inward,",
+          "s": 20.118,
+          "e": 20.63
+        },
+        {
+          "word": "dropping",
+          "spoken": "dropping",
+          "s": 20.63,
+          "e": 21.312
+        },
+        {
+          "word": "neuron",
+          "spoken": "neuron",
+          "s": 21.312,
+          "e": 21.824
+        },
+        {
+          "word": "voltage",
+          "spoken": "voltage",
+          "s": 21.824,
+          "e": 22.421
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 22.421,
+          "e": 22.762
+        },
+        {
+          "word": "-70mV",
+          "spoken": "minus seventy millivolts",
+          "s": 22.762,
+          "e": 24.639
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 24.639,
+          "e": 24.81
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Incoming electrical spikes slam that chemical wall and physically cannot fire.",
+      "spoken": "Incoming electrical spikes slam that chemical wall and physically cannot fire.",
+      "s": 24.855,
+      "e": 30.63,
+      "words": [
+        {
+          "word": "Incoming",
+          "spoken": "Incoming",
+          "s": 24.855,
+          "e": 25.545
+        },
+        {
+          "word": "electrical",
+          "spoken": "electrical",
+          "s": 25.545,
+          "e": 26.406
+        },
+        {
+          "word": "spikes",
+          "spoken": "spikes",
+          "s": 26.406,
+          "e": 26.924
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 26.924,
+          "e": 27.268
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 27.268,
+          "e": 27.613
+        },
+        {
+          "word": "chemical",
+          "spoken": "chemical",
+          "s": 27.613,
+          "e": 28.303
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 28.303,
+          "e": 28.648
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 28.648,
+          "e": 28.906
+        },
+        {
+          "word": "physically",
+          "spoken": "physically",
+          "s": 28.906,
+          "e": 29.768
+        },
+        {
+          "word": "cannot",
+          "spoken": "cannot",
+          "s": 29.768,
+          "e": 30.285
+        },
+        {
+          "word": "fire.",
+          "spoken": "fire.",
+          "s": 30.285,
+          "e": 30.63
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Your thalamus relay scrambles, isolating active cortex regions from each other.",
+      "spoken": "Your thalamus relay scrambles, isolating active cortex regions from each other.",
+      "s": 30.675,
+      "e": 36.45,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 30.675,
+          "e": 31.02
+        },
+        {
+          "word": "thalamus",
+          "spoken": "thalamus",
+          "s": 31.02,
+          "e": 31.709
+        },
+        {
+          "word": "relay",
+          "spoken": "relay",
+          "s": 31.709,
+          "e": 32.14
+        },
+        {
+          "word": "scrambles,",
+          "spoken": "scrambles,",
+          "s": 32.14,
+          "e": 32.916
+        },
+        {
+          "word": "isolating",
+          "spoken": "isolating",
+          "s": 32.916,
+          "e": 33.692
+        },
+        {
+          "word": "active",
+          "spoken": "active",
+          "s": 33.692,
+          "e": 34.209
+        },
+        {
+          "word": "cortex",
+          "spoken": "cortex",
+          "s": 34.209,
+          "e": 34.726
+        },
+        {
+          "word": "regions",
+          "spoken": "regions",
+          "s": 34.726,
+          "e": 35.329
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 35.329,
+          "e": 35.674
+        },
+        {
+          "word": "each",
+          "spoken": "each",
+          "s": 35.674,
+          "e": 36.019
+        },
+        {
+          "word": "other.",
+          "spoken": "other.",
+          "s": 36.019,
+          "e": 36.45
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Should rescue darts jam this brain relay, or freeze muscles directly?",
+      "spoken": "Should rescue darts jam this brain relay, or freeze muscles directly?",
+      "s": 36.495,
+      "e": 41.47,
+      "words": [
+        {
+          "word": "Should",
+          "spoken": "Should",
+          "s": 36.495,
+          "e": 37.019
+        },
+        {
+          "word": "rescue",
+          "spoken": "rescue",
+          "s": 37.019,
+          "e": 37.542
+        },
+        {
+          "word": "darts",
+          "spoken": "darts",
+          "s": 37.542,
+          "e": 37.979
+        },
+        {
+          "word": "jam",
+          "spoken": "jam",
+          "s": 37.979,
+          "e": 38.241
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 38.241,
+          "e": 38.59
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 38.59,
+          "e": 39.026
+        },
+        {
+          "word": "relay,",
+          "spoken": "relay,",
+          "s": 39.026,
+          "e": 39.463
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 39.463,
+          "e": 39.637
+        },
+        {
+          "word": "freeze",
+          "spoken": "freeze",
+          "s": 39.637,
+          "e": 40.161
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 40.161,
+          "e": 40.772
+        },
+        {
+          "word": "directly?",
+          "spoken": "directly?",
+          "s": 40.772,
+          "e": 41.47
+        }
+      ]
+    }
+  ]
+}

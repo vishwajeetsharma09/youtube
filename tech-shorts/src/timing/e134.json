@@ -1,0 +1,560 @@
+{
+  "episode": "e134",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.835,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Pinching your arm fires electric needles without blood causing one shock.",
+      "spoken": "Pinching your arm fires electric needles without blood causing one shock.",
+      "s": 0,
+      "e": 5.325,
+      "words": [
+        {
+          "word": "Pinching",
+          "spoken": "Pinching",
+          "s": 0,
+          "e": 0.687
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.687,
+          "e": 1.031
+        },
+        {
+          "word": "arm",
+          "spoken": "arm",
+          "s": 1.031,
+          "e": 1.288
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 1.288,
+          "e": 1.718
+        },
+        {
+          "word": "electric",
+          "spoken": "electric",
+          "s": 1.718,
+          "e": 2.405
+        },
+        {
+          "word": "needles",
+          "spoken": "needles",
+          "s": 2.405,
+          "e": 3.006
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 3.006,
+          "e": 3.607
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 3.607,
+          "e": 4.037
+        },
+        {
+          "word": "causing",
+          "spoken": "causing",
+          "s": 4.037,
+          "e": 4.638
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 4.638,
+          "e": 4.896
+        },
+        {
+          "word": "shock.",
+          "spoken": "shock.",
+          "s": 4.896,
+          "e": 5.325
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Bone crushes your glowing nerve flat, stalling every signal.",
+      "spoken": "Bone crushes your glowing nerve flat, stalling every signal.",
+      "s": 5.37,
+      "e": 9.72,
+      "words": [
+        {
+          "word": "Bone",
+          "spoken": "Bone",
+          "s": 5.37,
+          "e": 5.718
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 5.718,
+          "e": 6.327
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.327,
+          "e": 6.675
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 6.675,
+          "e": 7.284
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 7.284,
+          "e": 7.719
+        },
+        {
+          "word": "flat,",
+          "spoken": "flat,",
+          "s": 7.719,
+          "e": 8.067
+        },
+        {
+          "word": "stalling",
+          "spoken": "stalling",
+          "s": 8.067,
+          "e": 8.763
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 8.763,
+          "e": 9.198
+        },
+        {
+          "word": "signal.",
+          "spoken": "signal.",
+          "s": 9.198,
+          "e": 9.72
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Pressure lifts, blood rushes in, and sparks blast your fingertips.",
+      "spoken": "Pressure lifts, blood rushes in, and sparks blast your fingertips.",
+      "s": 9.765,
+      "e": 14.24,
+      "words": [
+        {
+          "word": "Pressure",
+          "spoken": "Pressure",
+          "s": 9.765,
+          "e": 10.428
+        },
+        {
+          "word": "lifts,",
+          "spoken": "lifts,",
+          "s": 10.428,
+          "e": 10.842
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 10.842,
+          "e": 11.257
+        },
+        {
+          "word": "rushes",
+          "spoken": "rushes",
+          "s": 11.257,
+          "e": 11.754
+        },
+        {
+          "word": "in,",
+          "spoken": "in,",
+          "s": 11.754,
+          "e": 11.92
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 11.92,
+          "e": 12.168
+        },
+        {
+          "word": "sparks",
+          "spoken": "sparks",
+          "s": 12.168,
+          "e": 12.665
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 12.665,
+          "e": 13.08
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.08,
+          "e": 13.411
+        },
+        {
+          "word": "fingertips.",
+          "spoken": "fingertips.",
+          "s": 13.411,
+          "e": 14.24
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "The shock isn't blood—starved fibers lose their [minus seventy millivolt|-70mV] voltage.",
+      "spoken": "The shock isn't blood—starved fibers lose their minus seventy millivolt voltage.",
+      "s": 14.285,
+      "e": 20.185,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 14.285,
+          "e": 14.549
+        },
+        {
+          "word": "shock",
+          "spoken": "shock",
+          "s": 14.549,
+          "e": 14.989
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 14.989,
+          "e": 15.342
+        },
+        {
+          "word": "blood—starved",
+          "spoken": "blood—starved",
+          "s": 15.342,
+          "e": 16.398
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 16.398,
+          "e": 16.927
+        },
+        {
+          "word": "lose",
+          "spoken": "lose",
+          "s": 16.927,
+          "e": 17.279
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 17.279,
+          "e": 17.719
+        },
+        {
+          "word": "-70mV",
+          "spoken": "minus seventy millivolt",
+          "s": 17.719,
+          "e": 19.569
+        },
+        {
+          "word": "voltage.",
+          "spoken": "voltage.",
+          "s": 19.569,
+          "e": 20.185
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Inside the myelin sheath, [seventy meter per second|70 m/s] touch fibers outrun pain.",
+      "spoken": "Inside the myelin sheath, seventy meter per second touch fibers outrun pain.",
+      "s": 20.23,
+      "e": 26.03,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 20.23,
+          "e": 20.782
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 20.782,
+          "e": 21.059
+        },
+        {
+          "word": "myelin",
+          "spoken": "myelin",
+          "s": 21.059,
+          "e": 21.611
+        },
+        {
+          "word": "sheath,",
+          "spoken": "sheath,",
+          "s": 21.611,
+          "e": 22.163
+        },
+        {
+          "word": "70 m/s",
+          "spoken": "seventy meter per second",
+          "s": 22.163,
+          "e": 24.097
+        },
+        {
+          "word": "touch",
+          "spoken": "touch",
+          "s": 24.097,
+          "e": 24.557
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 24.557,
+          "e": 25.109
+        },
+        {
+          "word": "outrun",
+          "spoken": "outrun",
+          "s": 25.109,
+          "e": 25.662
+        },
+        {
+          "word": "pain.",
+          "spoken": "pain.",
+          "s": 25.662,
+          "e": 26.03
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Mismatched reboots fire chaotic static straight to your brain.",
+      "spoken": "Mismatched reboots fire chaotic static straight to your brain.",
+      "s": 26.075,
+      "e": 30.325,
+      "words": [
+        {
+          "word": "Mismatched",
+          "spoken": "Mismatched",
+          "s": 26.075,
+          "e": 26.877
+        },
+        {
+          "word": "reboots",
+          "spoken": "reboots",
+          "s": 26.877,
+          "e": 27.438
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 27.438,
+          "e": 27.759
+        },
+        {
+          "word": "chaotic",
+          "spoken": "chaotic",
+          "s": 27.759,
+          "e": 28.32
+        },
+        {
+          "word": "static",
+          "spoken": "static",
+          "s": 28.32,
+          "e": 28.801
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 28.801,
+          "e": 29.443
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 29.443,
+          "e": 29.603
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 29.603,
+          "e": 29.924
+        },
+        {
+          "word": "brain.",
+          "spoken": "brain.",
+          "s": 29.924,
+          "e": 30.325
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Saturday night palsy tears that sheath, leaving your wrist limp for weeks.",
+      "spoken": "Saturday night palsy tears that sheath, leaving your wrist limp for weeks.",
+      "s": 30.37,
+      "e": 35.32,
+      "words": [
+        {
+          "word": "Saturday",
+          "spoken": "Saturday",
+          "s": 30.37,
+          "e": 31.019
+        },
+        {
+          "word": "night",
+          "spoken": "night",
+          "s": 31.019,
+          "e": 31.425
+        },
+        {
+          "word": "palsy",
+          "spoken": "palsy",
+          "s": 31.425,
+          "e": 31.831
+        },
+        {
+          "word": "tears",
+          "spoken": "tears",
+          "s": 31.831,
+          "e": 32.236
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 32.236,
+          "e": 32.561
+        },
+        {
+          "word": "sheath,",
+          "spoken": "sheath,",
+          "s": 32.561,
+          "e": 33.048
+        },
+        {
+          "word": "leaving",
+          "spoken": "leaving",
+          "s": 33.048,
+          "e": 33.616
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 33.616,
+          "e": 33.94
+        },
+        {
+          "word": "wrist",
+          "spoken": "wrist",
+          "s": 33.94,
+          "e": 34.346
+        },
+        {
+          "word": "limp",
+          "spoken": "limp",
+          "s": 34.346,
+          "e": 34.671
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 34.671,
+          "e": 34.914
+        },
+        {
+          "word": "weeks.",
+          "spoken": "weeks.",
+          "s": 34.914,
+          "e": 35.32
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So would you shake a pinched nerve, or let it reboot?",
+      "spoken": "So would you shake a pinched nerve, or let it reboot?",
+      "s": 35.41,
+      "e": 38.835,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 35.41,
+          "e": 35.573
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 35.573,
+          "e": 35.981
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.981,
+          "e": 36.225
+        },
+        {
+          "word": "shake",
+          "spoken": "shake",
+          "s": 36.225,
+          "e": 36.633
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 36.633,
+          "e": 36.796
+        },
+        {
+          "word": "pinched",
+          "spoken": "pinched",
+          "s": 36.796,
+          "e": 37.367
+        },
+        {
+          "word": "nerve,",
+          "spoken": "nerve,",
+          "s": 37.367,
+          "e": 37.775
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 37.775,
+          "e": 37.938
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 37.938,
+          "e": 38.183
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 38.183,
+          "e": 38.346
+        },
+        {
+          "word": "reboot?",
+          "spoken": "reboot?",
+          "s": 38.346,
+          "e": 38.835
+        }
+      ]
+    }
+  ]
+}

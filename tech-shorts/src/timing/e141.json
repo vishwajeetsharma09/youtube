@@ -1,0 +1,542 @@
+{
+  "episode": "e141",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 35.56,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your mouth drowns in fluid without a single bite of food.",
+      "spoken": "Your mouth drowns in fluid without a single bite of food.",
+      "s": 0,
+      "e": 4.35,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.37
+        },
+        {
+          "word": "mouth",
+          "spoken": "mouth",
+          "s": 0.37,
+          "e": 0.833
+        },
+        {
+          "word": "drowns",
+          "spoken": "drowns",
+          "s": 0.833,
+          "e": 1.388
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 1.388,
+          "e": 1.573
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 1.573,
+          "e": 2.036
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 2.036,
+          "e": 2.684
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 2.684,
+          "e": 2.869
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 2.869,
+          "e": 3.424
+        },
+        {
+          "word": "bite",
+          "spoken": "bite",
+          "s": 3.424,
+          "e": 3.795
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 3.795,
+          "e": 3.98
+        },
+        {
+          "word": "food.",
+          "spoken": "food.",
+          "s": 3.98,
+          "e": 4.35
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Below your ribs, green stomach acid surges up your esophagus.",
+      "spoken": "Below your ribs, green stomach acid surges up your esophagus.",
+      "s": 4.395,
+      "e": 9.17,
+      "words": [
+        {
+          "word": "Below",
+          "spoken": "Below",
+          "s": 4.395,
+          "e": 4.872
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 4.872,
+          "e": 5.254
+        },
+        {
+          "word": "ribs,",
+          "spoken": "ribs,",
+          "s": 5.254,
+          "e": 5.636
+        },
+        {
+          "word": "green",
+          "spoken": "green",
+          "s": 5.636,
+          "e": 6.114
+        },
+        {
+          "word": "stomach",
+          "spoken": "stomach",
+          "s": 6.114,
+          "e": 6.782
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 6.782,
+          "e": 7.164
+        },
+        {
+          "word": "surges",
+          "spoken": "surges",
+          "s": 7.164,
+          "e": 7.737
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 7.737,
+          "e": 7.928
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 7.928,
+          "e": 8.31
+        },
+        {
+          "word": "esophagus.",
+          "spoken": "esophagus.",
+          "s": 8.31,
+          "e": 9.17
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your brainstem fires a yellow nerve spark into jaw glands.",
+      "spoken": "Your brainstem fires a yellow nerve spark into jaw glands.",
+      "s": 9.215,
+      "e": 13.49,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 9.215,
+          "e": 9.564
+        },
+        {
+          "word": "brainstem",
+          "spoken": "brainstem",
+          "s": 9.564,
+          "e": 10.349
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 10.349,
+          "e": 10.785
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 10.785,
+          "e": 10.96
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 10.96,
+          "e": 11.483
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 11.483,
+          "e": 11.92
+        },
+        {
+          "word": "spark",
+          "spoken": "spark",
+          "s": 11.92,
+          "e": 12.356
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 12.356,
+          "e": 12.705
+        },
+        {
+          "word": "jaw",
+          "spoken": "jaw",
+          "s": 12.705,
+          "e": 12.967
+        },
+        {
+          "word": "glands.",
+          "spoken": "glands.",
+          "s": 12.967,
+          "e": 13.49
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Blue salivary glands squeeze hard, spraying fluid over your teeth.",
+      "spoken": "Blue salivary glands squeeze hard, spraying fluid over your teeth.",
+      "s": 13.535,
+      "e": 18.385,
+      "words": [
+        {
+          "word": "Blue",
+          "spoken": "Blue",
+          "s": 13.535,
+          "e": 13.888
+        },
+        {
+          "word": "salivary",
+          "spoken": "salivary",
+          "s": 13.888,
+          "e": 14.593
+        },
+        {
+          "word": "glands",
+          "spoken": "glands",
+          "s": 14.593,
+          "e": 15.122
+        },
+        {
+          "word": "squeeze",
+          "spoken": "squeeze",
+          "s": 15.122,
+          "e": 15.74
+        },
+        {
+          "word": "hard,",
+          "spoken": "hard,",
+          "s": 15.74,
+          "e": 16.092
+        },
+        {
+          "word": "spraying",
+          "spoken": "spraying",
+          "s": 16.092,
+          "e": 16.798
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 16.798,
+          "e": 17.239
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 17.239,
+          "e": 17.591
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 17.591,
+          "e": 17.944
+        },
+        {
+          "word": "teeth.",
+          "spoken": "teeth.",
+          "s": 17.944,
+          "e": 18.385
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "You aren't hungry—your body is building an alkaline shield.",
+      "spoken": "You aren't hungry—your body is building an alkaline shield.",
+      "s": 18.43,
+      "e": 22.78,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 18.43,
+          "e": 18.702
+        },
+        {
+          "word": "aren't",
+          "spoken": "aren't",
+          "s": 18.702,
+          "e": 19.155
+        },
+        {
+          "word": "hungry—your",
+          "spoken": "hungry—your",
+          "s": 19.155,
+          "e": 20.061
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 20.061,
+          "e": 20.424
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 20.424,
+          "e": 20.605
+        },
+        {
+          "word": "building",
+          "spoken": "building",
+          "s": 20.605,
+          "e": 21.33
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 21.33,
+          "e": 21.511
+        },
+        {
+          "word": "alkaline",
+          "spoken": "alkaline",
+          "s": 21.511,
+          "e": 22.236
+        },
+        {
+          "word": "shield.",
+          "spoken": "shield.",
+          "s": 22.236,
+          "e": 22.78
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "At [p H one point five|pH 1.5], acid strips tooth enamel.",
+      "spoken": "At p H one point five, acid strips tooth enamel.",
+      "s": 22.825,
+      "e": 27.175,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 22.825,
+          "e": 23.048
+        },
+        {
+          "word": "pH 1.5",
+          "spoken": "p H one point five",
+          "s": 23.048,
+          "e": 24.61
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 24.61,
+          "e": 24.833
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 24.833,
+          "e": 25.279
+        },
+        {
+          "word": "strips",
+          "spoken": "strips",
+          "s": 25.279,
+          "e": 25.948
+        },
+        {
+          "word": "tooth",
+          "spoken": "tooth",
+          "s": 25.948,
+          "e": 26.506
+        },
+        {
+          "word": "enamel.",
+          "spoken": "enamel.",
+          "s": 26.506,
+          "e": 27.175
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Bicarbonate saliva coats every tooth and dilutes the burn.",
+      "spoken": "Bicarbonate saliva coats every tooth and dilutes the burn.",
+      "s": 27.22,
+      "e": 31.895,
+      "words": [
+        {
+          "word": "Bicarbonate",
+          "spoken": "Bicarbonate",
+          "s": 27.22,
+          "e": 28.269
+        },
+        {
+          "word": "saliva",
+          "spoken": "saliva",
+          "s": 28.269,
+          "e": 28.842
+        },
+        {
+          "word": "coats",
+          "spoken": "coats",
+          "s": 28.842,
+          "e": 29.319
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 29.319,
+          "e": 29.796
+        },
+        {
+          "word": "tooth",
+          "spoken": "tooth",
+          "s": 29.796,
+          "e": 30.273
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 30.273,
+          "e": 30.559
+        },
+        {
+          "word": "dilutes",
+          "spoken": "dilutes",
+          "s": 30.559,
+          "e": 31.227
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 31.227,
+          "e": 31.513
+        },
+        {
+          "word": "burn.",
+          "spoken": "burn.",
+          "s": 31.513,
+          "e": 31.895
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So would you swallow this warning flood, or spit it out?",
+      "spoken": "So would you swallow this warning flood, or spit it out?",
+      "s": 31.985,
+      "e": 35.56,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 31.985,
+          "e": 32.148
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 32.148,
+          "e": 32.554
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.554,
+          "e": 32.797
+        },
+        {
+          "word": "swallow",
+          "spoken": "swallow",
+          "s": 32.797,
+          "e": 33.366
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 33.366,
+          "e": 33.691
+        },
+        {
+          "word": "warning",
+          "spoken": "warning",
+          "s": 33.691,
+          "e": 34.26
+        },
+        {
+          "word": "flood,",
+          "spoken": "flood,",
+          "s": 34.26,
+          "e": 34.666
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.666,
+          "e": 34.829
+        },
+        {
+          "word": "spit",
+          "spoken": "spit",
+          "s": 34.829,
+          "e": 35.154
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 35.154,
+          "e": 35.316
+        },
+        {
+          "word": "out?",
+          "spoken": "out?",
+          "s": 35.316,
+          "e": 35.56
+        }
+      ]
+    }
+  ]
+}

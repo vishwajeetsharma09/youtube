@@ -360,7 +360,7 @@ function scoreHook(h) {
 export function pickWinningHook(bank) {
   if (!bank.length) {
     return {
-      hook: "You probably picture a fragile glass wall — yet this solid block survives a sniper bullet until a pinch explodes it.",
+      hook: "One missed swallow lets a single drop graze your vocal cords and locks your airway shut.",
       type: "Contrast",
     };
   }
@@ -410,7 +410,7 @@ export async function script(s, feedback = "", { conversationId } = {}) {
       required: ["slug", "title", "lines"],
       properties: {
         slug: { type: "string", description: "kebab-case, 2-3 words" },
-        title: { type: "string", description: "punchy 3-7 word active Contrast title <=44 chars ('This [Machine] [Action]' / 'Why [Scaled Tech] [Fate]'), ZERO ? or parentheses" },
+        title: { type: "string", description: "punchy 4-7 word plain-English title <=44 chars ('What [Action] Does to Your [Body Part]' / 'Why Your [Organ] [Shocking Fate]' / 'How [Your Body] [Survival Rescue]'), ZERO parentheses or obscure acronyms" },
         lines: { type: "array", items: { type: "string" } },
       },
     },
@@ -498,12 +498,12 @@ export async function video(s) {
     execFileSync("node", ["scripts/make-audio.mjs", s.episode], { cwd: P(), stdio: "inherit" });
   }
   await work(
-    `Build episode ${s.episode} ("${s.script.title}") inside this tech-shorts directory.
+    `Build episode ${s.episode} ("${s.script.title}") inside this tech-shorts directory using REAL Z-Anatomy 3D human meshes + WebGL animation.
 Voiceover, timing (src/timing/${s.episode}.json), and audio mix (public/audio/${s.episode}-mix.wav) are ALREADY built — do NOT run make-voice.mjs, edit make-audio.mjs, run sheet.mjs, or render the final MP4 (framecheck handles sheet QA next).
-Follow HOW-THE-VIDEOS-ARE-MADE.txt cleanly (inspect src/ep/e01.tsx briefly for the EpisodeDef signature if needed; script lines are in src/scripts.json["${s.episode}"] — do NOT change words):
-1) Write clean, modular src/ep/${s.episode}.tsx (~350-550 lines max; keep SVG gradients/shapes reusable) matching our full-bleed macro 3D storytelling look (Things Opened / Blame Physics style — NO boring dark flowchart boxes or text walls!):
-   - Full 1080x1920 physical environment SVG framed so ALL hero objects and HUD number pills stay inside y=160..1180 while SceneShell renders captions at y=1210..1490 and the Subscribe CTA pill at y=1515..1580.
-   - **0–2s HOOK VISUALS (1-Second Mute Test) & LOOP:** Frame 1 MUST show the named prestige machine mid-action alongside an everyday human/car/ruler scale cue (recognizable in <1s without sound). Build ONE continuous 3D cutaway evolution across lines—turning invisible forces (voltage, heat, air molecules) into animated glowing particles/arcs—and land the final line visually matching Frame 1 for a seamless loop. Use radialGradient or layered translucent strokes/shapes for glow (NO SVG <filter>/<feGaussianBlur>). ${flags}${visualLessons ? `\nChannel lessons to honor visually:\n${visualLessons}` : ""}
+Follow HOW-THE-VIDEOS-ARE-MADE.txt cleanly (inspect src/lib/AnatomyAtlas.ts, src/lib/ThreeStage.tsx, and src/ep/e117.tsx for the real Z-Anatomy GLB reference pattern; script lines are in src/scripts.json["${s.episode}"] — do NOT change words):
+1) Write clean, modular src/ep/${s.episode}.tsx (~240-400 lines) using <ThreeStage> + AnatomyAtlas.ts (loadAnatomySystem, pickAnatomyParts, aimCameraAtAnatomy, BODY_LANDMARKS, makeRealBoneMaterial, makeRealMuscleMaterial, makeRealOrganMaterial, makeRealXRayMaterial) + createCurveFlowParticles from Body3DKit.ts:
+   - **REAL HUMAN BODY RULE (STRICT):** Render genuine anatomical structures from skeletal.glb, muscular.glb, cardiovascular.glb, visceral.glb, and nervous.glb — NEVER use primitive LatheGeometry cylinders or balloon SphereGeometry shapes for human torsos, skulls, hearts, lungs, or brains! Wrap animated organs in a Group pivot centered on their Box3 center before scaling/pulsing. Keep pickAnatomyParts focused on the 6-15 key focal structures + light context bones/muscles (avoid loading dozens of tiny phalanges/capillaries/bursae so 60fps renders fast), and exclude unrelated limbs.
+   - **0–2s HOOK VISUALS (1-Second Mute Test) & LOOP:** Frame 1 MUST show a recognizable real human anatomical cutaway in motion (pulsing heart, expanding lung lobes, rushing blood/air/nerve particles, smooth aimCameraAtAnatomy orbit). Place only 1 compact <HudTag3D x={540} y={135} ... /> at top so the anatomy stays clean above captions (y=1210..1490), and smoothly loop camera + pose back to Frame 1 on the final line. Always pass audioFile={\`audio/\${episode}-mix.wav\`} to <SceneShell>. ${flags}${visualLessons ? `\nChannel lessons to honor visually:\n${visualLessons}` : ""}
 2) Register ${s.episode} in src/ep/index.ts and verify \`npx tsc --noEmit\` exits clean.
 Finish with one line: DONE ${s.episode}.`,
     {
@@ -524,7 +524,7 @@ export async function framecheck(s) {
     execFileSync("node", ["scripts/sheet.mjs", s.episode, "36"], { cwd: P(), stdio: "ignore" });
     const verdict = await work(
       `You are the visual frame checker. Inspect out/review/${s.episode}.jpg (36-frame contact sheet of episode ${s.episode}) and src/scripts.json (entry ${s.episode}).
-Look for: Frame 1-2 failing the 1-second mute recognition test (no recognizable hero object, motion, or scale reference at start), empty or blank scenes, clipped or overlapping props, hero objects or HUD pills colliding with captions/subscribe area at y=1210..1600, boring flowchart boxes or excessive stage text, static frozen multi-frame stretches, <filter>/<feGaussianBlur> tags, or a jarring non-looping final frame.
+Look for: fake/cartoonish balloon spheres or cylindrical torsos instead of real Z-Anatomy human meshes, floating unrelated limb/body parts, Frame 1-2 failing the 1-second mute recognition test, empty or blank frames, clipped organs or HUD pills colliding with captions/subscribe area at y=1210..1600, static frozen multi-frame stretches without camera or organ motion, or a jarring non-looping final frame.
 If you find problems, fix ONLY src/ep/${s.episode}.tsx, run npx tsc --noEmit, and answer FIXED: <summary>.
 If it is clean, answer CLEAN.`,
       {
@@ -542,7 +542,7 @@ If it is clean, answer CLEAN.`,
 
   for (let attempt = 1; ; attempt++) {
     try {
-      execFileSync("node", ["scripts/render.mjs", s.episode], { cwd: P(), stdio: "inherit", timeout: 15 * 60_000 });
+      execFileSync("node", ["scripts/render.mjs", s.episode], { cwd: P(), stdio: "inherit", timeout: 25 * 60_000 });
       break;
     } catch (e) {
       if (attempt >= 2) throw e;
@@ -1282,23 +1282,23 @@ export async function train({ flopPost = null, auditFn = null } = {}) {
   const flops = flopPost
     ? [flopPost]
     : allPosted.filter((p) => p.result === "flop" || (p.checked && p.multiple < 1));
-  const flopQueries = flops.slice(-3).map((f) => `${f.topic} 3d animation how it works`);
+  const flopQueries = flops.slice(-3).map((f) => `${f.topic} 3d medical animation shorts`);
   const trainSearches = [
     ...new Set([
       ...(c.searches || []),
       ...flopQueries,
-      "things opened 3d animation shorts",
-      "blame physics 3d explanation shorts",
-      "how smartphones chips batteries work 3d shorts",
-      "branch education engineering animation shorts",
-      "jared owen cutaway 3d animation shorts",
-      "zack d films physics gadget shorts",
-      "science tech paradox visual explainer shorts",
-      "everyday device hidden engineering physics shorts",
+      "zack d films human body 3d shorts",
+      "zeck felms 3d medical animation shorts",
+      "nucleus medical media 3d animation shorts",
+      "smart doctor heart valves 3d shorts",
+      "what happens to your body 3d animation shorts",
+      "brain neuroscience 3d cutaway shorts",
+      "institute of human anatomy shorts",
+      "how human organs work 3d animation shorts",
     ]),
   ];
 
-  console.log(`  train: scanning up to ${trainSearches.length} search feeds & similar tech/physics Shorts channels...`);
+  console.log(`  train: scanning up to ${trainSearches.length} search feeds & similar 3D body/medical Shorts channels...`);
   const trainer = auditFn || collectChannelCorpusTraining;
   const corpus = await trainer({
     knownChannels: allHandles,

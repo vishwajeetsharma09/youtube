@@ -1,0 +1,572 @@
+{
+  "episode": "e125",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.84,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your eyes snap open while one nerve wave locks every muscle.",
+      "spoken": "Your eyes snap open while one nerve wave locks every muscle.",
+      "s": 0,
+      "e": 4.55,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.371
+        },
+        {
+          "word": "eyes",
+          "spoken": "eyes",
+          "s": 0.371,
+          "e": 0.743
+        },
+        {
+          "word": "snap",
+          "spoken": "snap",
+          "s": 0.743,
+          "e": 1.114
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 1.114,
+          "e": 1.486
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 1.486,
+          "e": 1.95
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 1.95,
+          "e": 2.229
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 2.229,
+          "e": 2.693
+        },
+        {
+          "word": "wave",
+          "spoken": "wave",
+          "s": 2.693,
+          "e": 3.064
+        },
+        {
+          "word": "locks",
+          "spoken": "locks",
+          "s": 3.064,
+          "e": 3.529
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 3.529,
+          "e": 3.993
+        },
+        {
+          "word": "muscle.",
+          "spoken": "muscle.",
+          "s": 3.993,
+          "e": 4.55
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Cortex lights gold while your brainstem fires red down your spine.",
+      "spoken": "Cortex lights gold while your brainstem fires red down your spine.",
+      "s": 4.595,
+      "e": 9.57,
+      "words": [
+        {
+          "word": "Cortex",
+          "spoken": "Cortex",
+          "s": 4.595,
+          "e": 5.138
+        },
+        {
+          "word": "lights",
+          "spoken": "lights",
+          "s": 5.138,
+          "e": 5.68
+        },
+        {
+          "word": "gold",
+          "spoken": "gold",
+          "s": 5.68,
+          "e": 6.042
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 6.042,
+          "e": 6.495
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.495,
+          "e": 6.856
+        },
+        {
+          "word": "brainstem",
+          "spoken": "brainstem",
+          "s": 6.856,
+          "e": 7.67
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 7.67,
+          "e": 8.123
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 8.123,
+          "e": 8.394
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 8.394,
+          "e": 8.756
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.756,
+          "e": 9.118
+        },
+        {
+          "word": "spine.",
+          "spoken": "spine.",
+          "s": 9.118,
+          "e": 9.57
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "This [R E M|REM] switch clamps motor nerves to stop dream movement.",
+      "spoken": "This R E M switch clamps motor nerves to stop dream movement.",
+      "s": 9.615,
+      "e": 14.315,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 9.615,
+          "e": 9.999
+        },
+        {
+          "word": "REM",
+          "spoken": "R E M",
+          "s": 9.999,
+          "e": 10.286
+        },
+        {
+          "word": "switch",
+          "spoken": "switch",
+          "s": 10.286,
+          "e": 10.862
+        },
+        {
+          "word": "clamps",
+          "spoken": "clamps",
+          "s": 10.862,
+          "e": 11.437
+        },
+        {
+          "word": "motor",
+          "spoken": "motor",
+          "s": 11.437,
+          "e": 11.917
+        },
+        {
+          "word": "nerves",
+          "spoken": "nerves",
+          "s": 11.917,
+          "e": 12.493
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 12.493,
+          "e": 12.684
+        },
+        {
+          "word": "stop",
+          "spoken": "stop",
+          "s": 12.684,
+          "e": 13.068
+        },
+        {
+          "word": "dream",
+          "spoken": "dream",
+          "s": 13.068,
+          "e": 13.548
+        },
+        {
+          "word": "movement.",
+          "spoken": "movement.",
+          "s": 13.548,
+          "e": 14.315
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Chest muscles stay locked while your diaphragm pumps shallow breaths alone.",
+      "spoken": "Chest muscles stay locked while your diaphragm pumps shallow breaths alone.",
+      "s": 14.36,
+      "e": 19.31,
+      "words": [
+        {
+          "word": "Chest",
+          "spoken": "Chest",
+          "s": 14.36,
+          "e": 14.747
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 14.747,
+          "e": 15.288
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 15.288,
+          "e": 15.597
+        },
+        {
+          "word": "locked",
+          "spoken": "locked",
+          "s": 15.597,
+          "e": 16.062
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 16.062,
+          "e": 16.448
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 16.448,
+          "e": 16.758
+        },
+        {
+          "word": "diaphragm",
+          "spoken": "diaphragm",
+          "s": 16.758,
+          "e": 17.454
+        },
+        {
+          "word": "pumps",
+          "spoken": "pumps",
+          "s": 17.454,
+          "e": 17.84
+        },
+        {
+          "word": "shallow",
+          "spoken": "shallow",
+          "s": 17.84,
+          "e": 18.382
+        },
+        {
+          "word": "breaths",
+          "spoken": "breaths",
+          "s": 18.382,
+          "e": 18.923
+        },
+        {
+          "word": "alone.",
+          "spoken": "alone.",
+          "s": 18.923,
+          "e": 19.31
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your mind woke up before your brainstem released that nightly lock.",
+      "spoken": "Your mind woke up before your brainstem released that nightly lock.",
+      "s": 19.355,
+      "e": 23.93,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 19.355,
+          "e": 19.682
+        },
+        {
+          "word": "mind",
+          "spoken": "mind",
+          "s": 19.682,
+          "e": 20.009
+        },
+        {
+          "word": "woke",
+          "spoken": "woke",
+          "s": 20.009,
+          "e": 20.335
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 20.335,
+          "e": 20.499
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 20.499,
+          "e": 20.989
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 20.989,
+          "e": 21.316
+        },
+        {
+          "word": "brainstem",
+          "spoken": "brainstem",
+          "s": 21.316,
+          "e": 22.051
+        },
+        {
+          "word": "released",
+          "spoken": "released",
+          "s": 22.051,
+          "e": 22.705
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 22.705,
+          "e": 23.031
+        },
+        {
+          "word": "nightly",
+          "spoken": "nightly",
+          "s": 23.031,
+          "e": 23.603
+        },
+        {
+          "word": "lock.",
+          "spoken": "lock.",
+          "s": 23.603,
+          "e": 23.93
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Restricted breathing mimics a crushing weight pinning you down.",
+      "spoken": "Restricted breathing mimics a crushing weight pinning you down.",
+      "s": 23.975,
+      "e": 28.225,
+      "words": [
+        {
+          "word": "Restricted",
+          "spoken": "Restricted",
+          "s": 23.975,
+          "e": 24.748
+        },
+        {
+          "word": "breathing",
+          "spoken": "breathing",
+          "s": 24.748,
+          "e": 25.443
+        },
+        {
+          "word": "mimics",
+          "spoken": "mimics",
+          "s": 25.443,
+          "e": 25.907
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 25.907,
+          "e": 26.061
+        },
+        {
+          "word": "crushing",
+          "spoken": "crushing",
+          "s": 26.061,
+          "e": 26.68
+        },
+        {
+          "word": "weight",
+          "spoken": "weight",
+          "s": 26.68,
+          "e": 27.143
+        },
+        {
+          "word": "pinning",
+          "spoken": "pinning",
+          "s": 27.143,
+          "e": 27.684
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 27.684,
+          "e": 27.916
+        },
+        {
+          "word": "down.",
+          "spoken": "down.",
+          "s": 27.916,
+          "e": 28.225
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Your amygdala flashes red with hallucinations for [sixty seconds|60s].",
+      "spoken": "Your amygdala flashes red with hallucinations for sixty seconds.",
+      "s": 28.27,
+      "e": 33.245,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 28.27,
+          "e": 28.619
+        },
+        {
+          "word": "amygdala",
+          "spoken": "amygdala",
+          "s": 28.619,
+          "e": 29.317
+        },
+        {
+          "word": "flashes",
+          "spoken": "flashes",
+          "s": 29.317,
+          "e": 29.928
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 29.928,
+          "e": 30.19
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 30.19,
+          "e": 30.539
+        },
+        {
+          "word": "hallucinations",
+          "spoken": "hallucinations",
+          "s": 30.539,
+          "e": 31.761
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 31.761,
+          "e": 32.023
+        },
+        {
+          "word": "60s",
+          "spoken": "sixty seconds",
+          "s": 32.023,
+          "e": 33.07
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 33.07,
+          "e": 33.245
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you fight the freeze, or wait until you blink?",
+      "spoken": "Would you fight the freeze, or wait until you blink?",
+      "s": 33.29,
+      "e": 36.84,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 33.29,
+          "e": 33.723
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 33.723,
+          "e": 33.983
+        },
+        {
+          "word": "fight",
+          "spoken": "fight",
+          "s": 33.983,
+          "e": 34.416
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 34.416,
+          "e": 34.675
+        },
+        {
+          "word": "freeze,",
+          "spoken": "freeze,",
+          "s": 34.675,
+          "e": 35.195
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.195,
+          "e": 35.368
+        },
+        {
+          "word": "wait",
+          "spoken": "wait",
+          "s": 35.368,
+          "e": 35.714
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 35.714,
+          "e": 36.147
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 36.147,
+          "e": 36.407
+        },
+        {
+          "word": "blink?",
+          "spoken": "blink?",
+          "s": 36.407,
+          "e": 36.84
+        }
+      ]
+    }
+  ]
+}

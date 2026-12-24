@@ -33,6 +33,7 @@ export const SceneShell: React.FC<SceneShellProps> = ({
   const { fps, durationInFrames } = useVideoConfig();
   const globalTime = frame / fps;
   const neon = !!flags.neon;
+  const resolvedAudioFile = audioFile || (episode ? `audio/${episode}-mix.wav` : "");
 
   const lines = timing.lines;
   let activeIdx = 0;
@@ -91,7 +92,7 @@ export const SceneShell: React.FC<SceneShellProps> = ({
       }}
     >
       {/* Audio track */}
-      {hasAudio && audioFile ? <Audio src={staticFile(audioFile)} /> : null}
+      {hasAudio && resolvedAudioFile ? <Audio src={staticFile(resolvedAudioFile)} /> : null}
 
       {/* Top kinetic progress & subtle brand stamp */}
       <div
@@ -161,13 +162,38 @@ export const SceneShell: React.FC<SceneShellProps> = ({
         />
       ) : null}
 
-      {/* Punchy 2-3 word floating kinetic captions (clean stroke + shadow, no giant box clutter) */}
+      {/* Subtle top channel identity watermark (above y=160 art zone, grows followers on shares/reposts) */}
+      <div
+        style={{
+          position: "absolute",
+          top: 24,
+          left: 36,
+          display: "inline-flex",
+          alignItems: "center",
+          gap: 8,
+          padding: "6px 14px",
+          borderRadius: 999,
+          backgroundColor: "rgba(5, 10, 22, 0.55)",
+          border: "1px solid rgba(56, 189, 248, 0.28)",
+          fontSize: 18,
+          fontWeight: 700,
+          letterSpacing: "0.04em",
+          color: "rgba(226, 232, 240, 0.78)",
+          pointerEvents: "none",
+          zIndex: 26,
+        }}
+      >
+        <span style={{ color: accent }}>●</span>
+        <span>@BodyLabSecrets</span>
+      </div>
+
+      {/* Punchy 2-3 word floating kinetic captions (clean stroke + shadow, generous gap so active scale never collides) */}
       <div
         style={{
           position: "absolute",
           top: 1210,
-          left: 56,
-          right: 56,
+          left: 48,
+          right: 48,
           height: 280,
           display: "flex",
           alignItems: "center",
@@ -183,26 +209,27 @@ export const SceneShell: React.FC<SceneShellProps> = ({
             flexWrap: "wrap",
             justifyContent: "center",
             alignItems: "center",
-            gap: "12px 24px",
+            gap: "14px 30px",
           }}
         >
           {activeChunk.map((w, idx) => {
             const active = globalTime >= w.s && globalTime <= w.e;
             const cleanWord = String(w.word || "");
-            const isShock = /\d|^(NEVER|ONLY|DEAD|MELTS|BURNS|SHATTERS|EXPLODES|EXPLODING|FREEZES|CRUSHES|TRAPPED|BURIED|SLICES|VAPORIZES|LASER|PLASMA|VACUUM|DIAMOND|VOLT|VOLTS|TONS|TON|SECOND|MILLISECONDS|DEGREES|MILLION|BILLION|FATAL|DEADLY|HIDDEN|SECRET|WITHOUT|INSTEAD|ACTUALLY|TRUTH|BLIND|TRAP|STOP|WAIT|ZERO|INSIDE)$/i.test(cleanWord.replace(/[^a-zA-Z0-9]/g, ""));
+            const isShock = /\d|^(NEVER|ONLY|DEAD|MELTS|BURNS|SHATTERS|EXPLODES|EXPLODING|FREEZES|CRUSHES|TRAPPED|BURIED|SLICES|VAPORIZES|BOILS|TEARS|SEALS|FLOODS|STRETCHES|SUFFOCATES|PARALYZES|RUPTURES|HEART|BRAIN|LUNGS|BLOOD|ACID|NERVE|PAIN|DEATH|FATAL|DEADLY|HIDDEN|SECRET|WITHOUT|INSTEAD|ACTUALLY|TRUTH|BLIND|TRAP|STOP|WAIT|ZERO|INSIDE|SECOND|SECONDS|MILLISECONDS|PERCENT|VOLT|VOLTS|MILLION|BILLION)$/i.test(cleanWord.replace(/[^a-zA-Z0-9]/g, ""));
             return (
               <span
                 key={`${activeIdx}-${w.s}-${idx}`}
                 style={{
                   display: "inline-block",
-                  margin: "0 4px",
-                  fontSize: 64,
+                  padding: "0 6px",
+                  fontSize: 62,
                   fontWeight: 900,
-                  lineHeight: 1.15,
+                  lineHeight: 1.16,
                   letterSpacing: "0.02em",
                   textTransform: "uppercase",
                   color: active ? "#fde047" : isShock ? "#38bdf8" : "#ffffff",
-                  transform: active ? "scale(1.13)" : "scale(1)",
+                  transform: active ? "scale(1.09)" : "scale(1)",
+                  transformOrigin: "center center",
                   WebkitTextStroke: "3px rgba(2, 6, 23, 0.94)",
                   paintOrder: "stroke fill",
                   textShadow: active
@@ -217,7 +244,7 @@ export const SceneShell: React.FC<SceneShellProps> = ({
         </div>
       </div>
 
-      {/* Subtle subscriber & engagement loop cue during final 2.8s (never overlaps hero y=160..1180 or captions y=1210..1490) */}
+      {/* Subtle subscriber & engagement loop cue during final 3.2s (never overlaps hero y=160..1180 or captions y=1210..1490) */}
       {subCtaReveal > 0.02 ? (
         <div
           style={{
@@ -238,10 +265,10 @@ export const SceneShell: React.FC<SceneShellProps> = ({
               display: "inline-flex",
               alignItems: "center",
               gap: 12,
-              padding: "10px 22px",
+              padding: "10px 24px",
               borderRadius: 999,
-              backgroundColor: "rgba(15, 23, 42, 0.86)",
-              border: "2px solid rgba(56, 189, 248, 0.65)",
+              backgroundColor: "rgba(15, 23, 42, 0.9)",
+              border: "2px solid rgba(244, 63, 94, 0.72)",
               boxShadow: "0 8px 24px rgba(0,0,0,0.55)",
               fontSize: 22,
               fontWeight: 800,
@@ -250,7 +277,7 @@ export const SceneShell: React.FC<SceneShellProps> = ({
             }}
           >
             <span style={{ color: "#f43f5e", opacity: +subPulse.toFixed(2) }}>●</span>
-            <span>SUBSCRIBE FOR NEXT TECH BREAKDOWN</span>
+            <span>SUBSCRIBE FOR DAILY 3D BODY SECRETS</span>
           </div>
         </div>
       ) : null}

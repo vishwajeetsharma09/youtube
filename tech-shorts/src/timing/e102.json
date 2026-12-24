@@ -1,0 +1,551 @@
+{
+  "episode": "e102",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.27,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your deflated lungs sit frozen, while this [ek-mo|ECMO] drum breathes outside your chest.",
+      "spoken": "Your deflated lungs sit frozen, while this ek-mo drum breathes outside your chest.",
+      "s": 0,
+      "e": 5.8,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.346
+        },
+        {
+          "word": "deflated",
+          "spoken": "deflated",
+          "s": 0.346,
+          "e": 1.039
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 1.039,
+          "e": 1.472
+        },
+        {
+          "word": "sit",
+          "spoken": "sit",
+          "s": 1.472,
+          "e": 1.731
+        },
+        {
+          "word": "frozen,",
+          "spoken": "frozen,",
+          "s": 1.731,
+          "e": 2.251
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 2.251,
+          "e": 2.684
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 2.684,
+          "e": 3.03
+        },
+        {
+          "word": "ECMO",
+          "spoken": "ek-mo",
+          "s": 3.03,
+          "e": 3.376
+        },
+        {
+          "word": "drum",
+          "spoken": "drum",
+          "s": 3.376,
+          "e": 3.722
+        },
+        {
+          "word": "breathes",
+          "spoken": "breathes",
+          "s": 3.722,
+          "e": 4.415
+        },
+        {
+          "word": "outside",
+          "spoken": "outside",
+          "s": 4.415,
+          "e": 5.021
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 5.021,
+          "e": 5.367
+        },
+        {
+          "word": "chest.",
+          "spoken": "chest.",
+          "s": 5.367,
+          "e": 5.8
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Tubes drain [five liters|5 L] of dark blood per minute into spinning plastic.",
+      "spoken": "Tubes drain five liters of dark blood per minute into spinning plastic.",
+      "s": 5.845,
+      "e": 10.82,
+      "words": [
+        {
+          "word": "Tubes",
+          "spoken": "Tubes",
+          "s": 5.845,
+          "e": 6.267
+        },
+        {
+          "word": "drain",
+          "spoken": "drain",
+          "s": 6.267,
+          "e": 6.688
+        },
+        {
+          "word": "5 L",
+          "spoken": "five liters",
+          "s": 6.688,
+          "e": 7.531
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 7.531,
+          "e": 7.7
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 7.7,
+          "e": 8.037
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 8.037,
+          "e": 8.459
+        },
+        {
+          "word": "per",
+          "spoken": "per",
+          "s": 8.459,
+          "e": 8.712
+        },
+        {
+          "word": "minute",
+          "spoken": "minute",
+          "s": 8.712,
+          "e": 9.218
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 9.218,
+          "e": 9.555
+        },
+        {
+          "word": "spinning",
+          "spoken": "spinning",
+          "s": 9.555,
+          "e": 10.23
+        },
+        {
+          "word": "plastic.",
+          "spoken": "plastic.",
+          "s": 10.23,
+          "e": 10.82
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Blood floods hollow polypropylene fibers packed with [one hundred percent|100%] oxygen.",
+      "spoken": "Blood floods hollow polypropylene fibers packed with one hundred percent oxygen.",
+      "s": 10.865,
+      "e": 16.89,
+      "words": [
+        {
+          "word": "Blood",
+          "spoken": "Blood",
+          "s": 10.865,
+          "e": 11.302
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 11.302,
+          "e": 11.826
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 11.826,
+          "e": 12.349
+        },
+        {
+          "word": "polypropylene",
+          "spoken": "polypropylene",
+          "s": 12.349,
+          "e": 13.485
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 13.485,
+          "e": 14.008
+        },
+        {
+          "word": "packed",
+          "spoken": "packed",
+          "s": 14.008,
+          "e": 14.532
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 14.532,
+          "e": 14.882
+        },
+        {
+          "word": "100%",
+          "spoken": "one hundred percent",
+          "s": 14.882,
+          "e": 16.366
+        },
+        {
+          "word": "oxygen.",
+          "spoken": "oxygen.",
+          "s": 16.366,
+          "e": 16.89
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Pressure gradients slam oxygen through fiber walls, stripping [C O two|CO2] out.",
+      "spoken": "Pressure gradients slam oxygen through fiber walls, stripping C O two out.",
+      "s": 16.935,
+      "e": 22.36,
+      "words": [
+        {
+          "word": "Pressure",
+          "spoken": "Pressure",
+          "s": 16.935,
+          "e": 17.646
+        },
+        {
+          "word": "gradients",
+          "spoken": "gradients",
+          "s": 17.646,
+          "e": 18.447
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 18.447,
+          "e": 18.803
+        },
+        {
+          "word": "oxygen",
+          "spoken": "oxygen",
+          "s": 18.803,
+          "e": 19.336
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 19.336,
+          "e": 19.959
+        },
+        {
+          "word": "fiber",
+          "spoken": "fiber",
+          "s": 19.959,
+          "e": 20.403
+        },
+        {
+          "word": "walls,",
+          "spoken": "walls,",
+          "s": 20.403,
+          "e": 20.848
+        },
+        {
+          "word": "stripping",
+          "spoken": "stripping",
+          "s": 20.848,
+          "e": 21.649
+        },
+        {
+          "word": "CO2",
+          "spoken": "C O two",
+          "s": 21.649,
+          "e": 22.093
+        },
+        {
+          "word": "out.",
+          "spoken": "out.",
+          "s": 22.093,
+          "e": 22.36
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your lungs never inflate; this circuit swaps gases straight inside your blood.",
+      "spoken": "Your lungs never inflate; this circuit swaps gases straight inside your blood.",
+      "s": 22.405,
+      "e": 27.805,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 22.405,
+          "e": 22.737
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 22.737,
+          "e": 23.153
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 23.153,
+          "e": 23.568
+        },
+        {
+          "word": "inflate;",
+          "spoken": "inflate;",
+          "s": 23.568,
+          "e": 24.15
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 24.15,
+          "e": 24.482
+        },
+        {
+          "word": "circuit",
+          "spoken": "circuit",
+          "s": 24.482,
+          "e": 25.063
+        },
+        {
+          "word": "swaps",
+          "spoken": "swaps",
+          "s": 25.063,
+          "e": 25.479
+        },
+        {
+          "word": "gases",
+          "spoken": "gases",
+          "s": 25.479,
+          "e": 25.894
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 25.894,
+          "e": 26.559
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 26.559,
+          "e": 27.057
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 27.057,
+          "e": 27.39
+        },
+        {
+          "word": "blood.",
+          "spoken": "blood.",
+          "s": 27.39,
+          "e": 27.805
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Warmed to [thirty-seven degrees|37°C], scarlet blood surges back into your chest.",
+      "spoken": "Warmed to thirty-seven degrees, scarlet blood surges back into your chest.",
+      "s": 27.85,
+      "e": 33.25,
+      "words": [
+        {
+          "word": "Warmed",
+          "spoken": "Warmed",
+          "s": 27.85,
+          "e": 28.364
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 28.364,
+          "e": 28.536
+        },
+        {
+          "word": "37°C",
+          "spoken": "thirty-seven degrees",
+          "s": 28.536,
+          "e": 30.079
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 30.079,
+          "e": 30.25
+        },
+        {
+          "word": "scarlet",
+          "spoken": "scarlet",
+          "s": 30.25,
+          "e": 30.85
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 30.85,
+          "e": 31.279
+        },
+        {
+          "word": "surges",
+          "spoken": "surges",
+          "s": 31.279,
+          "e": 31.793
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 31.793,
+          "e": 32.136
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 32.136,
+          "e": 32.479
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 32.479,
+          "e": 32.821
+        },
+        {
+          "word": "chest.",
+          "spoken": "chest.",
+          "s": 32.821,
+          "e": 33.25
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "As blood loops back, would you rest frozen lungs or force them to breathe?",
+      "spoken": "As blood loops back, would you rest frozen lungs or force them to breathe?",
+      "s": 33.295,
+      "e": 38.27,
+      "words": [
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 33.295,
+          "e": 33.464
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 33.464,
+          "e": 33.885
+        },
+        {
+          "word": "loops",
+          "spoken": "loops",
+          "s": 33.885,
+          "e": 34.307
+        },
+        {
+          "word": "back,",
+          "spoken": "back,",
+          "s": 34.307,
+          "e": 34.644
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 34.644,
+          "e": 35.066
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.066,
+          "e": 35.319
+        },
+        {
+          "word": "rest",
+          "spoken": "rest",
+          "s": 35.319,
+          "e": 35.656
+        },
+        {
+          "word": "frozen",
+          "spoken": "frozen",
+          "s": 35.656,
+          "e": 36.162
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 36.162,
+          "e": 36.584
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 36.584,
+          "e": 36.752
+        },
+        {
+          "word": "force",
+          "spoken": "force",
+          "s": 36.752,
+          "e": 37.174
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 37.174,
+          "e": 37.511
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 37.511,
+          "e": 37.68
+        },
+        {
+          "word": "breathe?",
+          "spoken": "breathe?",
+          "s": 37.68,
+          "e": 38.27
+        }
+      ]
+    }
+  ]
+}

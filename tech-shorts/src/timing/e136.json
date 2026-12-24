@@ -1,0 +1,545 @@
+{
+  "episode": "e136",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 37.39,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Shockwaves slam your eardrum, snapping ear sensors silent without a sound.",
+      "spoken": "Shockwaves slam your eardrum, snapping ear sensors silent without a sound.",
+      "s": 0,
+      "e": 5.2,
+      "words": [
+        {
+          "word": "Shockwaves",
+          "spoken": "Shockwaves",
+          "s": 0,
+          "e": 0.825
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 0.825,
+          "e": 1.156
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.156,
+          "e": 1.486
+        },
+        {
+          "word": "eardrum,",
+          "spoken": "eardrum,",
+          "s": 1.486,
+          "e": 2.063
+        },
+        {
+          "word": "snapping",
+          "spoken": "snapping",
+          "s": 2.063,
+          "e": 2.724
+        },
+        {
+          "word": "ear",
+          "spoken": "ear",
+          "s": 2.724,
+          "e": 2.971
+        },
+        {
+          "word": "sensors",
+          "spoken": "sensors",
+          "s": 2.971,
+          "e": 3.549
+        },
+        {
+          "word": "silent",
+          "spoken": "silent",
+          "s": 3.549,
+          "e": 4.044
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 4.044,
+          "e": 4.622
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 4.622,
+          "e": 4.787
+        },
+        {
+          "word": "sound.",
+          "spoken": "sound.",
+          "s": 4.787,
+          "e": 5.2
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Three tiny bones hammer [one hundred decibel|100 dB] waves into your spiral cochlea.",
+      "spoken": "Three tiny bones hammer one hundred decibel waves into your spiral cochlea.",
+      "s": 5.245,
+      "e": 11.095,
+      "words": [
+        {
+          "word": "Three",
+          "spoken": "Three",
+          "s": 5.245,
+          "e": 5.709
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 5.709,
+          "e": 6.081
+        },
+        {
+          "word": "bones",
+          "spoken": "bones",
+          "s": 6.081,
+          "e": 6.545
+        },
+        {
+          "word": "hammer",
+          "spoken": "hammer",
+          "s": 6.545,
+          "e": 7.102
+        },
+        {
+          "word": "100 dB",
+          "spoken": "one hundred decibel",
+          "s": 7.102,
+          "e": 8.681
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 8.681,
+          "e": 9.145
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 9.145,
+          "e": 9.516
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.516,
+          "e": 9.888
+        },
+        {
+          "word": "spiral",
+          "spoken": "spiral",
+          "s": 9.888,
+          "e": 10.445
+        },
+        {
+          "word": "cochlea.",
+          "spoken": "cochlea.",
+          "s": 10.445,
+          "e": 11.095
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside the fluid, [sixteen thousand|16,000] hair cells whip violently and snap dark.",
+      "spoken": "Inside the fluid, sixteen thousand hair cells whip violently and snap dark.",
+      "s": 11.14,
+      "e": 16.665,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 11.14,
+          "e": 11.675
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.675,
+          "e": 11.942
+        },
+        {
+          "word": "fluid,",
+          "spoken": "fluid,",
+          "s": 11.942,
+          "e": 12.388
+        },
+        {
+          "word": "16,000",
+          "spoken": "sixteen thousand",
+          "s": 12.388,
+          "e": 13.724
+        },
+        {
+          "word": "hair",
+          "spoken": "hair",
+          "s": 13.724,
+          "e": 14.081
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 14.081,
+          "e": 14.526
+        },
+        {
+          "word": "whip",
+          "spoken": "whip",
+          "s": 14.526,
+          "e": 14.883
+        },
+        {
+          "word": "violently",
+          "spoken": "violently",
+          "s": 14.883,
+          "e": 15.685
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 15.685,
+          "e": 15.952
+        },
+        {
+          "word": "snap",
+          "spoken": "snap",
+          "s": 15.952,
+          "e": 16.309
+        },
+        {
+          "word": "dark.",
+          "spoken": "dark.",
+          "s": 16.309,
+          "e": 16.665
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "That crushed patch goes completely silent, starving your auditory nerve.",
+      "spoken": "That crushed patch goes completely silent, starving your auditory nerve.",
+      "s": 16.71,
+      "e": 21.81,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 16.71,
+          "e": 17.044
+        },
+        {
+          "word": "crushed",
+          "spoken": "crushed",
+          "s": 17.044,
+          "e": 17.63
+        },
+        {
+          "word": "patch",
+          "spoken": "patch",
+          "s": 17.63,
+          "e": 18.048
+        },
+        {
+          "word": "goes",
+          "spoken": "goes",
+          "s": 18.048,
+          "e": 18.382
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 18.382,
+          "e": 19.218
+        },
+        {
+          "word": "silent,",
+          "spoken": "silent,",
+          "s": 19.218,
+          "e": 19.72
+        },
+        {
+          "word": "starving",
+          "spoken": "starving",
+          "s": 19.72,
+          "e": 20.389
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 20.389,
+          "e": 20.723
+        },
+        {
+          "word": "auditory",
+          "spoken": "auditory",
+          "s": 20.723,
+          "e": 21.392
+        },
+        {
+          "word": "nerve.",
+          "spoken": "nerve.",
+          "s": 21.392,
+          "e": 21.81
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "The ringing isn't in your ear—your brain's hearing center flares bright red.",
+      "spoken": "The ringing isn't in your ear—your brain's hearing center flares bright red.",
+      "s": 21.855,
+      "e": 26.93,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 21.855,
+          "e": 22.105
+        },
+        {
+          "word": "ringing",
+          "spoken": "ringing",
+          "s": 22.105,
+          "e": 22.687
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 22.687,
+          "e": 23.02
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 23.02,
+          "e": 23.186
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.186,
+          "e": 23.519
+        },
+        {
+          "word": "ear—your",
+          "spoken": "ear—your",
+          "s": 23.519,
+          "e": 24.101
+        },
+        {
+          "word": "brain's",
+          "spoken": "brain's",
+          "s": 24.101,
+          "e": 24.6
+        },
+        {
+          "word": "hearing",
+          "spoken": "hearing",
+          "s": 24.6,
+          "e": 25.183
+        },
+        {
+          "word": "center",
+          "spoken": "center",
+          "s": 25.183,
+          "e": 25.682
+        },
+        {
+          "word": "flares",
+          "spoken": "flares",
+          "s": 25.682,
+          "e": 26.181
+        },
+        {
+          "word": "bright",
+          "spoken": "bright",
+          "s": 26.181,
+          "e": 26.68
+        },
+        {
+          "word": "red.",
+          "spoken": "red.",
+          "s": 26.68,
+          "e": 26.93
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Panicking at the missing [four thousand hertz|4,000 Hz] gap, it hallucinates a phantom tone.",
+      "spoken": "Panicking at the missing four thousand hertz gap, it hallucinates a phantom tone.",
+      "s": 26.975,
+      "e": 32.525,
+      "words": [
+        {
+          "word": "Panicking",
+          "spoken": "Panicking",
+          "s": 26.975,
+          "e": 27.71
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 27.71,
+          "e": 27.873
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.873,
+          "e": 28.118
+        },
+        {
+          "word": "missing",
+          "spoken": "missing",
+          "s": 28.118,
+          "e": 28.689
+        },
+        {
+          "word": "4,000 Hz",
+          "spoken": "four thousand hertz",
+          "s": 28.689,
+          "e": 30.076
+        },
+        {
+          "word": "gap,",
+          "spoken": "gap,",
+          "s": 30.076,
+          "e": 30.321
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 30.321,
+          "e": 30.485
+        },
+        {
+          "word": "hallucinates",
+          "spoken": "hallucinates",
+          "s": 30.485,
+          "e": 31.464
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 31.464,
+          "e": 31.627
+        },
+        {
+          "word": "phantom",
+          "spoken": "phantom",
+          "s": 31.627,
+          "e": 32.199
+        },
+        {
+          "word": "tone.",
+          "spoken": "tone.",
+          "s": 32.199,
+          "e": 32.525
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "So would you silence the concert now, or let your brain fake the noise?",
+      "spoken": "So would you silence the concert now, or let your brain fake the noise?",
+      "s": 32.615,
+      "e": 37.39,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 32.615,
+          "e": 32.786
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 32.786,
+          "e": 33.212
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 33.212,
+          "e": 33.468
+        },
+        {
+          "word": "silence",
+          "spoken": "silence",
+          "s": 33.468,
+          "e": 34.065
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 34.065,
+          "e": 34.32
+        },
+        {
+          "word": "concert",
+          "spoken": "concert",
+          "s": 34.32,
+          "e": 34.917
+        },
+        {
+          "word": "now,",
+          "spoken": "now,",
+          "s": 34.917,
+          "e": 35.173
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.173,
+          "e": 35.344
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 35.344,
+          "e": 35.599
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 35.599,
+          "e": 35.94
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 35.94,
+          "e": 36.367
+        },
+        {
+          "word": "fake",
+          "spoken": "fake",
+          "s": 36.367,
+          "e": 36.708
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 36.708,
+          "e": 36.964
+        },
+        {
+          "word": "noise?",
+          "spoken": "noise?",
+          "s": 36.964,
+          "e": 37.39
+        }
+      ]
+    }
+  ]
+}

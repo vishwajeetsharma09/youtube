@@ -1,0 +1,563 @@
+{
+  "episode": "e105",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 40.195,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This [two millimeter|2mm] steel mesh saves blocked arteries, yet removes zero cholesterol.",
+      "spoken": "This two millimeter steel mesh saves blocked arteries, yet removes zero cholesterol.",
+      "s": 0,
+      "e": 6.1,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.344
+        },
+        {
+          "word": "2mm",
+          "spoken": "two millimeter",
+          "s": 0.344,
+          "e": 1.461
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 1.461,
+          "e": 1.89
+        },
+        {
+          "word": "mesh",
+          "spoken": "mesh",
+          "s": 1.89,
+          "e": 2.234
+        },
+        {
+          "word": "saves",
+          "spoken": "saves",
+          "s": 2.234,
+          "e": 2.663
+        },
+        {
+          "word": "blocked",
+          "spoken": "blocked",
+          "s": 2.663,
+          "e": 3.265
+        },
+        {
+          "word": "arteries,",
+          "spoken": "arteries,",
+          "s": 3.265,
+          "e": 3.952
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 3.952,
+          "e": 4.21
+        },
+        {
+          "word": "removes",
+          "spoken": "removes",
+          "s": 4.21,
+          "e": 4.811
+        },
+        {
+          "word": "zero",
+          "spoken": "zero",
+          "s": 4.811,
+          "e": 5.155
+        },
+        {
+          "word": "cholesterol.",
+          "spoken": "cholesterol.",
+          "s": 5.155,
+          "e": 6.1
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A hair-thin catheter wedges the collapsed cage into your yellow-plaque pinch.",
+      "spoken": "A hair-thin catheter wedges the collapsed cage into your yellow-plaque pinch.",
+      "s": 6.145,
+      "e": 11.445,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 6.145,
+          "e": 6.308
+        },
+        {
+          "word": "hair-thin",
+          "spoken": "hair-thin",
+          "s": 6.308,
+          "e": 6.96
+        },
+        {
+          "word": "catheter",
+          "spoken": "catheter",
+          "s": 6.96,
+          "e": 7.613
+        },
+        {
+          "word": "wedges",
+          "spoken": "wedges",
+          "s": 7.613,
+          "e": 8.102
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 8.102,
+          "e": 8.347
+        },
+        {
+          "word": "collapsed",
+          "spoken": "collapsed",
+          "s": 8.347,
+          "e": 9.08
+        },
+        {
+          "word": "cage",
+          "spoken": "cage",
+          "s": 9.08,
+          "e": 9.407
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 9.407,
+          "e": 9.733
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.733,
+          "e": 10.059
+        },
+        {
+          "word": "yellow-plaque",
+          "spoken": "yellow-plaque",
+          "s": 10.059,
+          "e": 11.037
+        },
+        {
+          "word": "pinch.",
+          "spoken": "pinch.",
+          "s": 11.037,
+          "e": 11.445
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Fluid pumps at [twelve atmospheres|12 atm], blasting an internal balloon outward.",
+      "spoken": "Fluid pumps at twelve atmospheres, blasting an internal balloon outward.",
+      "s": 11.49,
+      "e": 16.715,
+      "words": [
+        {
+          "word": "Fluid",
+          "spoken": "Fluid",
+          "s": 11.49,
+          "e": 11.905
+        },
+        {
+          "word": "pumps",
+          "spoken": "pumps",
+          "s": 11.905,
+          "e": 12.319
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 12.319,
+          "e": 12.485
+        },
+        {
+          "word": "12 atm",
+          "spoken": "twelve atmospheres",
+          "s": 12.485,
+          "e": 13.895
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 13.895,
+          "e": 14.061
+        },
+        {
+          "word": "blasting",
+          "spoken": "blasting",
+          "s": 14.061,
+          "e": 14.725
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 14.725,
+          "e": 14.89
+        },
+        {
+          "word": "internal",
+          "spoken": "internal",
+          "s": 14.89,
+          "e": 15.554
+        },
+        {
+          "word": "balloon",
+          "spoken": "balloon",
+          "s": 15.554,
+          "e": 16.134
+        },
+        {
+          "word": "outward.",
+          "spoken": "outward.",
+          "s": 16.134,
+          "e": 16.715
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Metal struts lock open, stretching the wall as blood cells surge through.",
+      "spoken": "Metal struts lock open, stretching the wall as blood cells surge through.",
+      "s": 16.76,
+      "e": 21.86,
+      "words": [
+        {
+          "word": "Metal",
+          "spoken": "Metal",
+          "s": 16.76,
+          "e": 17.185
+        },
+        {
+          "word": "struts",
+          "spoken": "struts",
+          "s": 17.185,
+          "e": 17.695
+        },
+        {
+          "word": "lock",
+          "spoken": "lock",
+          "s": 17.695,
+          "e": 18.035
+        },
+        {
+          "word": "open,",
+          "spoken": "open,",
+          "s": 18.035,
+          "e": 18.375
+        },
+        {
+          "word": "stretching",
+          "spoken": "stretching",
+          "s": 18.375,
+          "e": 19.225
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 19.225,
+          "e": 19.48
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 19.48,
+          "e": 19.82
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 19.82,
+          "e": 19.99
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 19.99,
+          "e": 20.415
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 20.415,
+          "e": 20.84
+        },
+        {
+          "word": "surge",
+          "spoken": "surge",
+          "s": 20.84,
+          "e": 21.265
+        },
+        {
+          "word": "through.",
+          "spoken": "through.",
+          "s": 21.265,
+          "e": 21.86
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Nothing gets vacuumed—the balloon crushes hardened plaque flat like wet concrete.",
+      "spoken": "Nothing gets vacuumed—the balloon crushes hardened plaque flat like wet concrete.",
+      "s": 21.905,
+      "e": 27.555,
+      "words": [
+        {
+          "word": "Nothing",
+          "spoken": "Nothing",
+          "s": 21.905,
+          "e": 22.478
+        },
+        {
+          "word": "gets",
+          "spoken": "gets",
+          "s": 22.478,
+          "e": 22.806
+        },
+        {
+          "word": "vacuumed—the",
+          "spoken": "vacuumed—the",
+          "s": 22.806,
+          "e": 23.706
+        },
+        {
+          "word": "balloon",
+          "spoken": "balloon",
+          "s": 23.706,
+          "e": 24.28
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 24.28,
+          "e": 24.853
+        },
+        {
+          "word": "hardened",
+          "spoken": "hardened",
+          "s": 24.853,
+          "e": 25.508
+        },
+        {
+          "word": "plaque",
+          "spoken": "plaque",
+          "s": 25.508,
+          "e": 25.999
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 25.999,
+          "e": 26.327
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 26.327,
+          "e": 26.654
+        },
+        {
+          "word": "wet",
+          "spoken": "wet",
+          "s": 26.654,
+          "e": 26.9
+        },
+        {
+          "word": "concrete.",
+          "spoken": "concrete.",
+          "s": 26.9,
+          "e": 27.555
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "The deflated balloon exits, leaving permanent scaffolding your endothelial cells turn into living pipe.",
+      "spoken": "The deflated balloon exits, leaving permanent scaffolding your endothelial cells turn into living pipe.",
+      "s": 27.6,
+      "e": 34.85,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 27.6,
+          "e": 27.847
+        },
+        {
+          "word": "deflated",
+          "spoken": "deflated",
+          "s": 27.847,
+          "e": 28.506
+        },
+        {
+          "word": "balloon",
+          "spoken": "balloon",
+          "s": 28.506,
+          "e": 29.083
+        },
+        {
+          "word": "exits,",
+          "spoken": "exits,",
+          "s": 29.083,
+          "e": 29.495
+        },
+        {
+          "word": "leaving",
+          "spoken": "leaving",
+          "s": 29.495,
+          "e": 30.072
+        },
+        {
+          "word": "permanent",
+          "spoken": "permanent",
+          "s": 30.072,
+          "e": 30.813
+        },
+        {
+          "word": "scaffolding",
+          "spoken": "scaffolding",
+          "s": 30.813,
+          "e": 31.719
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 31.719,
+          "e": 32.049
+        },
+        {
+          "word": "endothelial",
+          "spoken": "endothelial",
+          "s": 32.049,
+          "e": 32.955
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 32.955,
+          "e": 33.367
+        },
+        {
+          "word": "turn",
+          "spoken": "turn",
+          "s": 33.367,
+          "e": 33.697
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 33.697,
+          "e": 34.026
+        },
+        {
+          "word": "living",
+          "spoken": "living",
+          "s": 34.026,
+          "e": 34.52
+        },
+        {
+          "word": "pipe.",
+          "spoken": "pipe.",
+          "s": 34.52,
+          "e": 34.85
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Would you leave crushed cholesterol behind steel, or demand surgeons cut it out?",
+      "spoken": "Would you leave crushed cholesterol behind steel, or demand surgeons cut it out?",
+      "s": 34.895,
+      "e": 40.195,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 34.895,
+          "e": 35.297
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.297,
+          "e": 35.537
+        },
+        {
+          "word": "leave",
+          "spoken": "leave",
+          "s": 35.537,
+          "e": 35.939
+        },
+        {
+          "word": "crushed",
+          "spoken": "crushed",
+          "s": 35.939,
+          "e": 36.501
+        },
+        {
+          "word": "cholesterol",
+          "spoken": "cholesterol",
+          "s": 36.501,
+          "e": 37.384
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 37.384,
+          "e": 37.866
+        },
+        {
+          "word": "steel,",
+          "spoken": "steel,",
+          "s": 37.866,
+          "e": 38.268
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 38.268,
+          "e": 38.428
+        },
+        {
+          "word": "demand",
+          "spoken": "demand",
+          "s": 38.428,
+          "e": 38.91
+        },
+        {
+          "word": "surgeons",
+          "spoken": "surgeons",
+          "s": 38.91,
+          "e": 39.553
+        },
+        {
+          "word": "cut",
+          "spoken": "cut",
+          "s": 39.553,
+          "e": 39.793
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 39.793,
+          "e": 39.954
+        },
+        {
+          "word": "out?",
+          "spoken": "out?",
+          "s": 39.954,
+          "e": 40.195
+        }
+      ]
+    }
+  ]
+}

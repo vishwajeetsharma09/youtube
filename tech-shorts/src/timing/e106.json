@@ -1,0 +1,566 @@
+{
+  "episode": "e106",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.89,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This [eight-millimeter|8mm] tube wedges past vocal cords as anesthesia paralyzes your diaphragm.",
+      "spoken": "This eight-millimeter tube wedges past vocal cords as anesthesia paralyzes your diaphragm.",
+      "s": 0,
+      "e": 7.1,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.369
+        },
+        {
+          "word": "8mm",
+          "spoken": "eight-millimeter",
+          "s": 0.369,
+          "e": 1.752
+        },
+        {
+          "word": "tube",
+          "spoken": "tube",
+          "s": 1.752,
+          "e": 2.121
+        },
+        {
+          "word": "wedges",
+          "spoken": "wedges",
+          "s": 2.121,
+          "e": 2.674
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 2.674,
+          "e": 3.043
+        },
+        {
+          "word": "vocal",
+          "spoken": "vocal",
+          "s": 3.043,
+          "e": 3.504
+        },
+        {
+          "word": "cords",
+          "spoken": "cords",
+          "s": 3.504,
+          "e": 3.965
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 3.965,
+          "e": 4.149
+        },
+        {
+          "word": "anesthesia",
+          "spoken": "anesthesia",
+          "s": 4.149,
+          "e": 5.071
+        },
+        {
+          "word": "paralyzes",
+          "spoken": "paralyzes",
+          "s": 5.071,
+          "e": 5.901
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 5.901,
+          "e": 6.27
+        },
+        {
+          "word": "diaphragm.",
+          "spoken": "diaphragm.",
+          "s": 6.27,
+          "e": 7.1
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A steel blade lifts your jaw as your limp tongue plugs it.",
+      "spoken": "A steel blade lifts your jaw as your limp tongue plugs it.",
+      "s": 7.145,
+      "e": 11.12,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 7.145,
+          "e": 7.314
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 7.314,
+          "e": 7.737
+        },
+        {
+          "word": "blade",
+          "spoken": "blade",
+          "s": 7.737,
+          "e": 8.16
+        },
+        {
+          "word": "lifts",
+          "spoken": "lifts",
+          "s": 8.16,
+          "e": 8.583
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.583,
+          "e": 8.921
+        },
+        {
+          "word": "jaw",
+          "spoken": "jaw",
+          "s": 8.921,
+          "e": 9.175
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 9.175,
+          "e": 9.344
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.344,
+          "e": 9.682
+        },
+        {
+          "word": "limp",
+          "spoken": "limp",
+          "s": 9.682,
+          "e": 10.021
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 10.021,
+          "e": 10.528
+        },
+        {
+          "word": "plugs",
+          "spoken": "plugs",
+          "s": 10.528,
+          "e": 10.951
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 10.951,
+          "e": 11.12
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "The tube threads past vocal cords into your trachea.",
+      "spoken": "The tube threads past vocal cords into your trachea.",
+      "s": 11.165,
+      "e": 14.865,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 11.165,
+          "e": 11.423
+        },
+        {
+          "word": "tube",
+          "spoken": "tube",
+          "s": 11.423,
+          "e": 11.767
+        },
+        {
+          "word": "threads",
+          "spoken": "threads",
+          "s": 11.767,
+          "e": 12.37
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 12.37,
+          "e": 12.714
+        },
+        {
+          "word": "vocal",
+          "spoken": "vocal",
+          "s": 12.714,
+          "e": 13.144
+        },
+        {
+          "word": "cords",
+          "spoken": "cords",
+          "s": 13.144,
+          "e": 13.574
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 13.574,
+          "e": 13.918
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.918,
+          "e": 14.263
+        },
+        {
+          "word": "trachea.",
+          "spoken": "trachea.",
+          "s": 14.263,
+          "e": 14.865
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "A syringe injects [ten milliliters|10 mL] of air, inflating a cuff.",
+      "spoken": "A syringe injects ten milliliters of air, inflating a cuff.",
+      "s": 14.91,
+      "e": 19.235,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 14.91,
+          "e": 15.083
+        },
+        {
+          "word": "syringe",
+          "spoken": "syringe",
+          "s": 15.083,
+          "e": 15.688
+        },
+        {
+          "word": "injects",
+          "spoken": "injects",
+          "s": 15.688,
+          "e": 16.294
+        },
+        {
+          "word": "10 mL",
+          "spoken": "ten milliliters",
+          "s": 16.294,
+          "e": 17.505
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 17.505,
+          "e": 17.678
+        },
+        {
+          "word": "air,",
+          "spoken": "air,",
+          "s": 17.678,
+          "e": 17.937
+        },
+        {
+          "word": "inflating",
+          "spoken": "inflating",
+          "s": 17.937,
+          "e": 18.716
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 18.716,
+          "e": 18.889
+        },
+        {
+          "word": "cuff.",
+          "spoken": "cuff.",
+          "s": 18.889,
+          "e": 19.235
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "That balloon seals your trachea so ventilators pump oxygen inside.",
+      "spoken": "That balloon seals your trachea so ventilators pump oxygen inside.",
+      "s": 19.28,
+      "e": 24.33,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 19.28,
+          "e": 19.641
+        },
+        {
+          "word": "balloon",
+          "spoken": "balloon",
+          "s": 19.641,
+          "e": 20.272
+        },
+        {
+          "word": "seals",
+          "spoken": "seals",
+          "s": 20.272,
+          "e": 20.723
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 20.723,
+          "e": 21.084
+        },
+        {
+          "word": "trachea",
+          "spoken": "trachea",
+          "s": 21.084,
+          "e": 21.715
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 21.715,
+          "e": 21.895
+        },
+        {
+          "word": "ventilators",
+          "spoken": "ventilators",
+          "s": 21.895,
+          "e": 22.887
+        },
+        {
+          "word": "pump",
+          "spoken": "pump",
+          "s": 22.887,
+          "e": 23.248
+        },
+        {
+          "word": "oxygen",
+          "spoken": "oxygen",
+          "s": 23.248,
+          "e": 23.789
+        },
+        {
+          "word": "inside.",
+          "spoken": "inside.",
+          "s": 23.789,
+          "e": 24.33
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Without it, stomach acid floods straight into your lungs.",
+      "spoken": "Without it, stomach acid floods straight into your lungs.",
+      "s": 24.375,
+      "e": 28.075,
+      "words": [
+        {
+          "word": "Without",
+          "spoken": "Without",
+          "s": 24.375,
+          "e": 24.926
+        },
+        {
+          "word": "it,",
+          "spoken": "it,",
+          "s": 24.926,
+          "e": 25.084
+        },
+        {
+          "word": "stomach",
+          "spoken": "stomach",
+          "s": 25.084,
+          "e": 25.635
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 25.635,
+          "e": 25.949
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 25.949,
+          "e": 26.422
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 26.422,
+          "e": 27.052
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 27.052,
+          "e": 27.366
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 27.366,
+          "e": 27.681
+        },
+        {
+          "word": "lungs.",
+          "spoken": "lungs.",
+          "s": 27.681,
+          "e": 28.075
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "[Twenty-five centimeters|25 cm] of water pressure seals without crushing tissue.",
+      "spoken": "Twenty-five centimeters of water pressure seals without crushing tissue.",
+      "s": 28.12,
+      "e": 33.145,
+      "words": [
+        {
+          "word": "25 cm",
+          "spoken": "Twenty-five centimeters",
+          "s": 28.12,
+          "e": 29.822
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 29.822,
+          "e": 29.984
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 29.984,
+          "e": 30.389
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 30.389,
+          "e": 31.038
+        },
+        {
+          "word": "seals",
+          "spoken": "seals",
+          "s": 31.038,
+          "e": 31.443
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 31.443,
+          "e": 32.01
+        },
+        {
+          "word": "crushing",
+          "spoken": "crushing",
+          "s": 32.01,
+          "e": 32.659
+        },
+        {
+          "word": "tissue.",
+          "spoken": "tissue.",
+          "s": 32.659,
+          "e": 33.145
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Choose your safeguard: trust that fragile air cuff, or face anesthesia cuffless.",
+      "spoken": "Choose your safeguard: trust that fragile air cuff, or face anesthesia cuffless.",
+      "s": 33.19,
+      "e": 38.89,
+      "words": [
+        {
+          "word": "Choose",
+          "spoken": "Choose",
+          "s": 33.19,
+          "e": 33.708
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 33.708,
+          "e": 34.054
+        },
+        {
+          "word": "safeguard:",
+          "spoken": "safeguard:",
+          "s": 34.054,
+          "e": 34.831
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 34.831,
+          "e": 35.263
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 35.263,
+          "e": 35.608
+        },
+        {
+          "word": "fragile",
+          "spoken": "fragile",
+          "s": 35.608,
+          "e": 36.213
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 36.213,
+          "e": 36.472
+        },
+        {
+          "word": "cuff,",
+          "spoken": "cuff,",
+          "s": 36.472,
+          "e": 36.817
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 36.817,
+          "e": 36.99
+        },
+        {
+          "word": "face",
+          "spoken": "face",
+          "s": 36.99,
+          "e": 37.335
+        },
+        {
+          "word": "anesthesia",
+          "spoken": "anesthesia",
+          "s": 37.335,
+          "e": 38.199
+        },
+        {
+          "word": "cuffless.",
+          "spoken": "cuffless.",
+          "s": 38.199,
+          "e": 38.89
+        }
+      ]
+    }
+  ]
+}

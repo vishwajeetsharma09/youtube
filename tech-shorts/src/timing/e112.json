@@ -1,0 +1,584 @@
+{
+  "episode": "e112",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 37.86,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your facial bones lock like concrete, yet open-mouth air caves your skull inward.",
+      "spoken": "Your facial bones lock like concrete, yet open-mouth air caves your skull inward.",
+      "s": 0,
+      "e": 5.725,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.347
+        },
+        {
+          "word": "facial",
+          "spoken": "facial",
+          "s": 0.347,
+          "e": 0.867
+        },
+        {
+          "word": "bones",
+          "spoken": "bones",
+          "s": 0.867,
+          "e": 1.301
+        },
+        {
+          "word": "lock",
+          "spoken": "lock",
+          "s": 1.301,
+          "e": 1.648
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 1.648,
+          "e": 1.995
+        },
+        {
+          "word": "concrete,",
+          "spoken": "concrete,",
+          "s": 1.995,
+          "e": 2.689
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.689,
+          "e": 2.949
+        },
+        {
+          "word": "open-mouth",
+          "spoken": "open-mouth",
+          "s": 2.949,
+          "e": 3.73
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 3.73,
+          "e": 3.99
+        },
+        {
+          "word": "caves",
+          "spoken": "caves",
+          "s": 3.99,
+          "e": 4.424
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 4.424,
+          "e": 4.771
+        },
+        {
+          "word": "skull",
+          "spoken": "skull",
+          "s": 4.771,
+          "e": 5.205
+        },
+        {
+          "word": "inward.",
+          "spoken": "inward.",
+          "s": 5.205,
+          "e": 5.725
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Sealed lips route glowing blue air across [twenty thousand|20,000] breaths.",
+      "spoken": "Sealed lips route glowing blue air across twenty thousand breaths.",
+      "s": 5.77,
+      "e": 10.12,
+      "words": [
+        {
+          "word": "Sealed",
+          "spoken": "Sealed",
+          "s": 5.77,
+          "e": 6.236
+        },
+        {
+          "word": "lips",
+          "spoken": "lips",
+          "s": 6.236,
+          "e": 6.547
+        },
+        {
+          "word": "route",
+          "spoken": "route",
+          "s": 6.547,
+          "e": 6.935
+        },
+        {
+          "word": "glowing",
+          "spoken": "glowing",
+          "s": 6.935,
+          "e": 7.479
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 7.479,
+          "e": 7.79
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 7.79,
+          "e": 8.023
+        },
+        {
+          "word": "across",
+          "spoken": "across",
+          "s": 8.023,
+          "e": 8.489
+        },
+        {
+          "word": "20,000",
+          "spoken": "twenty thousand",
+          "s": 8.489,
+          "e": 9.576
+        },
+        {
+          "word": "breaths.",
+          "spoken": "breaths.",
+          "s": 9.576,
+          "e": 10.12
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside, [eight|8] tongue muscles brace your palate like a scaffold.",
+      "spoken": "Inside, eight tongue muscles brace your palate like a scaffold.",
+      "s": 10.165,
+      "e": 14.49,
+      "words": [
+        {
+          "word": "Inside,",
+          "spoken": "Inside,",
+          "s": 10.165,
+          "e": 10.655
+        },
+        {
+          "word": "8",
+          "spoken": "eight",
+          "s": 10.655,
+          "e": 11.063
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 11.063,
+          "e": 11.552
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 11.552,
+          "e": 12.123
+        },
+        {
+          "word": "brace",
+          "spoken": "brace",
+          "s": 12.123,
+          "e": 12.532
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 12.532,
+          "e": 12.858
+        },
+        {
+          "word": "palate",
+          "spoken": "palate",
+          "s": 12.858,
+          "e": 13.348
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 13.348,
+          "e": 13.674
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 13.674,
+          "e": 13.837
+        },
+        {
+          "word": "scaffold.",
+          "spoken": "scaffold.",
+          "s": 13.837,
+          "e": 14.49
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Glowing red air hijacks your mouth, dropping that tongue flat.",
+      "spoken": "Glowing red air hijacks your mouth, dropping that tongue flat.",
+      "s": 14.535,
+      "e": 18.91,
+      "words": [
+        {
+          "word": "Glowing",
+          "spoken": "Glowing",
+          "s": 14.535,
+          "e": 15.135
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 15.135,
+          "e": 15.393
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 15.393,
+          "e": 15.65
+        },
+        {
+          "word": "hijacks",
+          "spoken": "hijacks",
+          "s": 15.65,
+          "e": 16.251
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 16.251,
+          "e": 16.594
+        },
+        {
+          "word": "mouth,",
+          "spoken": "mouth,",
+          "s": 16.594,
+          "e": 17.023
+        },
+        {
+          "word": "dropping",
+          "spoken": "dropping",
+          "s": 17.023,
+          "e": 17.709
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 17.709,
+          "e": 18.052
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 18.052,
+          "e": 18.567
+        },
+        {
+          "word": "flat.",
+          "spoken": "flat.",
+          "s": 18.567,
+          "e": 18.91
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Unopposed cheek muscles clamp inward like a vise on [sixteen|16] teeth.",
+      "spoken": "Unopposed cheek muscles clamp inward like a vise on sixteen teeth.",
+      "s": 18.955,
+      "e": 23.83,
+      "words": [
+        {
+          "word": "Unopposed",
+          "spoken": "Unopposed",
+          "s": 18.955,
+          "e": 19.738
+        },
+        {
+          "word": "cheek",
+          "spoken": "cheek",
+          "s": 19.738,
+          "e": 20.174
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 20.174,
+          "e": 20.783
+        },
+        {
+          "word": "clamp",
+          "spoken": "clamp",
+          "s": 20.783,
+          "e": 21.218
+        },
+        {
+          "word": "inward",
+          "spoken": "inward",
+          "s": 21.218,
+          "e": 21.741
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 21.741,
+          "e": 22.089
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 22.089,
+          "e": 22.263
+        },
+        {
+          "word": "vise",
+          "spoken": "vise",
+          "s": 22.263,
+          "e": 22.611
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 22.611,
+          "e": 22.785
+        },
+        {
+          "word": "16",
+          "spoken": "sixteen",
+          "s": 22.785,
+          "e": 23.395
+        },
+        {
+          "word": "teeth.",
+          "spoken": "teeth.",
+          "s": 23.395,
+          "e": 23.83
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Your palate narrows, teeth crowd, and [fourteen|14] facial bones shift.",
+      "spoken": "Your palate narrows, teeth crowd, and fourteen facial bones shift.",
+      "s": 23.875,
+      "e": 28.35,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 23.875,
+          "e": 24.206
+        },
+        {
+          "word": "palate",
+          "spoken": "palate",
+          "s": 24.206,
+          "e": 24.704
+        },
+        {
+          "word": "narrows,",
+          "spoken": "narrows,",
+          "s": 24.704,
+          "e": 25.284
+        },
+        {
+          "word": "teeth",
+          "spoken": "teeth",
+          "s": 25.284,
+          "e": 25.698
+        },
+        {
+          "word": "crowd,",
+          "spoken": "crowd,",
+          "s": 25.698,
+          "e": 26.113
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 26.113,
+          "e": 26.361
+        },
+        {
+          "word": "14",
+          "spoken": "fourteen",
+          "s": 26.361,
+          "e": 27.024
+        },
+        {
+          "word": "facial",
+          "spoken": "facial",
+          "s": 27.024,
+          "e": 27.521
+        },
+        {
+          "word": "bones",
+          "spoken": "bones",
+          "s": 27.521,
+          "e": 27.936
+        },
+        {
+          "word": "shift.",
+          "spoken": "shift.",
+          "s": 27.936,
+          "e": 28.35
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Over years, your lower jaw swings backward, recessing your chin.",
+      "spoken": "Over years, your lower jaw swings backward, recessing your chin.",
+      "s": 28.395,
+      "e": 33.02,
+      "words": [
+        {
+          "word": "Over",
+          "spoken": "Over",
+          "s": 28.395,
+          "e": 28.751
+        },
+        {
+          "word": "years,",
+          "spoken": "years,",
+          "s": 28.751,
+          "e": 29.195
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 29.195,
+          "e": 29.551
+        },
+        {
+          "word": "lower",
+          "spoken": "lower",
+          "s": 29.551,
+          "e": 29.996
+        },
+        {
+          "word": "jaw",
+          "spoken": "jaw",
+          "s": 29.996,
+          "e": 30.263
+        },
+        {
+          "word": "swings",
+          "spoken": "swings",
+          "s": 30.263,
+          "e": 30.796
+        },
+        {
+          "word": "backward,",
+          "spoken": "backward,",
+          "s": 30.796,
+          "e": 31.508
+        },
+        {
+          "word": "recessing",
+          "spoken": "recessing",
+          "s": 31.508,
+          "e": 32.308
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 32.308,
+          "e": 32.664
+        },
+        {
+          "word": "chin.",
+          "spoken": "chin.",
+          "s": 32.664,
+          "e": 33.02
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So can tongue posture reshape concrete bone, or is it genetics?",
+      "spoken": "So can tongue posture reshape concrete bone, or is it genetics?",
+      "s": 33.11,
+      "e": 37.86,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 33.11,
+          "e": 33.296
+        },
+        {
+          "word": "can",
+          "spoken": "can",
+          "s": 33.296,
+          "e": 33.576
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 33.576,
+          "e": 34.135
+        },
+        {
+          "word": "posture",
+          "spoken": "posture",
+          "s": 34.135,
+          "e": 34.786
+        },
+        {
+          "word": "reshape",
+          "spoken": "reshape",
+          "s": 34.786,
+          "e": 35.438
+        },
+        {
+          "word": "concrete",
+          "spoken": "concrete",
+          "s": 35.438,
+          "e": 36.184
+        },
+        {
+          "word": "bone,",
+          "spoken": "bone,",
+          "s": 36.184,
+          "e": 36.556
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 36.556,
+          "e": 36.742
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 36.742,
+          "e": 36.929
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 36.929,
+          "e": 37.115
+        },
+        {
+          "word": "genetics?",
+          "spoken": "genetics?",
+          "s": 37.115,
+          "e": 37.86
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "episode": "e123",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 39.41,
+  "lines": [
+    {
+      "index": 0,
+      "text": "One hit slams your floating brain twice without cracking any bone.",
+      "spoken": "One hit slams your floating brain twice without cracking any bone.",
+      "s": 0,
+      "e": 4.775,
+      "words": [
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 0,
+          "e": 0.26
+        },
+        {
+          "word": "hit",
+          "spoken": "hit",
+          "s": 0.26,
+          "e": 0.521
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 0.521,
+          "e": 0.955
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.955,
+          "e": 1.302
+        },
+        {
+          "word": "floating",
+          "spoken": "floating",
+          "s": 1.302,
+          "e": 1.997
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 1.997,
+          "e": 2.431
+        },
+        {
+          "word": "twice",
+          "spoken": "twice",
+          "s": 2.431,
+          "e": 2.865
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 2.865,
+          "e": 3.473
+        },
+        {
+          "word": "cracking",
+          "spoken": "cracking",
+          "s": 3.473,
+          "e": 4.167
+        },
+        {
+          "word": "any",
+          "spoken": "any",
+          "s": 4.167,
+          "e": 4.428
+        },
+        {
+          "word": "bone.",
+          "spoken": "bone.",
+          "s": 4.428,
+          "e": 4.775
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Suspended in blue fluid, pink tissue rockets into the front wall.",
+      "spoken": "Suspended in blue fluid, pink tissue rockets into the front wall.",
+      "s": 4.82,
+      "e": 9.72,
+      "words": [
+        {
+          "word": "Suspended",
+          "spoken": "Suspended",
+          "s": 4.82,
+          "e": 5.652
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 5.652,
+          "e": 5.837
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 5.837,
+          "e": 6.207
+        },
+        {
+          "word": "fluid,",
+          "spoken": "fluid,",
+          "s": 6.207,
+          "e": 6.669
+        },
+        {
+          "word": "pink",
+          "spoken": "pink",
+          "s": 6.669,
+          "e": 7.039
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 7.039,
+          "e": 7.594
+        },
+        {
+          "word": "rockets",
+          "spoken": "rockets",
+          "s": 7.594,
+          "e": 8.241
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 8.241,
+          "e": 8.611
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 8.611,
+          "e": 8.888
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 8.888,
+          "e": 9.35
+        },
+        {
+          "word": "wall.",
+          "spoken": "wall.",
+          "s": 9.35,
+          "e": 9.72
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "It rebounds backward, slamming the opposite side in [fifty milliseconds|50ms].",
+      "spoken": "It rebounds backward, slamming the opposite side in fifty milliseconds.",
+      "s": 9.765,
+      "e": 14.815,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 9.765,
+          "e": 9.928
+        },
+        {
+          "word": "rebounds",
+          "spoken": "rebounds",
+          "s": 9.928,
+          "e": 10.58
+        },
+        {
+          "word": "backward,",
+          "spoken": "backward,",
+          "s": 10.58,
+          "e": 11.231
+        },
+        {
+          "word": "slamming",
+          "spoken": "slamming",
+          "s": 11.231,
+          "e": 11.883
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.883,
+          "e": 12.127
+        },
+        {
+          "word": "opposite",
+          "spoken": "opposite",
+          "s": 12.127,
+          "e": 12.779
+        },
+        {
+          "word": "side",
+          "spoken": "side",
+          "s": 12.779,
+          "e": 13.105
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 13.105,
+          "e": 13.267
+        },
+        {
+          "word": "50ms",
+          "spoken": "fifty milliseconds",
+          "s": 13.267,
+          "e": 14.652
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 14.652,
+          "e": 14.815
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Sharp front bony ridges bruise soft tissue on both strikes.",
+      "spoken": "Sharp front bony ridges bruise soft tissue on both strikes.",
+      "s": 14.86,
+      "e": 18.985,
+      "words": [
+        {
+          "word": "Sharp",
+          "spoken": "Sharp",
+          "s": 14.86,
+          "e": 15.281
+        },
+        {
+          "word": "front",
+          "spoken": "front",
+          "s": 15.281,
+          "e": 15.702
+        },
+        {
+          "word": "bony",
+          "spoken": "bony",
+          "s": 15.702,
+          "e": 16.039
+        },
+        {
+          "word": "ridges",
+          "spoken": "ridges",
+          "s": 16.039,
+          "e": 16.544
+        },
+        {
+          "word": "bruise",
+          "spoken": "bruise",
+          "s": 16.544,
+          "e": 17.049
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 17.049,
+          "e": 17.386
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 17.386,
+          "e": 17.891
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 17.891,
+          "e": 18.059
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 18.059,
+          "e": 18.396
+        },
+        {
+          "word": "strikes.",
+          "spoken": "strikes.",
+          "s": 18.396,
+          "e": 18.985
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Nothing straps it down, so yellow nerve wires stretch like rubber.",
+      "spoken": "Nothing straps it down, so yellow nerve wires stretch like rubber.",
+      "s": 19.03,
+      "e": 23.68,
+      "words": [
+        {
+          "word": "Nothing",
+          "spoken": "Nothing",
+          "s": 19.03,
+          "e": 19.633
+        },
+        {
+          "word": "straps",
+          "spoken": "straps",
+          "s": 19.633,
+          "e": 20.149
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 20.149,
+          "e": 20.322
+        },
+        {
+          "word": "down,",
+          "spoken": "down,",
+          "s": 20.322,
+          "e": 20.666
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 20.666,
+          "e": 20.838
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 20.838,
+          "e": 21.355
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 21.355,
+          "e": 21.786
+        },
+        {
+          "word": "wires",
+          "spoken": "wires",
+          "s": 21.786,
+          "e": 22.216
+        },
+        {
+          "word": "stretch",
+          "spoken": "stretch",
+          "s": 22.216,
+          "e": 22.819
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 22.819,
+          "e": 23.163
+        },
+        {
+          "word": "rubber.",
+          "spoken": "rubber.",
+          "s": 23.163,
+          "e": 23.68
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Stretched membranes tear open, leaking red potassium and purple calcium ions.",
+      "spoken": "Stretched membranes tear open, leaking red potassium and purple calcium ions.",
+      "s": 23.725,
+      "e": 29.625,
+      "words": [
+        {
+          "word": "Stretched",
+          "spoken": "Stretched",
+          "s": 23.725,
+          "e": 24.542
+        },
+        {
+          "word": "membranes",
+          "spoken": "membranes",
+          "s": 24.542,
+          "e": 25.359
+        },
+        {
+          "word": "tear",
+          "spoken": "tear",
+          "s": 25.359,
+          "e": 25.722
+        },
+        {
+          "word": "open,",
+          "spoken": "open,",
+          "s": 25.722,
+          "e": 26.085
+        },
+        {
+          "word": "leaking",
+          "spoken": "leaking",
+          "s": 26.085,
+          "e": 26.72
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 26.72,
+          "e": 26.993
+        },
+        {
+          "word": "potassium",
+          "spoken": "potassium",
+          "s": 26.993,
+          "e": 27.81
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 27.81,
+          "e": 28.082
+        },
+        {
+          "word": "purple",
+          "spoken": "purple",
+          "s": 28.082,
+          "e": 28.627
+        },
+        {
+          "word": "calcium",
+          "spoken": "calcium",
+          "s": 28.627,
+          "e": 29.262
+        },
+        {
+          "word": "ions.",
+          "spoken": "ions.",
+          "s": 29.262,
+          "e": 29.625
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "That chemical flood jams electrical signals, forcing a temporary shutdown.",
+      "spoken": "That chemical flood jams electrical signals, forcing a temporary shutdown.",
+      "s": 29.67,
+      "e": 35.32,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 29.67,
+          "e": 30.023
+        },
+        {
+          "word": "chemical",
+          "spoken": "chemical",
+          "s": 30.023,
+          "e": 30.729
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 30.729,
+          "e": 31.171
+        },
+        {
+          "word": "jams",
+          "spoken": "jams",
+          "s": 31.171,
+          "e": 31.524
+        },
+        {
+          "word": "electrical",
+          "spoken": "electrical",
+          "s": 31.524,
+          "e": 32.407
+        },
+        {
+          "word": "signals,",
+          "spoken": "signals,",
+          "s": 32.407,
+          "e": 33.025
+        },
+        {
+          "word": "forcing",
+          "spoken": "forcing",
+          "s": 33.025,
+          "e": 33.643
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 33.643,
+          "e": 33.819
+        },
+        {
+          "word": "temporary",
+          "spoken": "temporary",
+          "s": 33.819,
+          "e": 34.614
+        },
+        {
+          "word": "shutdown.",
+          "spoken": "shutdown.",
+          "s": 34.614,
+          "e": 35.32
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So would you risk a second hit before your brain resets?",
+      "spoken": "So would you risk a second hit before your brain resets?",
+      "s": 35.41,
+      "e": 39.41,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 35.41,
+          "e": 35.584
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 35.584,
+          "e": 36.019
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 36.019,
+          "e": 36.28
+        },
+        {
+          "word": "risk",
+          "spoken": "risk",
+          "s": 36.28,
+          "e": 36.627
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 36.627,
+          "e": 36.801
+        },
+        {
+          "word": "second",
+          "spoken": "second",
+          "s": 36.801,
+          "e": 37.323
+        },
+        {
+          "word": "hit",
+          "spoken": "hit",
+          "s": 37.323,
+          "e": 37.584
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 37.584,
+          "e": 38.106
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 38.106,
+          "e": 38.453
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 38.453,
+          "e": 38.888
+        },
+        {
+          "word": "resets?",
+          "spoken": "resets?",
+          "s": 38.888,
+          "e": 39.41
+        }
+      ]
+    }
+  ]
+}

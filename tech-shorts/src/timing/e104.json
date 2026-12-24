@@ -1,0 +1,554 @@
+{
+  "episode": "e104",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 40.49,
+  "lines": [
+    {
+      "index": 0,
+      "text": "A [hundred-grand|$100,000] bionic claw crushes raw eggs; your bare fingers cradle them.",
+      "spoken": "A hundred-grand bionic claw crushes raw eggs; your bare fingers cradle them.",
+      "s": 0,
+      "e": 5.7,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 0,
+          "e": 0.181
+        },
+        {
+          "word": "$100,000",
+          "spoken": "hundred-grand",
+          "s": 0.181,
+          "e": 1.267
+        },
+        {
+          "word": "bionic",
+          "spoken": "bionic",
+          "s": 1.267,
+          "e": 1.81
+        },
+        {
+          "word": "claw",
+          "spoken": "claw",
+          "s": 1.81,
+          "e": 2.171
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 2.171,
+          "e": 2.805
+        },
+        {
+          "word": "raw",
+          "spoken": "raw",
+          "s": 2.805,
+          "e": 3.076
+        },
+        {
+          "word": "eggs;",
+          "spoken": "eggs;",
+          "s": 3.076,
+          "e": 3.438
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.438,
+          "e": 3.8
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "s": 3.8,
+          "e": 4.162
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 4.162,
+          "e": 4.795
+        },
+        {
+          "word": "cradle",
+          "spoken": "cradle",
+          "s": 4.795,
+          "e": 5.338
+        },
+        {
+          "word": "them.",
+          "spoken": "them.",
+          "s": 5.338,
+          "e": 5.7
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Peel back skin—white tendon cables wire hollow finger joints.",
+      "spoken": "Peel back skin—white tendon cables wire hollow finger joints.",
+      "s": 5.745,
+      "e": 10.695,
+      "words": [
+        {
+          "word": "Peel",
+          "spoken": "Peel",
+          "s": 5.745,
+          "e": 6.133
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 6.133,
+          "e": 6.521
+        },
+        {
+          "word": "skin—white",
+          "spoken": "skin—white",
+          "s": 6.521,
+          "e": 7.395
+        },
+        {
+          "word": "tendon",
+          "spoken": "tendon",
+          "s": 7.395,
+          "e": 7.977
+        },
+        {
+          "word": "cables",
+          "spoken": "cables",
+          "s": 7.977,
+          "e": 8.56
+        },
+        {
+          "word": "wire",
+          "spoken": "wire",
+          "s": 8.56,
+          "e": 8.948
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 8.948,
+          "e": 9.53
+        },
+        {
+          "word": "finger",
+          "spoken": "finger",
+          "s": 9.53,
+          "e": 10.113
+        },
+        {
+          "word": "joints.",
+          "spoken": "joints.",
+          "s": 10.113,
+          "e": 10.695
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Robots cram motors into knuckles, making steel fingers clumsy.",
+      "spoken": "Robots cram motors into knuckles, making steel fingers clumsy.",
+      "s": 10.74,
+      "e": 15.49,
+      "words": [
+        {
+          "word": "Robots",
+          "spoken": "Robots",
+          "s": 10.74,
+          "e": 11.288
+        },
+        {
+          "word": "cram",
+          "spoken": "cram",
+          "s": 11.288,
+          "e": 11.653
+        },
+        {
+          "word": "motors",
+          "spoken": "motors",
+          "s": 11.653,
+          "e": 12.202
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 12.202,
+          "e": 12.567
+        },
+        {
+          "word": "knuckles,",
+          "spoken": "knuckles,",
+          "s": 12.567,
+          "e": 13.298
+        },
+        {
+          "word": "making",
+          "spoken": "making",
+          "s": 13.298,
+          "e": 13.846
+        },
+        {
+          "word": "steel",
+          "spoken": "steel",
+          "s": 13.846,
+          "e": 14.303
+        },
+        {
+          "word": "fingers",
+          "spoken": "fingers",
+          "s": 14.303,
+          "e": 14.942
+        },
+        {
+          "word": "clumsy.",
+          "spoken": "clumsy.",
+          "s": 14.942,
+          "e": 15.49
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your body hides those heavy motors up in your forearm.",
+      "spoken": "Your body hides those heavy motors up in your forearm.",
+      "s": 15.535,
+      "e": 19.36,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 15.535,
+          "e": 15.883
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 15.883,
+          "e": 16.23
+        },
+        {
+          "word": "hides",
+          "spoken": "hides",
+          "s": 16.23,
+          "e": 16.665
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 16.665,
+          "e": 17.1
+        },
+        {
+          "word": "heavy",
+          "spoken": "heavy",
+          "s": 17.1,
+          "e": 17.534
+        },
+        {
+          "word": "motors",
+          "spoken": "motors",
+          "s": 17.534,
+          "e": 18.056
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 18.056,
+          "e": 18.23
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 18.23,
+          "e": 18.404
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 18.404,
+          "e": 18.751
+        },
+        {
+          "word": "forearm.",
+          "spoken": "forearm.",
+          "s": 18.751,
+          "e": 19.36
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Fingers hold [zero|0] muscles—just tough cords inside lubricated pulleys.",
+      "spoken": "Fingers hold zero muscles—just tough cords inside lubricated pulleys.",
+      "s": 19.405,
+      "e": 24.855,
+      "words": [
+        {
+          "word": "Fingers",
+          "spoken": "Fingers",
+          "s": 19.405,
+          "e": 20.052
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 20.052,
+          "e": 20.421
+        },
+        {
+          "word": "0",
+          "spoken": "zero",
+          "s": 20.421,
+          "e": 20.791
+        },
+        {
+          "word": "muscles—just",
+          "spoken": "muscles—just",
+          "s": 20.791,
+          "e": 21.807
+        },
+        {
+          "word": "tough",
+          "spoken": "tough",
+          "s": 21.807,
+          "e": 22.269
+        },
+        {
+          "word": "cords",
+          "spoken": "cords",
+          "s": 22.269,
+          "e": 22.73
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 22.73,
+          "e": 23.285
+        },
+        {
+          "word": "lubricated",
+          "spoken": "lubricated",
+          "s": 23.285,
+          "e": 24.208
+        },
+        {
+          "word": "pulleys.",
+          "spoken": "pulleys.",
+          "s": 24.208,
+          "e": 24.855
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "[Seventeen thousand|17,000] skin sensors adjust grip in milliseconds, outrunning your brain.",
+      "spoken": "Seventeen thousand skin sensors adjust grip in milliseconds, outrunning your brain.",
+      "s": 24.9,
+      "e": 30.75,
+      "words": [
+        {
+          "word": "17,000",
+          "spoken": "Seventeen thousand",
+          "s": 24.9,
+          "e": 26.301
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 26.301,
+          "e": 26.63
+        },
+        {
+          "word": "sensors",
+          "spoken": "sensors",
+          "s": 26.63,
+          "e": 27.207
+        },
+        {
+          "word": "adjust",
+          "spoken": "adjust",
+          "s": 27.207,
+          "e": 27.701
+        },
+        {
+          "word": "grip",
+          "spoken": "grip",
+          "s": 27.701,
+          "e": 28.031
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 28.031,
+          "e": 28.196
+        },
+        {
+          "word": "milliseconds,",
+          "spoken": "milliseconds,",
+          "s": 28.196,
+          "e": 29.185
+        },
+        {
+          "word": "outrunning",
+          "spoken": "outrunning",
+          "s": 29.185,
+          "e": 30.008
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 30.008,
+          "e": 30.338
+        },
+        {
+          "word": "brain.",
+          "spoken": "brain.",
+          "s": 30.338,
+          "e": 30.75
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Glowing nerve arcs ease squeeze force the instant eggshells flex.",
+      "spoken": "Glowing nerve arcs ease squeeze force the instant eggshells flex.",
+      "s": 30.795,
+      "e": 35.345,
+      "words": [
+        {
+          "word": "Glowing",
+          "spoken": "Glowing",
+          "s": 30.795,
+          "e": 31.374
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 31.374,
+          "e": 31.788
+        },
+        {
+          "word": "arcs",
+          "spoken": "arcs",
+          "s": 31.788,
+          "e": 32.119
+        },
+        {
+          "word": "ease",
+          "spoken": "ease",
+          "s": 32.119,
+          "e": 32.45
+        },
+        {
+          "word": "squeeze",
+          "spoken": "squeeze",
+          "s": 32.45,
+          "e": 33.029
+        },
+        {
+          "word": "force",
+          "spoken": "force",
+          "s": 33.029,
+          "e": 33.442
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 33.442,
+          "e": 33.69
+        },
+        {
+          "word": "instant",
+          "spoken": "instant",
+          "s": 33.69,
+          "e": 34.27
+        },
+        {
+          "word": "eggshells",
+          "spoken": "eggshells",
+          "s": 34.27,
+          "e": 35.014
+        },
+        {
+          "word": "flex.",
+          "spoken": "flex.",
+          "s": 35.014,
+          "e": 35.345
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Should future claws copy forearm cables, or keep motorized knuckles?",
+      "spoken": "Should future claws copy forearm cables, or keep motorized knuckles?",
+      "s": 35.39,
+      "e": 40.49,
+      "words": [
+        {
+          "word": "Should",
+          "spoken": "Should",
+          "s": 35.39,
+          "e": 35.927
+        },
+        {
+          "word": "future",
+          "spoken": "future",
+          "s": 35.927,
+          "e": 36.464
+        },
+        {
+          "word": "claws",
+          "spoken": "claws",
+          "s": 36.464,
+          "e": 36.911
+        },
+        {
+          "word": "copy",
+          "spoken": "copy",
+          "s": 36.911,
+          "e": 37.269
+        },
+        {
+          "word": "forearm",
+          "spoken": "forearm",
+          "s": 37.269,
+          "e": 37.895
+        },
+        {
+          "word": "cables,",
+          "spoken": "cables,",
+          "s": 37.895,
+          "e": 38.432
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 38.432,
+          "e": 38.611
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 38.611,
+          "e": 38.969
+        },
+        {
+          "word": "motorized",
+          "spoken": "motorized",
+          "s": 38.969,
+          "e": 39.774
+        },
+        {
+          "word": "knuckles?",
+          "spoken": "knuckles?",
+          "s": 39.774,
+          "e": 40.49
+        }
+      ]
+    }
+  ]
+}

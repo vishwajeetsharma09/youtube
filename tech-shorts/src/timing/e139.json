@@ -1,0 +1,560 @@
+{
+  "episode": "e139",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.135,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Hot blood floods your nose before icy air shreds your lungs.",
+      "spoken": "Hot blood floods your nose before icy air shreds your lungs.",
+      "s": 0,
+      "e": 4.3,
+      "words": [
+        {
+          "word": "Hot",
+          "spoken": "Hot",
+          "s": 0,
+          "e": 0.263
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 0.263,
+          "e": 0.702
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 0.702,
+          "e": 1.229
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.229,
+          "e": 1.58
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 1.58,
+          "e": 1.931
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 1.931,
+          "e": 2.457
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 2.457,
+          "e": 2.72
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 2.72,
+          "e": 2.984
+        },
+        {
+          "word": "shreds",
+          "spoken": "shreds",
+          "s": 2.984,
+          "e": 3.51
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.51,
+          "e": 3.861
+        },
+        {
+          "word": "lungs.",
+          "spoken": "lungs.",
+          "s": 3.861,
+          "e": 4.3
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Swollen nasal ridges spin that freezing gust through tight tunnels.",
+      "spoken": "Swollen nasal ridges spin that freezing gust through tight tunnels.",
+      "s": 4.345,
+      "e": 9.095,
+      "words": [
+        {
+          "word": "Swollen",
+          "spoken": "Swollen",
+          "s": 4.345,
+          "e": 4.928
+        },
+        {
+          "word": "nasal",
+          "spoken": "nasal",
+          "s": 4.928,
+          "e": 5.345
+        },
+        {
+          "word": "ridges",
+          "spoken": "ridges",
+          "s": 5.345,
+          "e": 5.845
+        },
+        {
+          "word": "spin",
+          "spoken": "spin",
+          "s": 5.845,
+          "e": 6.178
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 6.178,
+          "e": 6.512
+        },
+        {
+          "word": "freezing",
+          "spoken": "freezing",
+          "s": 6.512,
+          "e": 7.178
+        },
+        {
+          "word": "gust",
+          "spoken": "gust",
+          "s": 7.178,
+          "e": 7.512
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 7.512,
+          "e": 8.095
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 8.095,
+          "e": 8.512
+        },
+        {
+          "word": "tunnels.",
+          "spoken": "tunnels.",
+          "s": 8.512,
+          "e": 9.095
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Glowing vessels pump heat outward, turning icy blue air orange.",
+      "spoken": "Glowing vessels pump heat outward, turning icy blue air orange.",
+      "s": 9.14,
+      "e": 13.89,
+      "words": [
+        {
+          "word": "Glowing",
+          "spoken": "Glowing",
+          "s": 9.14,
+          "e": 9.779
+        },
+        {
+          "word": "vessels",
+          "spoken": "vessels",
+          "s": 9.779,
+          "e": 10.419
+        },
+        {
+          "word": "pump",
+          "spoken": "pump",
+          "s": 10.419,
+          "e": 10.784
+        },
+        {
+          "word": "heat",
+          "spoken": "heat",
+          "s": 10.784,
+          "e": 11.15
+        },
+        {
+          "word": "outward,",
+          "spoken": "outward,",
+          "s": 11.15,
+          "e": 11.789
+        },
+        {
+          "word": "turning",
+          "spoken": "turning",
+          "s": 11.789,
+          "e": 12.428
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 12.428,
+          "e": 12.702
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 12.702,
+          "e": 13.068
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 13.068,
+          "e": 13.342
+        },
+        {
+          "word": "orange.",
+          "spoken": "orange.",
+          "s": 13.342,
+          "e": 13.89
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Glands flood the chamber with clear fluid to humidify every breath.",
+      "spoken": "Glands flood the chamber with clear fluid to humidify every breath.",
+      "s": 13.935,
+      "e": 18.51,
+      "words": [
+        {
+          "word": "Glands",
+          "spoken": "Glands",
+          "s": 13.935,
+          "e": 14.425
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 14.425,
+          "e": 14.834
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 14.834,
+          "e": 15.079
+        },
+        {
+          "word": "chamber",
+          "spoken": "chamber",
+          "s": 15.079,
+          "e": 15.651
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 15.651,
+          "e": 15.977
+        },
+        {
+          "word": "clear",
+          "spoken": "clear",
+          "s": 15.977,
+          "e": 16.386
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 16.386,
+          "e": 16.794
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 16.794,
+          "e": 16.958
+        },
+        {
+          "word": "humidify",
+          "spoken": "humidify",
+          "s": 16.958,
+          "e": 17.611
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 17.611,
+          "e": 18.02
+        },
+        {
+          "word": "breath.",
+          "spoken": "breath.",
+          "s": 18.02,
+          "e": 18.51
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "You aren't sick—your brain is running an emergency flash-heater.",
+      "spoken": "You aren't sick—your brain is running an emergency flash-heater.",
+      "s": 18.555,
+      "e": 22.98,
+      "words": [
+        {
+          "word": "You",
+          "spoken": "You",
+          "s": 18.555,
+          "e": 18.81
+        },
+        {
+          "word": "aren't",
+          "spoken": "aren't",
+          "s": 18.81,
+          "e": 19.236
+        },
+        {
+          "word": "sick—your",
+          "spoken": "sick—your",
+          "s": 19.236,
+          "e": 19.917
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 19.917,
+          "e": 20.342
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 20.342,
+          "e": 20.512
+        },
+        {
+          "word": "running",
+          "spoken": "running",
+          "s": 20.512,
+          "e": 21.108
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 21.108,
+          "e": 21.278
+        },
+        {
+          "word": "emergency",
+          "spoken": "emergency",
+          "s": 21.278,
+          "e": 22.044
+        },
+        {
+          "word": "flash-heater.",
+          "spoken": "flash-heater.",
+          "s": 22.044,
+          "e": 22.98
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "In [half a second|0.5s], air hits [ninety-eight point six degrees|98.6°F].",
+      "spoken": "In half a second, air hits ninety-eight point six degrees.",
+      "s": 23.025,
+      "e": 27.375,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 23.025,
+          "e": 23.199
+        },
+        {
+          "word": "0.5s",
+          "spoken": "half a second",
+          "s": 23.199,
+          "e": 24.156
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 24.156,
+          "e": 24.33
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 24.33,
+          "e": 24.591
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 24.591,
+          "e": 24.939
+        },
+        {
+          "word": "98.6°F",
+          "spoken": "ninety-eight point six degrees",
+          "s": 24.939,
+          "e": 27.201
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 27.201,
+          "e": 27.375
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Warmed air enters your lungs while exhaled vapor condenses into drips.",
+      "spoken": "Warmed air enters your lungs while exhaled vapor condenses into drips.",
+      "s": 27.42,
+      "e": 32.545,
+      "words": [
+        {
+          "word": "Warmed",
+          "spoken": "Warmed",
+          "s": 27.42,
+          "e": 27.941
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 27.941,
+          "e": 28.202
+        },
+        {
+          "word": "enters",
+          "spoken": "enters",
+          "s": 28.202,
+          "e": 28.723
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 28.723,
+          "e": 29.07
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 29.07,
+          "e": 29.505
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 29.505,
+          "e": 29.939
+        },
+        {
+          "word": "exhaled",
+          "spoken": "exhaled",
+          "s": 29.939,
+          "e": 30.547
+        },
+        {
+          "word": "vapor",
+          "spoken": "vapor",
+          "s": 30.547,
+          "e": 30.981
+        },
+        {
+          "word": "condenses",
+          "spoken": "condenses",
+          "s": 30.981,
+          "e": 31.763
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 31.763,
+          "e": 32.111
+        },
+        {
+          "word": "drips.",
+          "spoken": "drips.",
+          "s": 32.111,
+          "e": 32.545
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So would you blow it dry, or let your heater run?",
+      "spoken": "So would you blow it dry, or let your heater run?",
+      "s": 32.635,
+      "e": 36.135,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 32.635,
+          "e": 32.824
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 32.824,
+          "e": 33.297
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 33.297,
+          "e": 33.581
+        },
+        {
+          "word": "blow",
+          "spoken": "blow",
+          "s": 33.581,
+          "e": 33.959
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 33.959,
+          "e": 34.149
+        },
+        {
+          "word": "dry,",
+          "spoken": "dry,",
+          "s": 34.149,
+          "e": 34.432
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.432,
+          "e": 34.621
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 34.621,
+          "e": 34.905
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.905,
+          "e": 35.284
+        },
+        {
+          "word": "heater",
+          "spoken": "heater",
+          "s": 35.284,
+          "e": 35.851
+        },
+        {
+          "word": "run?",
+          "spoken": "run?",
+          "s": 35.851,
+          "e": 36.135
+        }
+      ]
+    }
+  ]
+}

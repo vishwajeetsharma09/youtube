@@ -1,0 +1,554 @@
+{
+  "episode": "e108",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 41.765,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your mitral valve is tissue-thin, yet it survives [one hundred thousand|100,000] slams daily.",
+      "spoken": "Your mitral valve is tissue-thin, yet it survives one hundred thousand slams daily.",
+      "s": 0,
+      "e": 5.9,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.347
+        },
+        {
+          "word": "mitral",
+          "spoken": "mitral",
+          "s": 0.347,
+          "e": 0.868
+        },
+        {
+          "word": "valve",
+          "spoken": "valve",
+          "s": 0.868,
+          "e": 1.301
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 1.301,
+          "e": 1.475
+        },
+        {
+          "word": "tissue-thin,",
+          "spoken": "tissue-thin,",
+          "s": 1.475,
+          "e": 2.343
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.343,
+          "e": 2.603
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 2.603,
+          "e": 2.776
+        },
+        {
+          "word": "survives",
+          "spoken": "survives",
+          "s": 2.776,
+          "e": 3.471
+        },
+        {
+          "word": "100,000",
+          "spoken": "one hundred thousand",
+          "s": 3.471,
+          "e": 5.032
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 5.032,
+          "e": 5.466
+        },
+        {
+          "word": "daily.",
+          "spoken": "daily.",
+          "s": 5.466,
+          "e": 5.9
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Each beat, rushing blood blasts both flaps wide open.",
+      "spoken": "Each beat, rushing blood blasts both flaps wide open.",
+      "s": 5.945,
+      "e": 10.07,
+      "words": [
+        {
+          "word": "Each",
+          "spoken": "Each",
+          "s": 5.945,
+          "e": 6.329
+        },
+        {
+          "word": "beat,",
+          "spoken": "beat,",
+          "s": 6.329,
+          "e": 6.712
+        },
+        {
+          "word": "rushing",
+          "spoken": "rushing",
+          "s": 6.712,
+          "e": 7.384
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 7.384,
+          "e": 7.864
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 7.864,
+          "e": 8.439
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 8.439,
+          "e": 8.823
+        },
+        {
+          "word": "flaps",
+          "spoken": "flaps",
+          "s": 8.823,
+          "e": 9.303
+        },
+        {
+          "word": "wide",
+          "spoken": "wide",
+          "s": 9.303,
+          "e": 9.686
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 9.686,
+          "e": 10.07
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Then swirling vortexes whip behind them, snapping them shut.",
+      "spoken": "Then swirling vortexes whip behind them, snapping them shut.",
+      "s": 10.115,
+      "e": 14.39,
+      "words": [
+        {
+          "word": "Then",
+          "spoken": "Then",
+          "s": 10.115,
+          "e": 10.457
+        },
+        {
+          "word": "swirling",
+          "spoken": "swirling",
+          "s": 10.457,
+          "e": 11.141
+        },
+        {
+          "word": "vortexes",
+          "spoken": "vortexes",
+          "s": 11.141,
+          "e": 11.825
+        },
+        {
+          "word": "whip",
+          "spoken": "whip",
+          "s": 11.825,
+          "e": 12.167
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 12.167,
+          "e": 12.68
+        },
+        {
+          "word": "them,",
+          "spoken": "them,",
+          "s": 12.68,
+          "e": 13.022
+        },
+        {
+          "word": "snapping",
+          "spoken": "snapping",
+          "s": 13.022,
+          "e": 13.706
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 13.706,
+          "e": 14.048
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 14.048,
+          "e": 14.39
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "These valves hold zero muscles—they never pull themselves closed.",
+      "spoken": "These valves hold zero muscles—they never pull themselves closed.",
+      "s": 14.435,
+      "e": 19.21,
+      "words": [
+        {
+          "word": "These",
+          "spoken": "These",
+          "s": 14.435,
+          "e": 14.869
+        },
+        {
+          "word": "valves",
+          "spoken": "valves",
+          "s": 14.869,
+          "e": 15.39
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 15.39,
+          "e": 15.737
+        },
+        {
+          "word": "zero",
+          "spoken": "zero",
+          "s": 15.737,
+          "e": 16.085
+        },
+        {
+          "word": "muscles—they",
+          "spoken": "muscles—they",
+          "s": 16.085,
+          "e": 17.04
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 17.04,
+          "e": 17.474
+        },
+        {
+          "word": "pull",
+          "spoken": "pull",
+          "s": 17.474,
+          "e": 17.821
+        },
+        {
+          "word": "themselves",
+          "spoken": "themselves",
+          "s": 17.821,
+          "e": 18.689
+        },
+        {
+          "word": "closed.",
+          "spoken": "closed.",
+          "s": 18.689,
+          "e": 19.21
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Collagen parachute cords—chordae tendineae—anchor them to heart-wall pillars.",
+      "spoken": "Collagen parachute cords—chordae tendineae—anchor them to heart-wall pillars.",
+      "s": 19.255,
+      "e": 24.605,
+      "words": [
+        {
+          "word": "Collagen",
+          "spoken": "Collagen",
+          "s": 19.255,
+          "e": 19.903
+        },
+        {
+          "word": "parachute",
+          "spoken": "parachute",
+          "s": 19.903,
+          "e": 20.633
+        },
+        {
+          "word": "cords—chordae",
+          "spoken": "cords—chordae",
+          "s": 20.633,
+          "e": 21.606
+        },
+        {
+          "word": "tendineae—anchor",
+          "spoken": "tendineae—anchor",
+          "s": 21.606,
+          "e": 22.822
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 22.822,
+          "e": 23.146
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 23.146,
+          "e": 23.308
+        },
+        {
+          "word": "heart-wall",
+          "spoken": "heart-wall",
+          "s": 23.308,
+          "e": 24.038
+        },
+        {
+          "word": "pillars.",
+          "spoken": "pillars.",
+          "s": 24.038,
+          "e": 24.605
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "At [one hundred twenty|120] [millimeters of mercury|mmHg], those cords snap taut.",
+      "spoken": "At one hundred twenty millimeters of mercury, those cords snap taut.",
+      "s": 24.65,
+      "e": 29.375,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 24.65,
+          "e": 24.813
+        },
+        {
+          "word": "120",
+          "spoken": "one hundred twenty",
+          "s": 24.813,
+          "e": 26.116
+        },
+        {
+          "word": "mmHg",
+          "spoken": "millimeters of mercury",
+          "s": 26.116,
+          "e": 27.746
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 27.746,
+          "e": 27.909
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 27.909,
+          "e": 28.316
+        },
+        {
+          "word": "cords",
+          "spoken": "cords",
+          "s": 28.316,
+          "e": 28.723
+        },
+        {
+          "word": "snap",
+          "spoken": "snap",
+          "s": 28.723,
+          "e": 29.049
+        },
+        {
+          "word": "taut.",
+          "spoken": "taut.",
+          "s": 29.049,
+          "e": 29.375
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "They catch the shockwave so flaps never invert like a storm-blown umbrella.",
+      "spoken": "They catch the shockwave so flaps never invert like a storm-blown umbrella.",
+      "s": 29.42,
+      "e": 34.77,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 29.42,
+          "e": 29.76
+        },
+        {
+          "word": "catch",
+          "spoken": "catch",
+          "s": 29.76,
+          "e": 30.184
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.184,
+          "e": 30.439
+        },
+        {
+          "word": "shockwave",
+          "spoken": "shockwave",
+          "s": 30.439,
+          "e": 31.203
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 31.203,
+          "e": 31.373
+        },
+        {
+          "word": "flaps",
+          "spoken": "flaps",
+          "s": 31.373,
+          "e": 31.798
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 31.798,
+          "e": 32.222
+        },
+        {
+          "word": "invert",
+          "spoken": "invert",
+          "s": 32.222,
+          "e": 32.732
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 32.732,
+          "e": 33.072
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 33.072,
+          "e": 33.241
+        },
+        {
+          "word": "storm-blown",
+          "spoken": "storm-blown",
+          "s": 33.241,
+          "e": 34.091
+        },
+        {
+          "word": "umbrella.",
+          "spoken": "umbrella.",
+          "s": 34.091,
+          "e": 34.77
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you trust living collagen strings over titanium hinges for [one hundred thousand|100,000] slams daily?",
+      "spoken": "Would you trust living collagen strings over titanium hinges for one hundred thousand slams daily?",
+      "s": 34.815,
+      "e": 41.765,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 34.815,
+          "e": 35.234
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 35.234,
+          "e": 35.485
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 35.485,
+          "e": 35.904
+        },
+        {
+          "word": "living",
+          "spoken": "living",
+          "s": 35.904,
+          "e": 36.406
+        },
+        {
+          "word": "collagen",
+          "spoken": "collagen",
+          "s": 36.406,
+          "e": 37.076
+        },
+        {
+          "word": "strings",
+          "spoken": "strings",
+          "s": 37.076,
+          "e": 37.662
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 37.662,
+          "e": 37.997
+        },
+        {
+          "word": "titanium",
+          "spoken": "titanium",
+          "s": 37.997,
+          "e": 38.667
+        },
+        {
+          "word": "hinges",
+          "spoken": "hinges",
+          "s": 38.667,
+          "e": 39.169
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 39.169,
+          "e": 39.42
+        },
+        {
+          "word": "100,000",
+          "spoken": "one hundred thousand",
+          "s": 39.42,
+          "e": 40.928
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 40.928,
+          "e": 41.346
+        },
+        {
+          "word": "daily?",
+          "spoken": "daily?",
+          "s": 41.346,
+          "e": 41.765
+        }
+      ]
+    }
+  ]
+}

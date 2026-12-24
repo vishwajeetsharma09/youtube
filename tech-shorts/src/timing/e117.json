@@ -1,0 +1,536 @@
+{
+  "episode": "e117",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 33.89,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your heart isn't strong enough to pull blood back up.",
+      "spoken": "Your heart isn't strong enough to pull blood back up.",
+      "s": 0,
+      "e": 3.5,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.333
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 0.333,
+          "e": 0.75
+        },
+        {
+          "word": "isn't",
+          "spoken": "isn't",
+          "s": 0.75,
+          "e": 1.083
+        },
+        {
+          "word": "strong",
+          "spoken": "strong",
+          "s": 1.083,
+          "e": 1.583
+        },
+        {
+          "word": "enough",
+          "spoken": "enough",
+          "s": 1.583,
+          "e": 2.083
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 2.083,
+          "e": 2.25
+        },
+        {
+          "word": "pull",
+          "spoken": "pull",
+          "s": 2.25,
+          "e": 2.583
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 2.583,
+          "e": 3
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 3,
+          "e": 3.333
+        },
+        {
+          "word": "up.",
+          "spoken": "up.",
+          "s": 3.333,
+          "e": 3.5
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A [four-foot|4 ft] column of blood presses down on paper-thin valves.",
+      "spoken": "A four-foot column of blood presses down on paper-thin valves.",
+      "s": 3.545,
+      "e": 7.995,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 3.545,
+          "e": 3.72
+        },
+        {
+          "word": "4 ft",
+          "spoken": "four-foot",
+          "s": 3.72,
+          "e": 4.418
+        },
+        {
+          "word": "column",
+          "spoken": "column",
+          "s": 4.418,
+          "e": 4.941
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 4.941,
+          "e": 5.116
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 5.116,
+          "e": 5.552
+        },
+        {
+          "word": "presses",
+          "spoken": "presses",
+          "s": 5.552,
+          "e": 6.163
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 6.163,
+          "e": 6.512
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 6.512,
+          "e": 6.686
+        },
+        {
+          "word": "paper-thin",
+          "spoken": "paper-thin",
+          "s": 6.686,
+          "e": 7.471
+        },
+        {
+          "word": "valves.",
+          "spoken": "valves.",
+          "s": 7.471,
+          "e": 7.995
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Heart pressure drops [ninety percent|90%] before reaching your toes.",
+      "spoken": "Heart pressure drops ninety percent before reaching your toes.",
+      "s": 8.04,
+      "e": 12.29,
+      "words": [
+        {
+          "word": "Heart",
+          "spoken": "Heart",
+          "s": 8.04,
+          "e": 8.441
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 8.441,
+          "e": 9.082
+        },
+        {
+          "word": "drops",
+          "spoken": "drops",
+          "s": 9.082,
+          "e": 9.483
+        },
+        {
+          "word": "90%",
+          "spoken": "ninety percent",
+          "s": 9.483,
+          "e": 10.526
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 10.526,
+          "e": 11.007
+        },
+        {
+          "word": "reaching",
+          "spoken": "reaching",
+          "s": 11.007,
+          "e": 11.648
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 11.648,
+          "e": 11.969
+        },
+        {
+          "word": "toes.",
+          "spoken": "toes.",
+          "s": 11.969,
+          "e": 12.29
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Every stride turns your calf into a hydraulic vein press.",
+      "spoken": "Every stride turns your calf into a hydraulic vein press.",
+      "s": 12.335,
+      "e": 16.535,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 12.335,
+          "e": 12.773
+        },
+        {
+          "word": "stride",
+          "spoken": "stride",
+          "s": 12.773,
+          "e": 13.298
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 13.298,
+          "e": 13.735
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.735,
+          "e": 14.085
+        },
+        {
+          "word": "calf",
+          "spoken": "calf",
+          "s": 14.085,
+          "e": 14.435
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 14.435,
+          "e": 14.785
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 14.785,
+          "e": 14.96
+        },
+        {
+          "word": "hydraulic",
+          "spoken": "hydraulic",
+          "s": 14.96,
+          "e": 15.748
+        },
+        {
+          "word": "vein",
+          "spoken": "vein",
+          "s": 15.748,
+          "e": 16.098
+        },
+        {
+          "word": "press.",
+          "spoken": "press.",
+          "s": 16.098,
+          "e": 16.535
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "It crushes deep veins like toothpaste, shooting blood upward.",
+      "spoken": "It crushes deep veins like toothpaste, shooting blood upward.",
+      "s": 16.58,
+      "e": 21.005,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 16.58,
+          "e": 16.754
+        },
+        {
+          "word": "crushes",
+          "spoken": "crushes",
+          "s": 16.754,
+          "e": 17.361
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 17.361,
+          "e": 17.708
+        },
+        {
+          "word": "veins",
+          "spoken": "veins",
+          "s": 17.708,
+          "e": 18.142
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 18.142,
+          "e": 18.489
+        },
+        {
+          "word": "toothpaste,",
+          "spoken": "toothpaste,",
+          "s": 18.489,
+          "e": 19.356
+        },
+        {
+          "word": "shooting",
+          "spoken": "shooting",
+          "s": 19.356,
+          "e": 20.051
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 20.051,
+          "e": 20.484
+        },
+        {
+          "word": "upward.",
+          "spoken": "upward.",
+          "s": 20.484,
+          "e": 21.005
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "One-way doors slam shut in milliseconds against gravity's pull.",
+      "spoken": "One-way doors slam shut in milliseconds against gravity's pull.",
+      "s": 21.05,
+      "e": 25.475,
+      "words": [
+        {
+          "word": "One-way",
+          "spoken": "One-way",
+          "s": 21.05,
+          "e": 21.561
+        },
+        {
+          "word": "doors",
+          "spoken": "doors",
+          "s": 21.561,
+          "e": 21.986
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 21.986,
+          "e": 22.326
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 22.326,
+          "e": 22.667
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 22.667,
+          "e": 22.837
+        },
+        {
+          "word": "milliseconds",
+          "spoken": "milliseconds",
+          "s": 22.837,
+          "e": 23.858
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 23.858,
+          "e": 24.454
+        },
+        {
+          "word": "gravity's",
+          "spoken": "gravity's",
+          "s": 24.454,
+          "e": 25.135
+        },
+        {
+          "word": "pull.",
+          "spoken": "pull.",
+          "s": 25.135,
+          "e": 25.475
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "When one valve tears, blood slams backward and bulges veins.",
+      "spoken": "When one valve tears, blood slams backward and bulges veins.",
+      "s": 25.52,
+      "e": 30.22,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 25.52,
+          "e": 25.904
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 25.904,
+          "e": 26.191
+        },
+        {
+          "word": "valve",
+          "spoken": "valve",
+          "s": 26.191,
+          "e": 26.671
+        },
+        {
+          "word": "tears,",
+          "spoken": "tears,",
+          "s": 26.671,
+          "e": 27.151
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 27.151,
+          "e": 27.63
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 27.63,
+          "e": 28.11
+        },
+        {
+          "word": "backward",
+          "spoken": "backward",
+          "s": 28.11,
+          "e": 28.877
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 28.877,
+          "e": 29.165
+        },
+        {
+          "word": "bulges",
+          "spoken": "bulges",
+          "s": 29.165,
+          "e": 29.74
+        },
+        {
+          "word": "veins.",
+          "spoken": "veins.",
+          "s": 29.74,
+          "e": 30.22
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you rather boost your heart or armor those valves?",
+      "spoken": "Would you rather boost your heart or armor those valves?",
+      "s": 30.265,
+      "e": 33.89,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 30.265,
+          "e": 30.659
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 30.659,
+          "e": 30.895
+        },
+        {
+          "word": "rather",
+          "spoken": "rather",
+          "s": 30.895,
+          "e": 31.368
+        },
+        {
+          "word": "boost",
+          "spoken": "boost",
+          "s": 31.368,
+          "e": 31.762
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 31.762,
+          "e": 32.078
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 32.078,
+          "e": 32.472
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 32.472,
+          "e": 32.629
+        },
+        {
+          "word": "armor",
+          "spoken": "armor",
+          "s": 32.629,
+          "e": 33.023
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 33.023,
+          "e": 33.417
+        },
+        {
+          "word": "valves?",
+          "spoken": "valves?",
+          "s": 33.417,
+          "e": 33.89
+        }
+      ]
+    }
+  ]
+}

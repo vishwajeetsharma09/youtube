@@ -1,0 +1,566 @@
+{
+  "episode": "e127",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 35.315,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your muscles go limp, yet one spark violently jerks your legs.",
+      "spoken": "Your muscles go limp, yet one spark violently jerks your legs.",
+      "s": 0,
+      "e": 4.65,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.372
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 0.372,
+          "e": 1.023
+        },
+        {
+          "word": "go",
+          "spoken": "go",
+          "s": 1.023,
+          "e": 1.209
+        },
+        {
+          "word": "limp,",
+          "spoken": "limp,",
+          "s": 1.209,
+          "e": 1.581
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 1.581,
+          "e": 1.86
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 1.86,
+          "e": 2.139
+        },
+        {
+          "word": "spark",
+          "spoken": "spark",
+          "s": 2.139,
+          "e": 2.604
+        },
+        {
+          "word": "violently",
+          "spoken": "violently",
+          "s": 2.604,
+          "e": 3.441
+        },
+        {
+          "word": "jerks",
+          "spoken": "jerks",
+          "s": 3.441,
+          "e": 3.906
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.906,
+          "e": 4.278
+        },
+        {
+          "word": "legs.",
+          "spoken": "legs.",
+          "s": 4.278,
+          "e": 4.65
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "In your brainstem, dimming neurons slow your heart and breathing.",
+      "spoken": "In your brainstem, dimming neurons slow your heart and breathing.",
+      "s": 4.695,
+      "e": 8.995,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 4.695,
+          "e": 4.854
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 4.854,
+          "e": 5.173
+        },
+        {
+          "word": "brainstem,",
+          "spoken": "brainstem,",
+          "s": 5.173,
+          "e": 5.889
+        },
+        {
+          "word": "dimming",
+          "spoken": "dimming",
+          "s": 5.889,
+          "e": 6.447
+        },
+        {
+          "word": "neurons",
+          "spoken": "neurons",
+          "s": 6.447,
+          "e": 7.004
+        },
+        {
+          "word": "slow",
+          "spoken": "slow",
+          "s": 7.004,
+          "e": 7.323
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 7.323,
+          "e": 7.641
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 7.641,
+          "e": 8.039
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 8.039,
+          "e": 8.278
+        },
+        {
+          "word": "breathing.",
+          "spoken": "breathing.",
+          "s": 8.278,
+          "e": 8.995
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your diaphragm sinks while leg fibers slacken toward sleep paralysis.",
+      "spoken": "Your diaphragm sinks while leg fibers slacken toward sleep paralysis.",
+      "s": 9.04,
+      "e": 14.065,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 9.04,
+          "e": 9.381
+        },
+        {
+          "word": "diaphragm",
+          "spoken": "diaphragm",
+          "s": 9.381,
+          "e": 10.147
+        },
+        {
+          "word": "sinks",
+          "spoken": "sinks",
+          "s": 10.147,
+          "e": 10.573
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 10.573,
+          "e": 10.999
+        },
+        {
+          "word": "leg",
+          "spoken": "leg",
+          "s": 10.999,
+          "e": 11.254
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 11.254,
+          "e": 11.765
+        },
+        {
+          "word": "slacken",
+          "spoken": "slacken",
+          "s": 11.765,
+          "e": 12.362
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 12.362,
+          "e": 12.873
+        },
+        {
+          "word": "sleep",
+          "spoken": "sleep",
+          "s": 12.873,
+          "e": 13.298
+        },
+        {
+          "word": "paralysis.",
+          "spoken": "paralysis.",
+          "s": 13.298,
+          "e": 14.065
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your brainstem's balance sensors misread that sudden limpness as free-falling.",
+      "spoken": "Your brainstem's balance sensors misread that sudden limpness as free-falling.",
+      "s": 14.11,
+      "e": 19.085,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 14.11,
+          "e": 14.412
+        },
+        {
+          "word": "brainstem's",
+          "spoken": "brainstem's",
+          "s": 14.412,
+          "e": 15.165
+        },
+        {
+          "word": "balance",
+          "spoken": "balance",
+          "s": 15.165,
+          "e": 15.693
+        },
+        {
+          "word": "sensors",
+          "spoken": "sensors",
+          "s": 15.693,
+          "e": 16.221
+        },
+        {
+          "word": "misread",
+          "spoken": "misread",
+          "s": 16.221,
+          "e": 16.748
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 16.748,
+          "e": 17.05
+        },
+        {
+          "word": "sudden",
+          "spoken": "sudden",
+          "s": 17.05,
+          "e": 17.502
+        },
+        {
+          "word": "limpness",
+          "spoken": "limpness",
+          "s": 17.502,
+          "e": 18.105
+        },
+        {
+          "word": "as",
+          "spoken": "as",
+          "s": 18.105,
+          "e": 18.256
+        },
+        {
+          "word": "free-falling.",
+          "spoken": "free-falling.",
+          "s": 18.256,
+          "e": 19.085
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your ancient brain thinks you're falling from a tree.",
+      "spoken": "Your ancient brain thinks you're falling from a tree.",
+      "s": 19.13,
+      "e": 22.53,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 19.13,
+          "e": 19.439
+        },
+        {
+          "word": "ancient",
+          "spoken": "ancient",
+          "s": 19.439,
+          "e": 19.98
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 19.98,
+          "e": 20.366
+        },
+        {
+          "word": "thinks",
+          "spoken": "thinks",
+          "s": 20.366,
+          "e": 20.83
+        },
+        {
+          "word": "you're",
+          "spoken": "you're",
+          "s": 20.83,
+          "e": 21.216
+        },
+        {
+          "word": "falling",
+          "spoken": "falling",
+          "s": 21.216,
+          "e": 21.757
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 21.757,
+          "e": 22.066
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 22.066,
+          "e": 22.221
+        },
+        {
+          "word": "tree.",
+          "spoken": "tree.",
+          "s": 22.221,
+          "e": 22.53
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "A red pulse fires down your spine at [one hundred meters per second|100 m/s].",
+      "spoken": "A red pulse fires down your spine at one hundred meters per second.",
+      "s": 22.575,
+      "e": 27.25,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 22.575,
+          "e": 22.739
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 22.739,
+          "e": 22.985
+        },
+        {
+          "word": "pulse",
+          "spoken": "pulse",
+          "s": 22.985,
+          "e": 23.395
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 23.395,
+          "e": 23.805
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 23.805,
+          "e": 24.133
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 24.133,
+          "e": 24.461
+        },
+        {
+          "word": "spine",
+          "spoken": "spine",
+          "s": 24.461,
+          "e": 24.871
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 24.871,
+          "e": 25.036
+        },
+        {
+          "word": "100 m/s",
+          "spoken": "one hundred meters per second",
+          "s": 25.036,
+          "e": 27.086
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 27.086,
+          "e": 27.25
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "It jolts [seventy percent|70%] of people to grab thin air.",
+      "spoken": "It jolts seventy percent of people to grab thin air.",
+      "s": 27.295,
+      "e": 30.945,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 27.295,
+          "e": 27.469
+        },
+        {
+          "word": "jolts",
+          "spoken": "jolts",
+          "s": 27.469,
+          "e": 27.903
+        },
+        {
+          "word": "70%",
+          "spoken": "seventy percent",
+          "s": 27.903,
+          "e": 29.12
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 29.12,
+          "e": 29.294
+        },
+        {
+          "word": "people",
+          "spoken": "people",
+          "s": 29.294,
+          "e": 29.815
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 29.815,
+          "e": 29.989
+        },
+        {
+          "word": "grab",
+          "spoken": "grab",
+          "s": 29.989,
+          "e": 30.337
+        },
+        {
+          "word": "thin",
+          "spoken": "thin",
+          "s": 30.337,
+          "e": 30.684
+        },
+        {
+          "word": "air.",
+          "spoken": "air.",
+          "s": 30.684,
+          "e": 30.945
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Drifting back off, would you keep this fall alarm or silence it?",
+      "spoken": "Drifting back off, would you keep this fall alarm or silence it?",
+      "s": 30.99,
+      "e": 35.315,
+      "words": [
+        {
+          "word": "Drifting",
+          "spoken": "Drifting",
+          "s": 30.99,
+          "e": 31.668
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 31.668,
+          "e": 32.008
+        },
+        {
+          "word": "off,",
+          "spoken": "off,",
+          "s": 32.008,
+          "e": 32.262
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 32.262,
+          "e": 32.686
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.686,
+          "e": 32.94
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 32.94,
+          "e": 33.28
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 33.28,
+          "e": 33.619
+        },
+        {
+          "word": "fall",
+          "spoken": "fall",
+          "s": 33.619,
+          "e": 33.958
+        },
+        {
+          "word": "alarm",
+          "spoken": "alarm",
+          "s": 33.958,
+          "e": 34.382
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.382,
+          "e": 34.552
+        },
+        {
+          "word": "silence",
+          "spoken": "silence",
+          "s": 34.552,
+          "e": 35.145
+        },
+        {
+          "word": "it?",
+          "spoken": "it?",
+          "s": 35.145,
+          "e": 35.315
+        }
+      ]
+    }
+  ]
+}

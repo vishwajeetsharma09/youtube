@@ -1,0 +1,572 @@
+{
+  "episode": "e120",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.24,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Soaked skin never swells—tiny blood vessels underneath actively pinch shut.",
+      "spoken": "Soaked skin never swells—tiny blood vessels underneath actively pinch shut.",
+      "s": 0,
+      "e": 5.475,
+      "words": [
+        {
+          "word": "Soaked",
+          "spoken": "Soaked",
+          "s": 0,
+          "e": 0.513
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 0.513,
+          "e": 0.855
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 0.855,
+          "e": 1.283
+        },
+        {
+          "word": "swells—tiny",
+          "spoken": "swells—tiny",
+          "s": 1.283,
+          "e": 2.139
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 2.139,
+          "e": 2.566
+        },
+        {
+          "word": "vessels",
+          "spoken": "vessels",
+          "s": 2.566,
+          "e": 3.165
+        },
+        {
+          "word": "underneath",
+          "spoken": "underneath",
+          "s": 3.165,
+          "e": 4.021
+        },
+        {
+          "word": "actively",
+          "spoken": "actively",
+          "s": 4.021,
+          "e": 4.705
+        },
+        {
+          "word": "pinch",
+          "spoken": "pinch",
+          "s": 4.705,
+          "e": 5.133
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 5.133,
+          "e": 5.475
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "After [five minutes|5 min], shrinking vessels collapse your fingertip into deep ridges.",
+      "spoken": "After five minutes, shrinking vessels collapse your fingertip into deep ridges.",
+      "s": 5.52,
+      "e": 10.77,
+      "words": [
+        {
+          "word": "After",
+          "spoken": "After",
+          "s": 5.52,
+          "e": 5.9
+        },
+        {
+          "word": "5 min",
+          "spoken": "five minutes",
+          "s": 5.9,
+          "e": 6.737
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 6.737,
+          "e": 6.89
+        },
+        {
+          "word": "shrinking",
+          "spoken": "shrinking",
+          "s": 6.89,
+          "e": 7.574
+        },
+        {
+          "word": "vessels",
+          "spoken": "vessels",
+          "s": 7.574,
+          "e": 8.107
+        },
+        {
+          "word": "collapse",
+          "spoken": "collapse",
+          "s": 8.107,
+          "e": 8.716
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 8.716,
+          "e": 9.02
+        },
+        {
+          "word": "fingertip",
+          "spoken": "fingertip",
+          "s": 9.02,
+          "e": 9.705
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 9.705,
+          "e": 10.009
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 10.009,
+          "e": 10.313
+        },
+        {
+          "word": "ridges.",
+          "spoken": "ridges.",
+          "s": 10.313,
+          "e": 10.77
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Sever that finger's nerve, and numb skin stays completely smooth.",
+      "spoken": "Sever that finger's nerve, and numb skin stays completely smooth.",
+      "s": 10.815,
+      "e": 15.54,
+      "words": [
+        {
+          "word": "Sever",
+          "spoken": "Sever",
+          "s": 10.815,
+          "e": 11.261
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 11.261,
+          "e": 11.617
+        },
+        {
+          "word": "finger's",
+          "spoken": "finger's",
+          "s": 11.617,
+          "e": 12.241
+        },
+        {
+          "word": "nerve,",
+          "spoken": "nerve,",
+          "s": 12.241,
+          "e": 12.687
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 12.687,
+          "e": 12.955
+        },
+        {
+          "word": "numb",
+          "spoken": "numb",
+          "s": 12.955,
+          "e": 13.311
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 13.311,
+          "e": 13.668
+        },
+        {
+          "word": "stays",
+          "spoken": "stays",
+          "s": 13.668,
+          "e": 14.114
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 14.114,
+          "e": 15.005
+        },
+        {
+          "word": "smooth.",
+          "spoken": "smooth.",
+          "s": 15.005,
+          "e": 15.54
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your brain fires sparks down nerves to clamp those vessels.",
+      "spoken": "Your brain fires sparks down nerves to clamp those vessels.",
+      "s": 15.585,
+      "e": 19.785,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 15.585,
+          "e": 15.928
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 15.928,
+          "e": 16.356
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 16.356,
+          "e": 16.785
+        },
+        {
+          "word": "sparks",
+          "spoken": "sparks",
+          "s": 16.785,
+          "e": 17.299
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 17.299,
+          "e": 17.642
+        },
+        {
+          "word": "nerves",
+          "spoken": "nerves",
+          "s": 17.642,
+          "e": 18.156
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 18.156,
+          "e": 18.328
+        },
+        {
+          "word": "clamp",
+          "spoken": "clamp",
+          "s": 18.328,
+          "e": 18.756
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 18.756,
+          "e": 19.185
+        },
+        {
+          "word": "vessels.",
+          "spoken": "vessels.",
+          "s": 19.185,
+          "e": 19.785
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "It shrinks tissue volume to carve living rain treads.",
+      "spoken": "It shrinks tissue volume to carve living rain treads.",
+      "s": 19.83,
+      "e": 23.705,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 19.83,
+          "e": 20.006
+        },
+        {
+          "word": "shrinks",
+          "spoken": "shrinks",
+          "s": 20.006,
+          "e": 20.623
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 20.623,
+          "e": 21.151
+        },
+        {
+          "word": "volume",
+          "spoken": "volume",
+          "s": 21.151,
+          "e": 21.679
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 21.679,
+          "e": 21.856
+        },
+        {
+          "word": "carve",
+          "spoken": "carve",
+          "s": 21.856,
+          "e": 22.296
+        },
+        {
+          "word": "living",
+          "spoken": "living",
+          "s": 22.296,
+          "e": 22.824
+        },
+        {
+          "word": "rain",
+          "spoken": "rain",
+          "s": 22.824,
+          "e": 23.177
+        },
+        {
+          "word": "treads.",
+          "spoken": "treads.",
+          "s": 23.177,
+          "e": 23.705
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Press those ridges onto a wet marble and water channels out.",
+      "spoken": "Press those ridges onto a wet marble and water channels out.",
+      "s": 23.75,
+      "e": 28.25,
+      "words": [
+        {
+          "word": "Press",
+          "spoken": "Press",
+          "s": 23.75,
+          "e": 24.2
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 24.2,
+          "e": 24.65
+        },
+        {
+          "word": "ridges",
+          "spoken": "ridges",
+          "s": 24.65,
+          "e": 25.19
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 25.19,
+          "e": 25.55
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 25.55,
+          "e": 25.73
+        },
+        {
+          "word": "wet",
+          "spoken": "wet",
+          "s": 25.73,
+          "e": 26
+        },
+        {
+          "word": "marble",
+          "spoken": "marble",
+          "s": 26,
+          "e": 26.54
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 26.54,
+          "e": 26.81
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 26.81,
+          "e": 27.26
+        },
+        {
+          "word": "channels",
+          "spoken": "channels",
+          "s": 27.26,
+          "e": 27.98
+        },
+        {
+          "word": "out.",
+          "spoken": "out.",
+          "s": 27.98,
+          "e": 28.25
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Those grooves boost wet grip speed by [twelve percent|12%].",
+      "spoken": "Those grooves boost wet grip speed by twelve percent.",
+      "s": 28.295,
+      "e": 32.195,
+      "words": [
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 28.295,
+          "e": 28.719
+        },
+        {
+          "word": "grooves",
+          "spoken": "grooves",
+          "s": 28.719,
+          "e": 29.312
+        },
+        {
+          "word": "boost",
+          "spoken": "boost",
+          "s": 29.312,
+          "e": 29.736
+        },
+        {
+          "word": "wet",
+          "spoken": "wet",
+          "s": 29.736,
+          "e": 29.991
+        },
+        {
+          "word": "grip",
+          "spoken": "grip",
+          "s": 29.991,
+          "e": 30.33
+        },
+        {
+          "word": "speed",
+          "spoken": "speed",
+          "s": 30.33,
+          "e": 30.754
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 30.754,
+          "e": 30.923
+        },
+        {
+          "word": "12%",
+          "spoken": "twelve percent",
+          "s": 30.923,
+          "e": 32.025
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 32.025,
+          "e": 32.195
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you keep smooth numb skin, or let your brain shrink it?",
+      "spoken": "Would you keep smooth numb skin, or let your brain shrink it?",
+      "s": 32.24,
+      "e": 36.24,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 32.24,
+          "e": 32.657
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.657,
+          "e": 32.907
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 32.907,
+          "e": 33.24
+        },
+        {
+          "word": "smooth",
+          "spoken": "smooth",
+          "s": 33.24,
+          "e": 33.74
+        },
+        {
+          "word": "numb",
+          "spoken": "numb",
+          "s": 33.74,
+          "e": 34.073
+        },
+        {
+          "word": "skin,",
+          "spoken": "skin,",
+          "s": 34.073,
+          "e": 34.407
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.407,
+          "e": 34.573
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 34.573,
+          "e": 34.823
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.823,
+          "e": 35.157
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 35.157,
+          "e": 35.573
+        },
+        {
+          "word": "shrink",
+          "spoken": "shrink",
+          "s": 35.573,
+          "e": 36.073
+        },
+        {
+          "word": "it?",
+          "spoken": "it?",
+          "s": 36.073,
+          "e": 36.24
+        }
+      ]
+    }
+  ]
+}

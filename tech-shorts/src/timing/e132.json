@@ -1,0 +1,545 @@
+{
+  "episode": "e132",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 35.17,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your nose slams one nostril shut without a drop of mucus.",
+      "spoken": "Your nose slams one nostril shut without a drop of mucus.",
+      "s": 0,
+      "e": 4.45,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.379
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 0.379,
+          "e": 0.757
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 0.757,
+          "e": 1.231
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 1.231,
+          "e": 1.515
+        },
+        {
+          "word": "nostril",
+          "spoken": "nostril",
+          "s": 1.515,
+          "e": 2.178
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 2.178,
+          "e": 2.556
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 2.556,
+          "e": 3.219
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 3.219,
+          "e": 3.409
+        },
+        {
+          "word": "drop",
+          "spoken": "drop",
+          "s": 3.409,
+          "e": 3.787
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 3.787,
+          "e": 3.977
+        },
+        {
+          "word": "mucus.",
+          "spoken": "mucus.",
+          "s": 3.977,
+          "e": 4.45
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Inside, spongy turbinate tissue floods with pulsing blood like an airbag.",
+      "spoken": "Inside, spongy turbinate tissue floods with pulsing blood like an airbag.",
+      "s": 4.495,
+      "e": 9.845,
+      "words": [
+        {
+          "word": "Inside,",
+          "spoken": "Inside,",
+          "s": 4.495,
+          "e": 5.021
+        },
+        {
+          "word": "spongy",
+          "spoken": "spongy",
+          "s": 5.021,
+          "e": 5.547
+        },
+        {
+          "word": "turbinate",
+          "spoken": "turbinate",
+          "s": 5.547,
+          "e": 6.337
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 6.337,
+          "e": 6.863
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 6.863,
+          "e": 7.389
+        },
+        {
+          "word": "with",
+          "spoken": "with",
+          "s": 7.389,
+          "e": 7.74
+        },
+        {
+          "word": "pulsing",
+          "spoken": "pulsing",
+          "s": 7.74,
+          "e": 8.354
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 8.354,
+          "e": 8.793
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 8.793,
+          "e": 9.143
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 9.143,
+          "e": 9.319
+        },
+        {
+          "word": "airbag.",
+          "spoken": "airbag.",
+          "s": 9.319,
+          "e": 9.845
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Every three hours, your brain deliberately inflates one nasal side.",
+      "spoken": "Every three hours, your brain deliberately inflates one nasal side.",
+      "s": 9.89,
+      "e": 14.965,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 9.89,
+          "e": 10.343
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 10.343,
+          "e": 10.796
+        },
+        {
+          "word": "hours,",
+          "spoken": "hours,",
+          "s": 10.796,
+          "e": 11.249
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 11.249,
+          "e": 11.612
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 11.612,
+          "e": 12.065
+        },
+        {
+          "word": "deliberately",
+          "spoken": "deliberately",
+          "s": 12.065,
+          "e": 13.153
+        },
+        {
+          "word": "inflates",
+          "spoken": "inflates",
+          "s": 13.153,
+          "e": 13.878
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 13.878,
+          "e": 14.149
+        },
+        {
+          "word": "nasal",
+          "spoken": "nasal",
+          "s": 14.149,
+          "e": 14.603
+        },
+        {
+          "word": "side.",
+          "spoken": "side.",
+          "s": 14.603,
+          "e": 14.965
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Fast air blasts one nostril while slow, swirling air lingers next door.",
+      "spoken": "Fast air blasts one nostril while slow, swirling air lingers next door.",
+      "s": 15.01,
+      "e": 20.31,
+      "words": [
+        {
+          "word": "Fast",
+          "spoken": "Fast",
+          "s": 15.01,
+          "e": 15.376
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 15.376,
+          "e": 15.65
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 15.65,
+          "e": 16.198
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 16.198,
+          "e": 16.472
+        },
+        {
+          "word": "nostril",
+          "spoken": "nostril",
+          "s": 16.472,
+          "e": 17.112
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 17.112,
+          "e": 17.569
+        },
+        {
+          "word": "slow,",
+          "spoken": "slow,",
+          "s": 17.569,
+          "e": 17.934
+        },
+        {
+          "word": "swirling",
+          "spoken": "swirling",
+          "s": 17.934,
+          "e": 18.665
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 18.665,
+          "e": 18.939
+        },
+        {
+          "word": "lingers",
+          "spoken": "lingers",
+          "s": 18.939,
+          "e": 19.579
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 19.579,
+          "e": 19.944
+        },
+        {
+          "word": "door.",
+          "spoken": "door.",
+          "s": 19.944,
+          "e": 20.31
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "That erectile tissue gives you two different speeds of smell at once.",
+      "spoken": "That erectile tissue gives you two different speeds of smell at once.",
+      "s": 20.355,
+      "e": 25.055,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 20.355,
+          "e": 20.685
+        },
+        {
+          "word": "erectile",
+          "spoken": "erectile",
+          "s": 20.685,
+          "e": 21.344
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 21.344,
+          "e": 21.839
+        },
+        {
+          "word": "gives",
+          "spoken": "gives",
+          "s": 21.839,
+          "e": 22.251
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 22.251,
+          "e": 22.499
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 22.499,
+          "e": 22.746
+        },
+        {
+          "word": "different",
+          "spoken": "different",
+          "s": 22.746,
+          "e": 23.488
+        },
+        {
+          "word": "speeds",
+          "spoken": "speeds",
+          "s": 23.488,
+          "e": 23.983
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 23.983,
+          "e": 24.148
+        },
+        {
+          "word": "smell",
+          "spoken": "smell",
+          "s": 24.148,
+          "e": 24.56
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 24.56,
+          "e": 24.725
+        },
+        {
+          "word": "once.",
+          "spoken": "once.",
+          "s": 24.725,
+          "e": 25.055
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Slow air traps faint chemical scents that fast airflow blows past.",
+      "spoken": "Slow air traps faint chemical scents that fast airflow blows past.",
+      "s": 25.1,
+      "e": 29.75,
+      "words": [
+        {
+          "word": "Slow",
+          "spoken": "Slow",
+          "s": 25.1,
+          "e": 25.438
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 25.438,
+          "e": 25.692
+        },
+        {
+          "word": "traps",
+          "spoken": "traps",
+          "s": 25.692,
+          "e": 26.115
+        },
+        {
+          "word": "faint",
+          "spoken": "faint",
+          "s": 26.115,
+          "e": 26.537
+        },
+        {
+          "word": "chemical",
+          "spoken": "chemical",
+          "s": 26.537,
+          "e": 27.214
+        },
+        {
+          "word": "scents",
+          "spoken": "scents",
+          "s": 27.214,
+          "e": 27.721
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 27.721,
+          "e": 28.059
+        },
+        {
+          "word": "fast",
+          "spoken": "fast",
+          "s": 28.059,
+          "e": 28.397
+        },
+        {
+          "word": "airflow",
+          "spoken": "airflow",
+          "s": 28.397,
+          "e": 28.989
+        },
+        {
+          "word": "blows",
+          "spoken": "blows",
+          "s": 28.989,
+          "e": 29.412
+        },
+        {
+          "word": "past.",
+          "spoken": "past.",
+          "s": 29.412,
+          "e": 29.75
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Blood then drains and swaps sides—so which nostril is breathing right now?",
+      "spoken": "Blood then drains and swaps sides—so which nostril is breathing right now?",
+      "s": 29.795,
+      "e": 35.17,
+      "words": [
+        {
+          "word": "Blood",
+          "spoken": "Blood",
+          "s": 29.795,
+          "e": 30.236
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 30.236,
+          "e": 30.588
+        },
+        {
+          "word": "drains",
+          "spoken": "drains",
+          "s": 30.588,
+          "e": 31.117
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 31.117,
+          "e": 31.381
+        },
+        {
+          "word": "swaps",
+          "spoken": "swaps",
+          "s": 31.381,
+          "e": 31.822
+        },
+        {
+          "word": "sides—so",
+          "spoken": "sides—so",
+          "s": 31.822,
+          "e": 32.438
+        },
+        {
+          "word": "which",
+          "spoken": "which",
+          "s": 32.438,
+          "e": 32.879
+        },
+        {
+          "word": "nostril",
+          "spoken": "nostril",
+          "s": 32.879,
+          "e": 33.496
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 33.496,
+          "e": 33.672
+        },
+        {
+          "word": "breathing",
+          "spoken": "breathing",
+          "s": 33.672,
+          "e": 34.465
+        },
+        {
+          "word": "right",
+          "spoken": "right",
+          "s": 34.465,
+          "e": 34.906
+        },
+        {
+          "word": "now?",
+          "spoken": "now?",
+          "s": 34.906,
+          "e": 35.17
+        }
+      ]
+    }
+  ]
+}

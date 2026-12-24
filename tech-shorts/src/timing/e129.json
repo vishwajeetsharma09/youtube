@@ -1,0 +1,548 @@
+{
+  "episode": "e129",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 35.21,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Hold your pee too long, and your bladder doesn't just stretch.",
+      "spoken": "Hold your pee too long, and your bladder doesn't just stretch.",
+      "s": 0,
+      "e": 4,
+      "words": [
+        {
+          "word": "Hold",
+          "spoken": "Hold",
+          "s": 0,
+          "e": 0.327
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.327,
+          "e": 0.653
+        },
+        {
+          "word": "pee",
+          "spoken": "pee",
+          "s": 0.653,
+          "e": 0.898
+        },
+        {
+          "word": "too",
+          "spoken": "too",
+          "s": 0.898,
+          "e": 1.143
+        },
+        {
+          "word": "long,",
+          "spoken": "long,",
+          "s": 1.143,
+          "e": 1.469
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 1.469,
+          "e": 1.714
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.714,
+          "e": 2.041
+        },
+        {
+          "word": "bladder",
+          "spoken": "bladder",
+          "s": 2.041,
+          "e": 2.612
+        },
+        {
+          "word": "doesn't",
+          "spoken": "doesn't",
+          "s": 2.612,
+          "e": 3.102
+        },
+        {
+          "word": "just",
+          "spoken": "just",
+          "s": 3.102,
+          "e": 3.429
+        },
+        {
+          "word": "stretch.",
+          "spoken": "stretch.",
+          "s": 3.429,
+          "e": 4
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A red sphincter clamps shut past [five hundred milliliters|500 mL].",
+      "spoken": "A red sphincter clamps shut past five hundred milliliters.",
+      "s": 4.045,
+      "e": 7.945,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 4.045,
+          "e": 4.195
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 4.195,
+          "e": 4.42
+        },
+        {
+          "word": "sphincter",
+          "spoken": "sphincter",
+          "s": 4.42,
+          "e": 5.095
+        },
+        {
+          "word": "clamps",
+          "spoken": "clamps",
+          "s": 5.095,
+          "e": 5.545
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 5.545,
+          "e": 5.845
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 5.845,
+          "e": 6.145
+        },
+        {
+          "word": "500 mL",
+          "spoken": "five hundred milliliters",
+          "s": 6.145,
+          "e": 7.795
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 7.795,
+          "e": 7.945
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Bladder muscle fibers overstretch and lose their elastic snap.",
+      "spoken": "Bladder muscle fibers overstretch and lose their elastic snap.",
+      "s": 7.99,
+      "e": 12.44,
+      "words": [
+        {
+          "word": "Bladder",
+          "spoken": "Bladder",
+          "s": 7.99,
+          "e": 8.578
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 8.578,
+          "e": 9.082
+        },
+        {
+          "word": "fibers",
+          "spoken": "fibers",
+          "s": 9.082,
+          "e": 9.585
+        },
+        {
+          "word": "overstretch",
+          "spoken": "overstretch",
+          "s": 9.585,
+          "e": 10.509
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 10.509,
+          "e": 10.761
+        },
+        {
+          "word": "lose",
+          "spoken": "lose",
+          "s": 10.761,
+          "e": 11.097
+        },
+        {
+          "word": "their",
+          "spoken": "their",
+          "s": 11.097,
+          "e": 11.516
+        },
+        {
+          "word": "elastic",
+          "spoken": "elastic",
+          "s": 11.516,
+          "e": 12.104
+        },
+        {
+          "word": "snap.",
+          "spoken": "snap.",
+          "s": 12.104,
+          "e": 12.44
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Rising pressure climbs two thin ureter tubes toward your kidneys.",
+      "spoken": "Rising pressure climbs two thin ureter tubes toward your kidneys.",
+      "s": 12.485,
+      "e": 17.035,
+      "words": [
+        {
+          "word": "Rising",
+          "spoken": "Rising",
+          "s": 12.485,
+          "e": 12.981
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 12.981,
+          "e": 13.643
+        },
+        {
+          "word": "climbs",
+          "spoken": "climbs",
+          "s": 13.643,
+          "e": 14.14
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 14.14,
+          "e": 14.388
+        },
+        {
+          "word": "thin",
+          "spoken": "thin",
+          "s": 14.388,
+          "e": 14.719
+        },
+        {
+          "word": "ureter",
+          "spoken": "ureter",
+          "s": 14.719,
+          "e": 15.215
+        },
+        {
+          "word": "tubes",
+          "spoken": "tubes",
+          "s": 15.215,
+          "e": 15.629
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 15.629,
+          "e": 16.125
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 16.125,
+          "e": 16.456
+        },
+        {
+          "word": "kidneys.",
+          "spoken": "kidneys.",
+          "s": 16.456,
+          "e": 17.035
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your bladder rarely pops—instead, pressure forces one-way flap valves open.",
+      "spoken": "Your bladder rarely pops—instead, pressure forces one-way flap valves open.",
+      "s": 17.08,
+      "e": 22.855,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 17.08,
+          "e": 17.453
+        },
+        {
+          "word": "bladder",
+          "spoken": "bladder",
+          "s": 17.453,
+          "e": 18.105
+        },
+        {
+          "word": "rarely",
+          "spoken": "rarely",
+          "s": 18.105,
+          "e": 18.663
+        },
+        {
+          "word": "pops—instead,",
+          "spoken": "pops—instead,",
+          "s": 18.663,
+          "e": 19.688
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 19.688,
+          "e": 20.433
+        },
+        {
+          "word": "forces",
+          "spoken": "forces",
+          "s": 20.433,
+          "e": 20.992
+        },
+        {
+          "word": "one-way",
+          "spoken": "one-way",
+          "s": 20.992,
+          "e": 21.551
+        },
+        {
+          "word": "flap",
+          "spoken": "flap",
+          "s": 21.551,
+          "e": 21.924
+        },
+        {
+          "word": "valves",
+          "spoken": "valves",
+          "s": 21.924,
+          "e": 22.482
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 22.482,
+          "e": 22.855
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Amber urine surges backward into both kidneys, swelling them red.",
+      "spoken": "Amber urine surges backward into both kidneys, swelling them red.",
+      "s": 22.9,
+      "e": 27.625,
+      "words": [
+        {
+          "word": "Amber",
+          "spoken": "Amber",
+          "s": 22.9,
+          "e": 23.337
+        },
+        {
+          "word": "urine",
+          "spoken": "urine",
+          "s": 23.337,
+          "e": 23.775
+        },
+        {
+          "word": "surges",
+          "spoken": "surges",
+          "s": 23.775,
+          "e": 24.3
+        },
+        {
+          "word": "backward",
+          "spoken": "backward",
+          "s": 24.3,
+          "e": 25
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 25,
+          "e": 25.35
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 25.35,
+          "e": 25.7
+        },
+        {
+          "word": "kidneys,",
+          "spoken": "kidneys,",
+          "s": 25.7,
+          "e": 26.313
+        },
+        {
+          "word": "swelling",
+          "spoken": "swelling",
+          "s": 26.313,
+          "e": 27.012
+        },
+        {
+          "word": "them",
+          "spoken": "them",
+          "s": 27.012,
+          "e": 27.363
+        },
+        {
+          "word": "red.",
+          "spoken": "red.",
+          "s": 27.363,
+          "e": 27.625
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Weakened bladder muscles then fail to fully empty later.",
+      "spoken": "Weakened bladder muscles then fail to fully empty later.",
+      "s": 27.67,
+      "e": 31.895,
+      "words": [
+        {
+          "word": "Weakened",
+          "spoken": "Weakened",
+          "s": 27.67,
+          "e": 28.389
+        },
+        {
+          "word": "bladder",
+          "spoken": "bladder",
+          "s": 28.389,
+          "e": 29.018
+        },
+        {
+          "word": "muscles",
+          "spoken": "muscles",
+          "s": 29.018,
+          "e": 29.648
+        },
+        {
+          "word": "then",
+          "spoken": "then",
+          "s": 29.648,
+          "e": 30.007
+        },
+        {
+          "word": "fail",
+          "spoken": "fail",
+          "s": 30.007,
+          "e": 30.367
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 30.367,
+          "e": 30.547
+        },
+        {
+          "word": "fully",
+          "spoken": "fully",
+          "s": 30.547,
+          "e": 30.996
+        },
+        {
+          "word": "empty",
+          "spoken": "empty",
+          "s": 30.996,
+          "e": 31.446
+        },
+        {
+          "word": "later.",
+          "spoken": "later.",
+          "s": 31.446,
+          "e": 31.895
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So do you go at first urge, or hold it in?",
+      "spoken": "So do you go at first urge, or hold it in?",
+      "s": 31.985,
+      "e": 35.21,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 31.985,
+          "e": 32.2
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 32.2,
+          "e": 32.415
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.415,
+          "e": 32.738
+        },
+        {
+          "word": "go",
+          "spoken": "go",
+          "s": 32.738,
+          "e": 32.953
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 32.953,
+          "e": 33.168
+        },
+        {
+          "word": "first",
+          "spoken": "first",
+          "s": 33.168,
+          "e": 33.705
+        },
+        {
+          "word": "urge,",
+          "spoken": "urge,",
+          "s": 33.705,
+          "e": 34.135
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.135,
+          "e": 34.35
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 34.35,
+          "e": 34.78
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 34.78,
+          "e": 34.995
+        },
+        {
+          "word": "in?",
+          "spoken": "in?",
+          "s": 34.995,
+          "e": 35.21
+        }
+      ]
+    }
+  ]
+}

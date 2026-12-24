@@ -1,0 +1,545 @@
+{
+  "episode": "e116",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.045,
+  "lines": [
+    {
+      "index": 0,
+      "text": "When your throat swells shut, a breathing tube hits a wall.",
+      "spoken": "When your throat swells shut, a breathing tube hits a wall.",
+      "s": 0,
+      "e": 3.925,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 0,
+          "e": 0.32
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.32,
+          "e": 0.641
+        },
+        {
+          "word": "throat",
+          "spoken": "throat",
+          "s": 0.641,
+          "e": 1.121
+        },
+        {
+          "word": "swells",
+          "spoken": "swells",
+          "s": 1.121,
+          "e": 1.602
+        },
+        {
+          "word": "shut,",
+          "spoken": "shut,",
+          "s": 1.602,
+          "e": 1.922
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.922,
+          "e": 2.083
+        },
+        {
+          "word": "breathing",
+          "spoken": "breathing",
+          "s": 2.083,
+          "e": 2.804
+        },
+        {
+          "word": "tube",
+          "spoken": "tube",
+          "s": 2.804,
+          "e": 3.124
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 3.124,
+          "e": 3.444
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 3.444,
+          "e": 3.605
+        },
+        {
+          "word": "wall.",
+          "spoken": "wall.",
+          "s": 3.605,
+          "e": 3.925
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Surgeons part your neck skin, exposing a paper-thin membrane between two cartilage rings.",
+      "spoken": "Surgeons part your neck skin, exposing a paper-thin membrane between two cartilage rings.",
+      "s": 3.97,
+      "e": 10.395,
+      "words": [
+        {
+          "word": "Surgeons",
+          "spoken": "Surgeons",
+          "s": 3.97,
+          "e": 4.655
+        },
+        {
+          "word": "part",
+          "spoken": "part",
+          "s": 4.655,
+          "e": 4.998
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 4.998,
+          "e": 5.341
+        },
+        {
+          "word": "neck",
+          "spoken": "neck",
+          "s": 5.341,
+          "e": 5.683
+        },
+        {
+          "word": "skin,",
+          "spoken": "skin,",
+          "s": 5.683,
+          "e": 6.026
+        },
+        {
+          "word": "exposing",
+          "spoken": "exposing",
+          "s": 6.026,
+          "e": 6.711
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 6.711,
+          "e": 6.883
+        },
+        {
+          "word": "paper-thin",
+          "spoken": "paper-thin",
+          "s": 6.883,
+          "e": 7.654
+        },
+        {
+          "word": "membrane",
+          "spoken": "membrane",
+          "s": 7.654,
+          "e": 8.339
+        },
+        {
+          "word": "between",
+          "spoken": "between",
+          "s": 8.339,
+          "e": 8.939
+        },
+        {
+          "word": "two",
+          "spoken": "two",
+          "s": 8.939,
+          "e": 9.196
+        },
+        {
+          "word": "cartilage",
+          "spoken": "cartilage",
+          "s": 9.196,
+          "e": 9.967
+        },
+        {
+          "word": "rings.",
+          "spoken": "rings.",
+          "s": 9.967,
+          "e": 10.395
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your windpipe sits [fifteen millimeters|15mm] deep here, clear of thick muscle.",
+      "spoken": "Your windpipe sits fifteen millimeters deep here, clear of thick muscle.",
+      "s": 10.44,
+      "e": 15.14,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 10.44,
+          "e": 10.753
+        },
+        {
+          "word": "windpipe",
+          "spoken": "windpipe",
+          "s": 10.753,
+          "e": 11.38
+        },
+        {
+          "word": "sits",
+          "spoken": "sits",
+          "s": 11.38,
+          "e": 11.693
+        },
+        {
+          "word": "15mm",
+          "spoken": "fifteen millimeters",
+          "s": 11.693,
+          "e": 13.103
+        },
+        {
+          "word": "deep",
+          "spoken": "deep",
+          "s": 13.103,
+          "e": 13.417
+        },
+        {
+          "word": "here,",
+          "spoken": "here,",
+          "s": 13.417,
+          "e": 13.73
+        },
+        {
+          "word": "clear",
+          "spoken": "clear",
+          "s": 13.73,
+          "e": 14.122
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 14.122,
+          "e": 14.278
+        },
+        {
+          "word": "thick",
+          "spoken": "thick",
+          "s": 14.278,
+          "e": 14.67
+        },
+        {
+          "word": "muscle.",
+          "spoken": "muscle.",
+          "s": 14.67,
+          "e": 15.14
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "One horizontal blade flick parts that nearly bloodless gap into your trachea.",
+      "spoken": "One horizontal blade flick parts that nearly bloodless gap into your trachea.",
+      "s": 15.185,
+      "e": 20.585,
+      "words": [
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 15.185,
+          "e": 15.434
+        },
+        {
+          "word": "horizontal",
+          "spoken": "horizontal",
+          "s": 15.434,
+          "e": 16.265
+        },
+        {
+          "word": "blade",
+          "spoken": "blade",
+          "s": 16.265,
+          "e": 16.68
+        },
+        {
+          "word": "flick",
+          "spoken": "flick",
+          "s": 16.68,
+          "e": 17.096
+        },
+        {
+          "word": "parts",
+          "spoken": "parts",
+          "s": 17.096,
+          "e": 17.511
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 17.511,
+          "e": 17.843
+        },
+        {
+          "word": "nearly",
+          "spoken": "nearly",
+          "s": 17.843,
+          "e": 18.342
+        },
+        {
+          "word": "bloodless",
+          "spoken": "bloodless",
+          "s": 18.342,
+          "e": 19.09
+        },
+        {
+          "word": "gap",
+          "spoken": "gap",
+          "s": 19.09,
+          "e": 19.339
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 19.339,
+          "e": 19.671
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 19.671,
+          "e": 20.003
+        },
+        {
+          "word": "trachea.",
+          "spoken": "trachea.",
+          "s": 20.003,
+          "e": 20.585
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "A [six-millimeter|6mm] tube drops below your vocal cords, bypassing the blockage.",
+      "spoken": "A six-millimeter tube drops below your vocal cords, bypassing the blockage.",
+      "s": 20.63,
+      "e": 26.105,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 20.63,
+          "e": 20.804
+        },
+        {
+          "word": "6mm",
+          "spoken": "six-millimeter",
+          "s": 20.804,
+          "e": 21.934
+        },
+        {
+          "word": "tube",
+          "spoken": "tube",
+          "s": 21.934,
+          "e": 22.281
+        },
+        {
+          "word": "drops",
+          "spoken": "drops",
+          "s": 22.281,
+          "e": 22.716
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 22.716,
+          "e": 23.15
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.15,
+          "e": 23.498
+        },
+        {
+          "word": "vocal",
+          "spoken": "vocal",
+          "s": 23.498,
+          "e": 23.932
+        },
+        {
+          "word": "cords,",
+          "spoken": "cords,",
+          "s": 23.932,
+          "e": 24.367
+        },
+        {
+          "word": "bypassing",
+          "spoken": "bypassing",
+          "s": 24.367,
+          "e": 25.149
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 25.149,
+          "e": 25.41
+        },
+        {
+          "word": "blockage.",
+          "spoken": "blockage.",
+          "s": 25.41,
+          "e": 26.105
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Blue air rushes into expanding lungs in under [thirty seconds|30s].",
+      "spoken": "Blue air rushes into expanding lungs in under thirty seconds.",
+      "s": 26.15,
+      "e": 30.475,
+      "words": [
+        {
+          "word": "Blue",
+          "spoken": "Blue",
+          "s": 26.15,
+          "e": 26.476
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 26.476,
+          "e": 26.721
+        },
+        {
+          "word": "rushes",
+          "spoken": "rushes",
+          "s": 26.721,
+          "e": 27.211
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 27.211,
+          "e": 27.537
+        },
+        {
+          "word": "expanding",
+          "spoken": "expanding",
+          "s": 27.537,
+          "e": 28.272
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 28.272,
+          "e": 28.68
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 28.68,
+          "e": 28.843
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 28.843,
+          "e": 29.251
+        },
+        {
+          "word": "30s",
+          "spoken": "thirty seconds",
+          "s": 29.251,
+          "e": 30.312
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 30.312,
+          "e": 30.475
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Pick your bet: slice this [fifteen-millimeter|15mm] shortcut, or keep ramming that wall.",
+      "spoken": "Pick your bet: slice this fifteen-millimeter shortcut, or keep ramming that wall.",
+      "s": 30.52,
+      "e": 36.045,
+      "words": [
+        {
+          "word": "Pick",
+          "spoken": "Pick",
+          "s": 30.52,
+          "e": 30.855
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 30.855,
+          "e": 31.19
+        },
+        {
+          "word": "bet:",
+          "spoken": "bet:",
+          "s": 31.19,
+          "e": 31.441
+        },
+        {
+          "word": "slice",
+          "spoken": "slice",
+          "s": 31.441,
+          "e": 31.859
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 31.859,
+          "e": 32.194
+        },
+        {
+          "word": "15mm",
+          "spoken": "fifteen-millimeter",
+          "s": 32.194,
+          "e": 33.617
+        },
+        {
+          "word": "shortcut,",
+          "spoken": "shortcut,",
+          "s": 33.617,
+          "e": 34.287
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.287,
+          "e": 34.454
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 34.454,
+          "e": 34.789
+        },
+        {
+          "word": "ramming",
+          "spoken": "ramming",
+          "s": 34.789,
+          "e": 35.375
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 35.375,
+          "e": 35.71
+        },
+        {
+          "word": "wall.",
+          "spoken": "wall.",
+          "s": 35.71,
+          "e": 36.045
+        }
+      ]
+    }
+  ]
+}

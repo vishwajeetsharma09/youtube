@@ -1,35 +1,28 @@
-HOW THE VIDEOS ARE MADE (Bitsnlogic tech-shorts Engine)
-========================================================
+HOW THE VIDEOS ARE MADE (Body Lab Shorts — Real Z-Anatomy 3D WebGL Engine)
+================================================================================
 
 Part A — Core Rules for Building an Episode (eNN)
 -------------------------------------------------
-1. Canvas & Full-Bleed Framing:
-   - Resolution: 1080 x 1920 vertical @ 60 FPS, FULL BLEED edge-to-edge SVG/HTML inside <SceneShell>.
-   - SceneShell overlays 2-3 word bold captions around y = 1210..1490 and a subtle subscribe pill at y = 1515..1580. Keep ALL key focal objects & HUD pills framed cleanly in y = 160..1180 (while dark workbench/PCB/depth backgrounds span all 0..1920).
-   - Frame 1 (t = 0.05s) MUST already be moving and pass the 1-second Mute Test: large recognizable hero machine + familiar human/car/hand scale reference.
+1. Canvas & Full-Bleed Real 3D Human Anatomy:
+   - Resolution: 1080 x 1920 vertical @ 60 FPS inside <SceneShell>.
+   - SceneShell overlays 2-3 word bold captions around y = 1210..1490, a subtle @BodyLabSecrets tag at top-left (y=24), and a subscribe pill at y = 1515..1580. Keep ALL 3D hero organs & HUD pills framed cleanly in y = 160..1180.
+   - **MUST USE REAL HUMAN ANATOMY MESHES (`../lib/AnatomyAtlas.ts`):**
+     - Load Z-Anatomy / BodyParts3D GLB systems via `loadAnatomySystem("skeletal" | "visceral" | "cardiovascular" | "nervous" | "muscular")` and extract real organs/bones/muscles/vessels via `pickAnatomyParts(...)`.
+     - **NEVER** approximate human heads, torsos, hearts, lungs, or brains with fake `LatheGeometry` cylinders or balloon `SphereGeometry` shapes!
+     - Use `BODY_LANDMARKS` (meter scale: `HEAD_BRAIN`, `THROAT_AIRWAY`, `CHEST_HEART`, `LUNGS_CENTER`, `STOMACH`, `LEFT_CALF`, `FULL_BODY_CENTER`) + `aimCameraAtAnatomy(camera, target, { azimuth, elevation, distance })` (`distance` ~`0.35m` macro to `2.75m` full body).
+     - Use `Body3DKit.ts` ONLY for animated micro-physics overlays (`createCurveFlowParticles` for red blood cells, O2 spheres, acid/nerve sparks, plus animated valve leaflets or pressure rings placed in real meter coordinates).
+     - Note: When picking muscles, bones, or vessels, use tight regexes + `exclude` to select only the key focal + context structures (avoid loading 40+ tiny tendon/phalanx/capillary meshes so software-WebGL renders fast at 60 FPS).
    - Never modify existing words in src/scripts.json during the video build stage.
 
 2. Pipeline Steps for Episode eNN:
    Step 1: Optional word check: node scripts/check-words.mjs eNN
    Step 2: Generate tight male voiceover (am_michael @ configured speed) + word timings:
            node scripts/make-voice.mjs eNN
-   Step 3: Audio mix (public/audio/eNN-mix.wav) adds broadcast EQ, sidechain-ducked BGM, cut whooshes, twist riser, and impact/number SFX:
+   Step 3: Audio mix (public/audio/eNN-mix.wav):
            node scripts/make-audio.mjs eNN
    Step 4: Create src/ep/eNN.tsx exporting default EpisodeDef + scene component:
-           - Build ONE continuous, evolving 3D cutaway macro environment across all lines in src/scripts.json[eNN].lines rather than disconnected static slides.
-           - End the final scene visually matching Frame 1 (Frame-0 loop) so rewatch plays feel seamless.
-           - Sync mechanical motion, counters, and glows directly to `at(lineTiming, "word")`.
-           - Wrap inside <SceneShell episode={...} script={script} timing={timing} flags={flags}>.
+           - Use async `setup={async (scene) => { ... }}` inside `<ThreeStage>` (`ThreeStage` handles Remotion `delayRender`/`continueRender` automatically).
+           - Wrap inside `<SceneShell episode={episode} script={script} timing={timing} flags={flags} audioFile={`audio/${episode}-mix.wav`}>`.
+           - Overlay at most 1 compact `<HudTag3D>` pill at `y = 135` so the center anatomy stays unobstructed.
+           - End the final scene returning camera & pose to Frame 1 (Frame-0 loop).
    Step 5: Register eNN in src/ep/index.ts, run `npx tsc --noEmit`, then `node scripts/sheet.mjs eNN 36`.
-
-Part B — Visual Style: Full-Bleed Tactile 3D Cutaways (Things Opened / Blame Physics / Moodie)
-------------------------------------------------------------------------------------------------
-NEVER build dark UI dashboard boxes, flowchart grids, or text-heavy cards!
-Build full-bleed physical macro illustrations in layered SVG + gradients + kinetic scale:
-- Realistic Environments (0 0 1080 1920 full-screen):
-  - Tactile industrial steel, dark matte PCB with gold/copper traces, cutaway turbine/rocket/chip chambers, glowing plasma/ionized streams, or high-altitude Earth horizon.
-- Tactile Objects + Fast Lighting (NO <filter>/<feGaussianBlur>!):
-  - Use <linearGradient>, <radialGradient>, specular white rim highlights, and translucent layered strokes/shapes for crisp neon/heat glows (avoid SVG <filter>/<feGaussianBlur> which slows Chromium renders).
-- Living Animation Inside Objects:
-  - Animate real physical motion on every frame: moving pistons/blades, glowing particles streaming along copper/air channels, red thermal flare on failure, shattering/crushing impact, and crisp live numeric counter pills (`1,500°C`, `200V`, `5 ms`) pinned inside y = 170..1150 right next to the part.
-- Keep captions uncluttered: SceneShell handles spoken captions at y = 1210..1490 — NEVER repeat spoken sentences on screen! Use only 1-2 short floating HUD tags (`1-3` words or a number).

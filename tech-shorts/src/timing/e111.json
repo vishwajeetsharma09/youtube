@@ -1,0 +1,533 @@
+{
+  "episode": "e111",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 35.245,
+  "lines": [
+    {
+      "index": 0,
+      "text": "This explosive seat slams [twenty Gs|20 Gs] through your pelvis before the tail strikes.",
+      "spoken": "This explosive seat slams twenty Gs through your pelvis before the tail strikes.",
+      "s": 0,
+      "e": 6,
+      "words": [
+        {
+          "word": "This",
+          "spoken": "This",
+          "s": 0,
+          "e": 0.358
+        },
+        {
+          "word": "explosive",
+          "spoken": "explosive",
+          "s": 0.358,
+          "e": 1.164
+        },
+        {
+          "word": "seat",
+          "spoken": "seat",
+          "s": 1.164,
+          "e": 1.522
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 1.522,
+          "e": 1.97
+        },
+        {
+          "word": "20 Gs",
+          "spoken": "twenty Gs",
+          "s": 1.97,
+          "e": 2.687
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 2.687,
+          "e": 3.313
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.313,
+          "e": 3.672
+        },
+        {
+          "word": "pelvis",
+          "spoken": "pelvis",
+          "s": 3.672,
+          "e": 4.209
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 4.209,
+          "e": 4.746
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 4.746,
+          "e": 5.015
+        },
+        {
+          "word": "tail",
+          "spoken": "tail",
+          "s": 5.015,
+          "e": 5.373
+        },
+        {
+          "word": "strikes.",
+          "spoken": "strikes.",
+          "s": 5.373,
+          "e": 6
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Canopy bolts blow, and a rocket fires beneath your harness.",
+      "spoken": "Canopy bolts blow, and a rocket fires beneath your harness.",
+      "s": 6.045,
+      "e": 10.62,
+      "words": [
+        {
+          "word": "Canopy",
+          "spoken": "Canopy",
+          "s": 6.045,
+          "e": 6.605
+        },
+        {
+          "word": "bolts",
+          "spoken": "bolts",
+          "s": 6.605,
+          "e": 7.072
+        },
+        {
+          "word": "blow,",
+          "spoken": "blow,",
+          "s": 7.072,
+          "e": 7.446
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 7.446,
+          "e": 7.726
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.726,
+          "e": 7.912
+        },
+        {
+          "word": "rocket",
+          "spoken": "rocket",
+          "s": 7.912,
+          "e": 8.473
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 8.473,
+          "e": 8.939
+        },
+        {
+          "word": "beneath",
+          "spoken": "beneath",
+          "s": 8.939,
+          "e": 9.593
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 9.593,
+          "e": 9.966
+        },
+        {
+          "word": "harness.",
+          "spoken": "harness.",
+          "s": 9.966,
+          "e": 10.62
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "In [point two seconds|0.2s], shockwaves turn your lower back into a piston.",
+      "spoken": "In point two seconds, shockwaves turn your lower back into a piston.",
+      "s": 10.665,
+      "e": 15.34,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 10.665,
+          "e": 10.826
+        },
+        {
+          "word": "0.2s",
+          "spoken": "point two seconds",
+          "s": 10.826,
+          "e": 12.035
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 12.035,
+          "e": 12.196
+        },
+        {
+          "word": "shockwaves",
+          "spoken": "shockwaves",
+          "s": 12.196,
+          "e": 13.002
+        },
+        {
+          "word": "turn",
+          "spoken": "turn",
+          "s": 13.002,
+          "e": 13.325
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.325,
+          "e": 13.647
+        },
+        {
+          "word": "lower",
+          "spoken": "lower",
+          "s": 13.647,
+          "e": 14.05
+        },
+        {
+          "word": "back",
+          "spoken": "back",
+          "s": 14.05,
+          "e": 14.373
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 14.373,
+          "e": 14.695
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 14.695,
+          "e": 14.856
+        },
+        {
+          "word": "piston.",
+          "spoken": "piston.",
+          "s": 14.856,
+          "e": 15.34
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Fluid-filled discs squash flat between colliding vertebrae like ruptured balloons.",
+      "spoken": "Fluid-filled discs squash flat between colliding vertebrae like ruptured balloons.",
+      "s": 15.385,
+      "e": 21.135,
+      "words": [
+        {
+          "word": "Fluid-filled",
+          "spoken": "Fluid-filled",
+          "s": 15.385,
+          "e": 16.276
+        },
+        {
+          "word": "discs",
+          "spoken": "discs",
+          "s": 16.276,
+          "e": 16.681
+        },
+        {
+          "word": "squash",
+          "spoken": "squash",
+          "s": 16.681,
+          "e": 17.167
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 17.167,
+          "e": 17.491
+        },
+        {
+          "word": "between",
+          "spoken": "between",
+          "s": 17.491,
+          "e": 18.058
+        },
+        {
+          "word": "colliding",
+          "spoken": "colliding",
+          "s": 18.058,
+          "e": 18.786
+        },
+        {
+          "word": "vertebrae",
+          "spoken": "vertebrae",
+          "s": 18.786,
+          "e": 19.515
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 19.515,
+          "e": 19.839
+        },
+        {
+          "word": "ruptured",
+          "spoken": "ruptured",
+          "s": 19.839,
+          "e": 20.487
+        },
+        {
+          "word": "balloons.",
+          "spoken": "balloons.",
+          "s": 20.487,
+          "e": 21.135
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your spine folds like an accordion, permanently shrinking you [one to two inches|1–2 in].",
+      "spoken": "Your spine folds like an accordion, permanently shrinking you one to two inches.",
+      "s": 21.18,
+      "e": 26.58,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 21.18,
+          "e": 21.498
+        },
+        {
+          "word": "spine",
+          "spoken": "spine",
+          "s": 21.498,
+          "e": 21.895
+        },
+        {
+          "word": "folds",
+          "spoken": "folds",
+          "s": 21.895,
+          "e": 22.292
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 22.292,
+          "e": 22.609
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 22.609,
+          "e": 22.768
+        },
+        {
+          "word": "accordion,",
+          "spoken": "accordion,",
+          "s": 22.768,
+          "e": 23.483
+        },
+        {
+          "word": "permanently",
+          "spoken": "permanently",
+          "s": 23.483,
+          "e": 24.356
+        },
+        {
+          "word": "shrinking",
+          "spoken": "shrinking",
+          "s": 24.356,
+          "e": 25.071
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 25.071,
+          "e": 25.309
+        },
+        {
+          "word": "1–2 in",
+          "spoken": "one to two inches",
+          "s": 25.309,
+          "e": 26.421
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 26.421,
+          "e": 26.58
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "That crush absorbs the blast before your brain slams your skull.",
+      "spoken": "That crush absorbs the blast before your brain slams your skull.",
+      "s": 26.625,
+      "e": 30.85,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 26.625,
+          "e": 26.944
+        },
+        {
+          "word": "crush",
+          "spoken": "crush",
+          "s": 26.944,
+          "e": 27.342
+        },
+        {
+          "word": "absorbs",
+          "spoken": "absorbs",
+          "s": 27.342,
+          "e": 27.9
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 27.9,
+          "e": 28.14
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 28.14,
+          "e": 28.538
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 28.538,
+          "e": 29.017
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 29.017,
+          "e": 29.335
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 29.335,
+          "e": 29.734
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 29.734,
+          "e": 30.133
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 30.133,
+          "e": 30.451
+        },
+        {
+          "word": "skull.",
+          "spoken": "skull.",
+          "s": 30.451,
+          "e": 30.85
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Would you trade [two inches|2 in] of height, or stay inside a dying jet?",
+      "spoken": "Would you trade two inches of height, or stay inside a dying jet?",
+      "s": 30.895,
+      "e": 35.245,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 30.895,
+          "e": 31.313
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 31.313,
+          "e": 31.564
+        },
+        {
+          "word": "trade",
+          "spoken": "trade",
+          "s": 31.564,
+          "e": 31.982
+        },
+        {
+          "word": "2 in",
+          "spoken": "two inches",
+          "s": 31.982,
+          "e": 32.735
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 32.735,
+          "e": 32.903
+        },
+        {
+          "word": "height,",
+          "spoken": "height,",
+          "s": 32.903,
+          "e": 33.405
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 33.405,
+          "e": 33.572
+        },
+        {
+          "word": "stay",
+          "spoken": "stay",
+          "s": 33.572,
+          "e": 33.907
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 33.907,
+          "e": 34.408
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 34.408,
+          "e": 34.576
+        },
+        {
+          "word": "dying",
+          "spoken": "dying",
+          "s": 34.576,
+          "e": 34.994
+        },
+        {
+          "word": "jet?",
+          "spoken": "jet?",
+          "s": 34.994,
+          "e": 35.245
+        }
+      ]
+    }
+  ]
+}

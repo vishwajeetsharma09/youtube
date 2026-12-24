@@ -1,0 +1,533 @@
+{
+  "episode": "e114",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.945,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Churning gut acid melts raw steak, yet spares your own flesh.",
+      "spoken": "Churning gut acid melts raw steak, yet spares your own flesh.",
+      "s": 0,
+      "e": 4.575,
+      "words": [
+        {
+          "word": "Churning",
+          "spoken": "Churning",
+          "s": 0,
+          "e": 0.747
+        },
+        {
+          "word": "gut",
+          "spoken": "gut",
+          "s": 0.747,
+          "e": 1.027
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 1.027,
+          "e": 1.401
+        },
+        {
+          "word": "melts",
+          "spoken": "melts",
+          "s": 1.401,
+          "e": 1.867
+        },
+        {
+          "word": "raw",
+          "spoken": "raw",
+          "s": 1.867,
+          "e": 2.147
+        },
+        {
+          "word": "steak,",
+          "spoken": "steak,",
+          "s": 2.147,
+          "e": 2.614
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.614,
+          "e": 2.894
+        },
+        {
+          "word": "spares",
+          "spoken": "spares",
+          "s": 2.894,
+          "e": 3.455
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.455,
+          "e": 3.828
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 3.828,
+          "e": 4.108
+        },
+        {
+          "word": "flesh.",
+          "spoken": "flesh.",
+          "s": 4.108,
+          "e": 4.575
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "At [p H one point five|pH 1.5], it strips metal behind one razor-thin lining.",
+      "spoken": "At p H one point five, it strips metal behind one razor-thin lining.",
+      "s": 4.62,
+      "e": 10.295,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 4.62,
+          "e": 4.826
+        },
+        {
+          "word": "pH 1.5",
+          "spoken": "p H one point five",
+          "s": 4.826,
+          "e": 6.271
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 6.271,
+          "e": 6.477
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 6.477,
+          "e": 6.684
+        },
+        {
+          "word": "strips",
+          "spoken": "strips",
+          "s": 6.684,
+          "e": 7.303
+        },
+        {
+          "word": "metal",
+          "spoken": "metal",
+          "s": 7.303,
+          "e": 7.819
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 7.819,
+          "e": 8.438
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 8.438,
+          "e": 8.747
+        },
+        {
+          "word": "razor-thin",
+          "spoken": "razor-thin",
+          "s": 8.747,
+          "e": 9.676
+        },
+        {
+          "word": "lining.",
+          "spoken": "lining.",
+          "s": 9.676,
+          "e": 10.295
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Acid chews toward muscle while cells blast high-pressure alkaline mucus.",
+      "spoken": "Acid chews toward muscle while cells blast high-pressure alkaline mucus.",
+      "s": 10.34,
+      "e": 15.715,
+      "words": [
+        {
+          "word": "Acid",
+          "spoken": "Acid",
+          "s": 10.34,
+          "e": 10.692
+        },
+        {
+          "word": "chews",
+          "spoken": "chews",
+          "s": 10.692,
+          "e": 11.133
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 11.133,
+          "e": 11.662
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 11.662,
+          "e": 12.19
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 12.19,
+          "e": 12.631
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 12.631,
+          "e": 13.072
+        },
+        {
+          "word": "blast",
+          "spoken": "blast",
+          "s": 13.072,
+          "e": 13.512
+        },
+        {
+          "word": "high-pressure",
+          "spoken": "high-pressure",
+          "s": 13.512,
+          "e": 14.57
+        },
+        {
+          "word": "alkaline",
+          "spoken": "alkaline",
+          "s": 14.57,
+          "e": 15.274
+        },
+        {
+          "word": "mucus.",
+          "spoken": "mucus.",
+          "s": 15.274,
+          "e": 15.715
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Bicarbonate neutralizes acid on contact, holding tissue at [p H seven|pH 7].",
+      "spoken": "Bicarbonate neutralizes acid on contact, holding tissue at p H seven.",
+      "s": 15.76,
+      "e": 21.56,
+      "words": [
+        {
+          "word": "Bicarbonate",
+          "spoken": "Bicarbonate",
+          "s": 15.76,
+          "e": 16.841
+        },
+        {
+          "word": "neutralizes",
+          "spoken": "neutralizes",
+          "s": 16.841,
+          "e": 17.923
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 17.923,
+          "e": 18.316
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 18.316,
+          "e": 18.513
+        },
+        {
+          "word": "contact,",
+          "spoken": "contact,",
+          "s": 18.513,
+          "e": 19.201
+        },
+        {
+          "word": "holding",
+          "spoken": "holding",
+          "s": 19.201,
+          "e": 19.889
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 19.889,
+          "e": 20.479
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 20.479,
+          "e": 20.675
+        },
+        {
+          "word": "pH 7",
+          "spoken": "p H seven",
+          "s": 20.675,
+          "e": 21.363
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 21.363,
+          "e": 21.56
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your gut doesn't resist acid—it replaces its lining every [three days|3 days].",
+      "spoken": "Your gut doesn't resist acid—it replaces its lining every three days.",
+      "s": 21.605,
+      "e": 26.905,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 21.605,
+          "e": 21.971
+        },
+        {
+          "word": "gut",
+          "spoken": "gut",
+          "s": 21.971,
+          "e": 22.245
+        },
+        {
+          "word": "doesn't",
+          "spoken": "doesn't",
+          "s": 22.245,
+          "e": 22.793
+        },
+        {
+          "word": "resist",
+          "spoken": "resist",
+          "s": 22.793,
+          "e": 23.341
+        },
+        {
+          "word": "acid—it",
+          "spoken": "acid—it",
+          "s": 23.341,
+          "e": 23.889
+        },
+        {
+          "word": "replaces",
+          "spoken": "replaces",
+          "s": 23.889,
+          "e": 24.621
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 24.621,
+          "e": 24.895
+        },
+        {
+          "word": "lining",
+          "spoken": "lining",
+          "s": 24.895,
+          "e": 25.443
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 25.443,
+          "e": 25.9
+        },
+        {
+          "word": "3 days",
+          "spoken": "three days",
+          "s": 25.9,
+          "e": 26.722
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 26.722,
+          "e": 26.905
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Break that shield, and acid carves a bleeding ulcer into muscle.",
+      "spoken": "Break that shield, and acid carves a bleeding ulcer into muscle.",
+      "s": 26.95,
+      "e": 31.55,
+      "words": [
+        {
+          "word": "Break",
+          "spoken": "Break",
+          "s": 26.95,
+          "e": 27.384
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 27.384,
+          "e": 27.731
+        },
+        {
+          "word": "shield,",
+          "spoken": "shield,",
+          "s": 27.731,
+          "e": 28.252
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 28.252,
+          "e": 28.512
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 28.512,
+          "e": 28.859
+        },
+        {
+          "word": "carves",
+          "spoken": "carves",
+          "s": 28.859,
+          "e": 29.38
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 29.38,
+          "e": 29.554
+        },
+        {
+          "word": "bleeding",
+          "spoken": "bleeding",
+          "s": 29.554,
+          "e": 30.248
+        },
+        {
+          "word": "ulcer",
+          "spoken": "ulcer",
+          "s": 30.248,
+          "e": 30.682
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 30.682,
+          "e": 31.029
+        },
+        {
+          "word": "muscle.",
+          "spoken": "muscle.",
+          "s": 31.029,
+          "e": 31.55
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Would you upgrade the mucus pumps or armor the muscle against that churning acid?",
+      "spoken": "Would you upgrade the mucus pumps or armor the muscle against that churning acid?",
+      "s": 31.595,
+      "e": 36.945,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 31.595,
+          "e": 31.994
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 31.994,
+          "e": 32.234
+        },
+        {
+          "word": "upgrade",
+          "spoken": "upgrade",
+          "s": 32.234,
+          "e": 32.793
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 32.793,
+          "e": 33.032
+        },
+        {
+          "word": "mucus",
+          "spoken": "mucus",
+          "s": 33.032,
+          "e": 33.432
+        },
+        {
+          "word": "pumps",
+          "spoken": "pumps",
+          "s": 33.432,
+          "e": 33.831
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 33.831,
+          "e": 33.991
+        },
+        {
+          "word": "armor",
+          "spoken": "armor",
+          "s": 33.991,
+          "e": 34.39
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 34.39,
+          "e": 34.629
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 34.629,
+          "e": 35.108
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 35.108,
+          "e": 35.667
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 35.667,
+          "e": 35.987
+        },
+        {
+          "word": "churning",
+          "spoken": "churning",
+          "s": 35.987,
+          "e": 36.626
+        },
+        {
+          "word": "acid?",
+          "spoken": "acid?",
+          "s": 36.626,
+          "e": 36.945
+        }
+      ]
+    }
+  ]
+}

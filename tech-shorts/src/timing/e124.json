@@ -1,0 +1,596 @@
+{
+  "episode": "e124",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 40.94,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Icy air forces your finger's warm blood backward down your wrist.",
+      "spoken": "Icy air forces your finger's warm blood backward down your wrist.",
+      "s": 0,
+      "e": 4.5,
+      "words": [
+        {
+          "word": "Icy",
+          "spoken": "Icy",
+          "s": 0,
+          "e": 0.255
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 0.255,
+          "e": 0.509
+        },
+        {
+          "word": "forces",
+          "spoken": "forces",
+          "s": 0.509,
+          "e": 1.019
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.019,
+          "e": 1.358
+        },
+        {
+          "word": "finger's",
+          "spoken": "finger's",
+          "s": 1.358,
+          "e": 1.953
+        },
+        {
+          "word": "warm",
+          "spoken": "warm",
+          "s": 1.953,
+          "e": 2.292
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 2.292,
+          "e": 2.717
+        },
+        {
+          "word": "backward",
+          "spoken": "backward",
+          "s": 2.717,
+          "e": 3.396
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 3.396,
+          "e": 3.736
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.736,
+          "e": 4.075
+        },
+        {
+          "word": "wrist.",
+          "spoken": "wrist.",
+          "s": 4.075,
+          "e": 4.5
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Just before a fingertip capillary, smooth muscle rings clamp shut.",
+      "spoken": "Just before a fingertip capillary, smooth muscle rings clamp shut.",
+      "s": 4.545,
+      "e": 9.195,
+      "words": [
+        {
+          "word": "Just",
+          "spoken": "Just",
+          "s": 4.545,
+          "e": 4.877
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 4.877,
+          "e": 5.375
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 5.375,
+          "e": 5.541
+        },
+        {
+          "word": "fingertip",
+          "spoken": "fingertip",
+          "s": 5.541,
+          "e": 6.289
+        },
+        {
+          "word": "capillary,",
+          "spoken": "capillary,",
+          "s": 6.289,
+          "e": 7.036
+        },
+        {
+          "word": "smooth",
+          "spoken": "smooth",
+          "s": 7.036,
+          "e": 7.534
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 7.534,
+          "e": 8.033
+        },
+        {
+          "word": "rings",
+          "spoken": "rings",
+          "s": 8.033,
+          "e": 8.448
+        },
+        {
+          "word": "clamp",
+          "spoken": "clamp",
+          "s": 8.448,
+          "e": 8.863
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 8.863,
+          "e": 9.195
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Oxygen-starved cells turn purple while fluid leaks out.",
+      "spoken": "Oxygen-starved cells turn purple while fluid leaks out.",
+      "s": 9.24,
+      "e": 13.565,
+      "words": [
+        {
+          "word": "Oxygen-starved",
+          "spoken": "Oxygen-starved",
+          "s": 9.24,
+          "e": 10.462
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 10.462,
+          "e": 10.932
+        },
+        {
+          "word": "turn",
+          "spoken": "turn",
+          "s": 10.932,
+          "e": 11.308
+        },
+        {
+          "word": "purple",
+          "spoken": "purple",
+          "s": 11.308,
+          "e": 11.873
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 11.873,
+          "e": 12.343
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 12.343,
+          "e": 12.813
+        },
+        {
+          "word": "leaks",
+          "spoken": "leaks",
+          "s": 12.813,
+          "e": 13.283
+        },
+        {
+          "word": "out.",
+          "spoken": "out.",
+          "s": 13.283,
+          "e": 13.565
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "At [twenty-eight degrees|28°F], razor ice crystals sprout between cells.",
+      "spoken": "At twenty-eight degrees, razor ice crystals sprout between cells.",
+      "s": 13.61,
+      "e": 18.385,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 13.61,
+          "e": 13.781
+        },
+        {
+          "word": "28°F",
+          "spoken": "twenty-eight degrees",
+          "s": 13.781,
+          "e": 15.315
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 15.315,
+          "e": 15.486
+        },
+        {
+          "word": "razor",
+          "spoken": "razor",
+          "s": 15.486,
+          "e": 15.912
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 15.912,
+          "e": 16.168
+        },
+        {
+          "word": "crystals",
+          "spoken": "crystals",
+          "s": 16.168,
+          "e": 16.85
+        },
+        {
+          "word": "sprout",
+          "spoken": "sprout",
+          "s": 16.85,
+          "e": 17.362
+        },
+        {
+          "word": "between",
+          "spoken": "between",
+          "s": 17.362,
+          "e": 17.959
+        },
+        {
+          "word": "cells.",
+          "spoken": "cells.",
+          "s": 17.959,
+          "e": 18.385
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your brain sacrifices digits to keep [ninety-eight point six degrees|98.6°F] inside your chest.",
+      "spoken": "Your brain sacrifices digits to keep ninety-eight point six degrees inside your chest.",
+      "s": 18.43,
+      "e": 24.53,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 18.43,
+          "e": 18.769
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 18.769,
+          "e": 19.192
+        },
+        {
+          "word": "sacrifices",
+          "spoken": "sacrifices",
+          "s": 19.192,
+          "e": 20.04
+        },
+        {
+          "word": "digits",
+          "spoken": "digits",
+          "s": 20.04,
+          "e": 20.548
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 20.548,
+          "e": 20.717
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 20.717,
+          "e": 21.056
+        },
+        {
+          "word": "98.6°F",
+          "spoken": "ninety-eight point six degrees",
+          "s": 21.056,
+          "e": 23.259
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 23.259,
+          "e": 23.767
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.767,
+          "e": 24.106
+        },
+        {
+          "word": "chest.",
+          "spoken": "chest.",
+          "s": 24.106,
+          "e": 24.53
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Rewarming too slowly lets ice crystals grow and shred vessel walls.",
+      "spoken": "Rewarming too slowly lets ice crystals grow and shred vessel walls.",
+      "s": 24.575,
+      "e": 29.45,
+      "words": [
+        {
+          "word": "Rewarming",
+          "spoken": "Rewarming",
+          "s": 24.575,
+          "e": 25.358
+        },
+        {
+          "word": "too",
+          "spoken": "too",
+          "s": 25.358,
+          "e": 25.62
+        },
+        {
+          "word": "slowly",
+          "spoken": "slowly",
+          "s": 25.62,
+          "e": 26.142
+        },
+        {
+          "word": "lets",
+          "spoken": "lets",
+          "s": 26.142,
+          "e": 26.49
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 26.49,
+          "e": 26.751
+        },
+        {
+          "word": "crystals",
+          "spoken": "crystals",
+          "s": 26.751,
+          "e": 27.448
+        },
+        {
+          "word": "grow",
+          "spoken": "grow",
+          "s": 27.448,
+          "e": 27.796
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 27.796,
+          "e": 28.057
+        },
+        {
+          "word": "shred",
+          "spoken": "shred",
+          "s": 28.057,
+          "e": 28.492
+        },
+        {
+          "word": "vessel",
+          "spoken": "vessel",
+          "s": 28.492,
+          "e": 29.015
+        },
+        {
+          "word": "walls.",
+          "spoken": "walls.",
+          "s": 29.015,
+          "e": 29.45
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Refreezing or rubbing drives jagged ice through cell membranes, destroying tissue worse than freezing.",
+      "spoken": "Refreezing or rubbing drives jagged ice through cell membranes, destroying tissue worse than freezing.",
+      "s": 29.495,
+      "e": 36.495,
+      "words": [
+        {
+          "word": "Refreezing",
+          "spoken": "Refreezing",
+          "s": 29.495,
+          "e": 30.3
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 30.3,
+          "e": 30.461
+        },
+        {
+          "word": "rubbing",
+          "spoken": "rubbing",
+          "s": 30.461,
+          "e": 31.024
+        },
+        {
+          "word": "drives",
+          "spoken": "drives",
+          "s": 31.024,
+          "e": 31.506
+        },
+        {
+          "word": "jagged",
+          "spoken": "jagged",
+          "s": 31.506,
+          "e": 31.989
+        },
+        {
+          "word": "ice",
+          "spoken": "ice",
+          "s": 31.989,
+          "e": 32.231
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 32.231,
+          "e": 32.794
+        },
+        {
+          "word": "cell",
+          "spoken": "cell",
+          "s": 32.794,
+          "e": 33.116
+        },
+        {
+          "word": "membranes,",
+          "spoken": "membranes,",
+          "s": 33.116,
+          "e": 33.84
+        },
+        {
+          "word": "destroying",
+          "spoken": "destroying",
+          "s": 33.84,
+          "e": 34.644
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 34.644,
+          "e": 35.127
+        },
+        {
+          "word": "worse",
+          "spoken": "worse",
+          "s": 35.127,
+          "e": 35.529
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 35.529,
+          "e": 35.851
+        },
+        {
+          "word": "freezing.",
+          "spoken": "freezing.",
+          "s": 35.851,
+          "e": 36.495
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "When icy air locks blood out, do you thaw slowly or rub them?",
+      "spoken": "When icy air locks blood out, do you thaw slowly or rub them?",
+      "s": 36.54,
+      "e": 40.94,
+      "words": [
+        {
+          "word": "When",
+          "spoken": "When",
+          "s": 36.54,
+          "e": 36.914
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 36.914,
+          "e": 37.195
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 37.195,
+          "e": 37.476
+        },
+        {
+          "word": "locks",
+          "spoken": "locks",
+          "s": 37.476,
+          "e": 37.944
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 37.944,
+          "e": 38.412
+        },
+        {
+          "word": "out,",
+          "spoken": "out,",
+          "s": 38.412,
+          "e": 38.693
+        },
+        {
+          "word": "do",
+          "spoken": "do",
+          "s": 38.693,
+          "e": 38.88
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 38.88,
+          "e": 39.161
+        },
+        {
+          "word": "thaw",
+          "spoken": "thaw",
+          "s": 39.161,
+          "e": 39.536
+        },
+        {
+          "word": "slowly",
+          "spoken": "slowly",
+          "s": 39.536,
+          "e": 40.097
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 40.097,
+          "e": 40.285
+        },
+        {
+          "word": "rub",
+          "spoken": "rub",
+          "s": 40.285,
+          "e": 40.566
+        },
+        {
+          "word": "them?",
+          "spoken": "them?",
+          "s": 40.566,
+          "e": 40.94
+        }
+      ]
+    }
+  ]
+}

@@ -563,5 +563,551 @@
    "Its static clogs the spinal gate, drowning pain before your brain hears it.",
    "Would you wire [ten thousand|10,000] hertz into your spine, or take painkillers?"
   ]
+ },
+ "e102": {
+  "slug": "ecmo-artificial-lung",
+  "title": "This Oxygenator Hijacks Your Bloodstream",
+  "lines": [
+   "Your deflated lungs sit frozen, while this [ek-mo|ECMO] drum breathes outside your chest.",
+   "Tubes drain [five liters|5 L] of dark blood per minute into spinning plastic.",
+   "Blood floods hollow polypropylene fibers packed with [one hundred percent|100%] oxygen.",
+   "Pressure gradients slam oxygen through fiber walls, stripping [C O two|CO2] out.",
+   "Your lungs never inflate; this circuit swaps gases straight inside your blood.",
+   "Warmed to [thirty-seven degrees|37°C], scarlet blood surges back into your chest.",
+   "As blood loops back, would you rest frozen lungs or force them to breathe?"
+  ]
+ },
+ "e103": {
+  "slug": "defibrillator-stops-heart",
+  "title": "Why Defibrillators Stop Your Heart",
+  "lines": [
+   "Metal paddles slam your ribs, firing [three thousand volts|3,000V] to kill your pulse.",
+   "Movies lie—shocking a flatline does nothing to dead muscle.",
+   "Instead, chaotic electrical waves make your myocardium violently quiver.",
+   "A [two hundred joule|200J] arc blasts through in [five milliseconds|5 ms].",
+   "That jolt depolarizes every cell, stopping your heart completely.",
+   "Killing that deadly storm lets your [S A|SA] node reset.",
+   "Your natural pacemaker fires a clean, steady beat.",
+   "Would you trust chest compressions or a total electrical blackout when paddles drop?"
+  ]
+ },
+ "e104": {
+  "slug": "robot-hand-tendons",
+  "title": "Why $100K Robot Hands Still Fail",
+  "lines": [
+   "A [hundred-grand|$100,000] bionic claw crushes raw eggs; your bare fingers cradle them.",
+   "Peel back skin—white tendon cables wire hollow finger joints.",
+   "Robots cram motors into knuckles, making steel fingers clumsy.",
+   "Your body hides those heavy motors up in your forearm.",
+   "Fingers hold [zero|0] muscles—just tough cords inside lubricated pulleys.",
+   "[Seventeen thousand|17,000] skin sensors adjust grip in milliseconds, outrunning your brain.",
+   "Glowing nerve arcs ease squeeze force the instant eggshells flex.",
+   "Should future claws copy forearm cables, or keep motorized knuckles?"
+  ]
+ },
+ "e105": {
+  "slug": "coronary-stent-cage",
+  "title": "This 2mm Cage Crushes Heart Plaque",
+  "lines": [
+   "This [two millimeter|2mm] steel mesh saves blocked arteries, yet removes zero cholesterol.",
+   "A hair-thin catheter wedges the collapsed cage into your yellow-plaque pinch.",
+   "Fluid pumps at [twelve atmospheres|12 atm], blasting an internal balloon outward.",
+   "Metal struts lock open, stretching the wall as blood cells surge through.",
+   "Nothing gets vacuumed—the balloon crushes hardened plaque flat like wet concrete.",
+   "The deflated balloon exits, leaving permanent scaffolding your endothelial cells turn into living pipe.",
+   "Would you leave crushed cholesterol behind steel, or demand surgeons cut it out?"
+  ]
+ },
+ "e106": {
+  "slug": "windpipe-balloon-tube",
+  "title": "This Balloon Tube Hijacks Your Windpipe",
+  "lines": [
+   "This [eight-millimeter|8mm] tube wedges past vocal cords as anesthesia paralyzes your diaphragm.",
+   "A steel blade lifts your jaw as your limp tongue plugs it.",
+   "The tube threads past vocal cords into your trachea.",
+   "A syringe injects [ten milliliters|10 mL] of air, inflating a cuff.",
+   "That balloon seals your trachea so ventilators pump oxygen inside.",
+   "Without it, stomach acid floods straight into your lungs.",
+   "[Twenty-five centimeters|25 cm] of water pressure seals without crushing tissue.",
+   "Choose your safeguard: trust that fragile air cuff, or face anesthesia cuffless."
+  ]
+ },
+ "e107": {
+  "slug": "shockwave-kidney-stone",
+  "title": "This Sound Dome Shatters Kidney Stones",
+  "lines": [
+   "Surgeons fire [two thousand|2,000] shockwaves into your back, yet your organs never tear.",
+   "Inside your swollen kidney, a jagged [six-millimeter|6mm] calcium crystal blocks the tube.",
+   "A water-filled dome on your skin aims focused acoustic arcs straight inward.",
+   "Soft tissue matches water's density, so those waves glide through unharmed.",
+   "Hitting rigid calcium, the mismatch spawns microscopic cavitation bubbles across the stone.",
+   "Each bubble violently implodes, pulverizing that crystal into passable sand.",
+   "Would you trust shockwaves to shatter stones inside you, or demand surgery?"
+  ]
+ },
+ "e108": {
+  "slug": "heart-valve-cords",
+  "title": "Why Paper-Thin Heart Flaps Never Tear",
+  "lines": [
+   "Your mitral valve is tissue-thin, yet it survives [one hundred thousand|100,000] slams daily.",
+   "Each beat, rushing blood blasts both flaps wide open.",
+   "Then swirling vortexes whip behind them, snapping them shut.",
+   "These valves hold zero muscles—they never pull themselves closed.",
+   "Collagen parachute cords—chordae tendineae—anchor them to heart-wall pillars.",
+   "At [one hundred twenty|120] [millimeters of mercury|mmHg], those cords snap taut.",
+   "They catch the shockwave so flaps never invert like a storm-blown umbrella.",
+   "Would you trust living collagen strings over titanium hinges for [one hundred thousand|100,000] slams daily?"
+  ]
+ },
+ "e109": {
+  "slug": "tranquilizer-brain-relay",
+  "title": "This Dart Jams Your Brain's Relay",
+  "lines": [
+   "A barbed dart pierces skin, collapsing awareness in [several minutes|minutes] while neurons stay live.",
+   "Sedative molecules ride your bloodstream straight into [twenty-nanometer|20nm] brain synapses.",
+   "They jam [G A B A|GABA] ports, forcing millions of chloride gates open.",
+   "Negative chloride ions flood inward, dropping neuron voltage past [minus seventy millivolts|-70mV].",
+   "Incoming electrical spikes slam that chemical wall and physically cannot fire.",
+   "Your thalamus relay scrambles, isolating active cortex regions from each other.",
+   "Should rescue darts jam this brain relay, or freeze muscles directly?"
+  ]
+ },
+ "e110": {
+  "slug": "coin-battery-burn",
+  "title": "Why Intact Batteries Liquefy Your Throat",
+  "lines": [
+   "A coin cell chars your esophagus in [two|2] hours, yet its shell never cracks.",
+   "Wedged in wet tissue, saliva bridges its positive and negative faces.",
+   "[Three volts|3V] of current snap through your throat like blue lightning.",
+   "That electricity splits water molecules inside your cells into pure hydroxide.",
+   "No acid leaks; your own body brews caustic drain cleaner lye.",
+   "At [p H twelve|pH 12], that alkali liquefies pink muscle into black sludge.",
+   "Should factories coat every coin cell in bitterant, or ban [three-volt|3V] discs from homes?"
+  ]
+ },
+ "e111": {
+  "slug": "ejection-seat-spine",
+  "title": "This Rocket Shrinks Your Spine to Save You",
+  "lines": [
+   "This explosive seat slams [twenty Gs|20 Gs] through your pelvis before the tail strikes.",
+   "Canopy bolts blow, and a rocket fires beneath your harness.",
+   "In [point two seconds|0.2s], shockwaves turn your lower back into a piston.",
+   "Fluid-filled discs squash flat between colliding vertebrae like ruptured balloons.",
+   "Your spine folds like an accordion, permanently shrinking you [one to two inches|1–2 in].",
+   "That crush absorbs the blast before your brain slams your skull.",
+   "Would you trade [two inches|2 in] of height, or stay inside a dying jet?"
+  ]
+ },
+ "e112": {
+  "slug": "mouth-breathing-skull",
+  "title": "Why Mouth Breathing Collapses Your Jaw",
+  "lines": [
+   "Your facial bones lock like concrete, yet open-mouth air caves your skull inward.",
+   "Sealed lips route glowing blue air across [twenty thousand|20,000] breaths.",
+   "Inside, [eight|8] tongue muscles brace your palate like a scaffold.",
+   "Glowing red air hijacks your mouth, dropping that tongue flat.",
+   "Unopposed cheek muscles clamp inward like a vise on [sixteen|16] teeth.",
+   "Your palate narrows, teeth crowd, and [fourteen|14] facial bones shift.",
+   "Over years, your lower jaw swings backward, recessing your chin.",
+   "So can tongue posture reshape concrete bone, or is it genetics?"
+  ]
+ },
+ "e113": {
+  "slug": "space-boils-tongue",
+  "title": "Why Space Boils Your Tongue First",
+  "lines": [
+   "Your skin traps blood liquid, yet vacuum boils your spit at [thirty-seven degrees|37°C].",
+   "Zero air pressure flashes tongue saliva and eye tears into steam.",
+   "Meanwhile, elastic skin and arteries squeeze inward like tight rubber bands.",
+   "Your [one-twenty|120] millimeter arterial pressure blocks bubbles, keeping blood completely liquid.",
+   "Instead, your lungs reverse direction and strip oxygen straight from your blood.",
+   "Deoxygenated blood hits your brain, knocking you unconscious in [fifteen seconds|15s].",
+   "With your skin holding pressure, would you hold your breath or exhale first?"
+  ]
+ },
+ "e114": {
+  "slug": "stomach-acid-shield",
+  "title": "Why Your Stomach Never Digests Itself",
+  "lines": [
+   "Churning gut acid melts raw steak, yet spares your own flesh.",
+   "At [p H one point five|pH 1.5], it strips metal behind one razor-thin lining.",
+   "Acid chews toward muscle while cells blast high-pressure alkaline mucus.",
+   "Bicarbonate neutralizes acid on contact, holding tissue at [p H seven|pH 7].",
+   "Your gut doesn't resist acid—it replaces its lining every [three days|3 days].",
+   "Break that shield, and acid carves a bleeding ulcer into muscle.",
+   "Would you upgrade the mucus pumps or armor the muscle against that churning acid?"
+  ]
+ },
+ "e115": {
+  "slug": "swallow-airway-trap",
+  "title": "Why One Tiny Droplet Locks Your Airway",
+  "lines": [
+   "Every sip you take rushes straight toward your open lungs.",
+   "A cartilage trapdoor slams over your windpipe, sealing your vocal cords.",
+   "Yet that flap never swings down on its own.",
+   "Muscles yank your voice box upward while your tongue fires down like a piston.",
+   "If a [fifty-millisecond|50ms] misfire lets one droplet graze those cords, a spasm clamps your airway shut.",
+   "To save your lungs, your throat temporarily suffocates you on one sip.",
+   "Genius fail-safe, or terrible plumbing that makes every drink a risk?"
+  ]
+ },
+ "e116": {
+  "slug": "emergency-neck-airway",
+  "title": "This Thin Gap Bypasses a Locked Airway",
+  "lines": [
+   "When your throat swells shut, a breathing tube hits a wall.",
+   "Surgeons part your neck skin, exposing a paper-thin membrane between two cartilage rings.",
+   "Your windpipe sits [fifteen millimeters|15mm] deep here, clear of thick muscle.",
+   "One horizontal blade flick parts that nearly bloodless gap into your trachea.",
+   "A [six-millimeter|6mm] tube drops below your vocal cords, bypassing the blockage.",
+   "Blue air rushes into expanding lungs in under [thirty seconds|30s].",
+   "Pick your bet: slice this [fifteen-millimeter|15mm] shortcut, or keep ramming that wall."
+  ]
+ },
+ "e117": {
+  "slug": "calf-vein-pump",
+  "title": "This Leg Pump Fights Gravity Every Step",
+  "lines": [
+   "Your heart isn't strong enough to pull blood back up.",
+   "A [four-foot|4 ft] column of blood presses down on paper-thin valves.",
+   "Heart pressure drops [ninety percent|90%] before reaching your toes.",
+   "Every stride turns your calf into a hydraulic vein press.",
+   "It crushes deep veins like toothpaste, shooting blood upward.",
+   "One-way doors slam shut in milliseconds against gravity's pull.",
+   "When one valve tears, blood slams backward and bulges veins.",
+   "Would you rather boost your heart or armor those valves?"
+  ]
+ },
+ "e118": {
+  "slug": "brain-breath-lock",
+  "title": "Why Your Brain Hijacks Your Lungs",
+  "lines": [
+   "Your chest darkens purple, yet red sparks jerk your diaphragm.",
+   "Inside your neck artery, trapped carbon dioxide turns blood acidic.",
+   "Brainstem sensors catch blood dipping below [p H seven point three five|pH 7.35].",
+   "They fire panic pulses down your spine, seizing your ribcage.",
+   "Your brain rarely triggers that gasp from low oxygen first.",
+   "It panics mainly because rising acid floods your bloodstream.",
+   "Hyperventilating before a dive drains that acid while oxygen plummets.",
+   "Silencing that alarm makes you black out—would you override your chest lock?"
+  ]
+ },
+ "e119": {
+  "slug": "trapped-sneeze",
+  "title": "What Holding a Sneeze Does to You",
+  "lines": [
+   "Pinching your nose turns a harmless reflex into an internal shockwave.",
+   "Your diaphragm slams upward, launching a [thirty to forty mile per hour|30-40 mph] windpipe blast.",
+   "Pinched nostrils and sealed lips rebound that shockwave backward.",
+   "It rockets through Eustachian tubes, bulging paper-thin eardrums outward.",
+   "Trapping both exits spikes airway pressure [twenty times|20x] higher than sneezing.",
+   "That surge spikes crimson pressure inside tiny eye capillaries.",
+   "Your soft throat wall stretches, threatening to tear and leak air.",
+   "As your lungs build pressure, will you let go or pinch?"
+  ]
+ },
+ "e120": {
+  "slug": "finger-wrinkle-grip",
+  "title": "Why Your Fingertips Wrinkle in Water",
+  "lines": [
+   "Soaked skin never swells—tiny blood vessels underneath actively pinch shut.",
+   "After [five minutes|5 min], shrinking vessels collapse your fingertip into deep ridges.",
+   "Sever that finger's nerve, and numb skin stays completely smooth.",
+   "Your brain fires sparks down nerves to clamp those vessels.",
+   "It shrinks tissue volume to carve living rain treads.",
+   "Press those ridges onto a wet marble and water channels out.",
+   "Those grooves boost wet grip speed by [twelve percent|12%].",
+   "Would you keep smooth numb skin, or let your brain shrink it?"
+  ]
+ },
+ "e121": {
+  "slug": "hiccup-nerve-misfire",
+  "title": "What a Hiccup Does to Your Airway",
+  "lines": [
+   "Your chest sucks air inward while your throat slams shut.",
+   "Your diaphragm drops like a piston, pulling air down your windpipe.",
+   "Instantly, your vocal cords snap shut like trapdoors, bouncing that air into a shockwave.",
+   "A brainstem spark hits your phrenic nerve, and [thirty-five milliseconds|35ms] later your throat snaps shut.",
+   "Your stomach isn't involved; this spasm is a leftover fetal reflex.",
+   "In the womb, it trains breathing muscles and maps your diaphragm.",
+   "So would you wait out the misfire, or hold your breath to override it?"
+  ]
+ },
+ "e122": {
+  "slug": "immune-eye-shield",
+  "title": "Why Your Body Hides Your Eyes",
+  "lines": [
+   "Your killer cells shred germs, yet one wall shields your eyes.",
+   "White cells race through red vessels and slam that shimmering barrier.",
+   "Slicing the [twenty four millimeter|24mm] eye reveals a blind zone blocking [T cells|T-cells].",
+   "Normal swelling inside this sealed sphere scars your retina blind.",
+   "One microscopic tear breaches the shield, flooding white cells inside.",
+   "They scan unfamiliar eye proteins, mistaking your tissue for parasites.",
+   "Marching across your skull, they attack your healthy eye too.",
+   "Would you trust a shield one scratch turns against both eyes?"
+  ]
+ },
+ "e123": {
+  "slug": "concussion-brain-slam",
+  "title": "What a Concussion Does to Your Brain",
+  "lines": [
+   "One hit slams your floating brain twice without cracking any bone.",
+   "Suspended in blue fluid, pink tissue rockets into the front wall.",
+   "It rebounds backward, slamming the opposite side in [fifty milliseconds|50ms].",
+   "Sharp front bony ridges bruise soft tissue on both strikes.",
+   "Nothing straps it down, so yellow nerve wires stretch like rubber.",
+   "Stretched membranes tear open, leaking red potassium and purple calcium ions.",
+   "That chemical flood jams electrical signals, forcing a temporary shutdown.",
+   "So would you risk a second hit before your brain resets?"
+  ]
+ },
+ "e124": {
+  "slug": "frostbite-finger-sacrifice",
+  "title": "Why Your Body Sacrifices Cold Fingers",
+  "lines": [
+   "Icy air forces your finger's warm blood backward down your wrist.",
+   "Just before a fingertip capillary, smooth muscle rings clamp shut.",
+   "Oxygen-starved cells turn purple while fluid leaks out.",
+   "At [twenty-eight degrees|28°F], razor ice crystals sprout between cells.",
+   "Your brain sacrifices digits to keep [ninety-eight point six degrees|98.6°F] inside your chest.",
+   "Rewarming too slowly lets ice crystals grow and shred vessel walls.",
+   "Refreezing or rubbing drives jagged ice through cell membranes, destroying tissue worse than freezing.",
+   "When icy air locks blood out, do you thaw slowly or rub them?"
+  ]
+ },
+ "e125": {
+  "slug": "sleep-paralysis-brain",
+  "title": "Why Your Brain Freezes Your Body",
+  "lines": [
+   "Your eyes snap open while one nerve wave locks every muscle.",
+   "Cortex lights gold while your brainstem fires red down your spine.",
+   "This [R E M|REM] switch clamps motor nerves to stop dream movement.",
+   "Chest muscles stay locked while your diaphragm pumps shallow breaths alone.",
+   "Your mind woke up before your brainstem released that nightly lock.",
+   "Restricted breathing mimics a crushing weight pinning you down.",
+   "Your amygdala flashes red with hallucinations for [sixty seconds|60s].",
+   "Would you fight the freeze, or wait until you blink?"
+  ]
+ },
+ "e126": {
+  "slug": "brain-freeze-artery",
+  "title": "What Brain Freeze Does to Your Skull",
+  "lines": [
+   "Icy liquid chills your mouth while hot blood floods your skull.",
+   "That cold snap fires a yellow spark up your trigeminal nerve.",
+   "Your brain panics and slams the anterior cerebral artery wide open.",
+   "Warm blood at [thirty-seven degrees|37°C] floods tissue that never froze.",
+   "Brain tissue feels nothing because it holds zero pain receptors.",
+   "The swollen artery stretches surrounding meninges, sparking sharp forehead pain.",
+   "Within [thirty seconds|30s], the vessel constricts and the ache fades.",
+   "Would you brave the artery spike, or slow your next icy sip?"
+  ]
+ },
+ "e127": {
+  "slug": "sleep-twitch-reflex",
+  "title": "Why Your Body Twitches Before Sleep",
+  "lines": [
+   "Your muscles go limp, yet one spark violently jerks your legs.",
+   "In your brainstem, dimming neurons slow your heart and breathing.",
+   "Your diaphragm sinks while leg fibers slacken toward sleep paralysis.",
+   "Your brainstem's balance sensors misread that sudden limpness as free-falling.",
+   "Your ancient brain thinks you're falling from a tree.",
+   "A red pulse fires down your spine at [one hundred meters per second|100 m/s].",
+   "It jolts [seventy percent|70%] of people to grab thin air.",
+   "Drifting back off, would you keep this fall alarm or silence it?"
+  ]
+ },
+ "e128": {
+  "slug": "knuckle-pop",
+  "title": "What Cracking Your Knuckles Actually Pops",
+  "lines": [
+   "Pulling your finger snaps a gas cavity open without touching bone.",
+   "Tension stretches the sealed capsule, pulling glowing blue fluid apart.",
+   "Inside that sac, pressure plunges in a split second.",
+   "That vacuum rips dissolved nitrogen gas straight out of the liquid.",
+   "Your bones never grind; the pop is that bubble snapping open.",
+   "For [twenty minutes|20 min], you cannot crack that same joint twice.",
+   "The gas slowly dissolves back into liquid until the capsule resets.",
+   "So will you keep pulling your fingers, or stop cracking them?"
+  ]
+ },
+ "e129": {
+  "slug": "holding-pee-kidneys",
+  "title": "What Holding Urine Does to Your Kidneys",
+  "lines": [
+   "Hold your pee too long, and your bladder doesn't just stretch.",
+   "A red sphincter clamps shut past [five hundred milliliters|500 mL].",
+   "Bladder muscle fibers overstretch and lose their elastic snap.",
+   "Rising pressure climbs two thin ureter tubes toward your kidneys.",
+   "Your bladder rarely pops—instead, pressure forces one-way flap valves open.",
+   "Amber urine surges backward into both kidneys, swelling them red.",
+   "Weakened bladder muscles then fail to fully empty later.",
+   "So do you go at first urge, or hold it in?"
+  ]
+ },
+ "e130": {
+  "slug": "empty-stomach-growls",
+  "title": "Why Hunger Makes Your Stomach Roar",
+  "lines": [
+   "Your hollow gut rumbles violently without a single bite of food.",
+   "Packed food muffles muscle waves like a padded cushion.",
+   "An empty stomach turns identical squeezes into a vibrating drum.",
+   "Your gut churns nonstop, never waiting for starvation.",
+   "After [two hours|2 hrs] empty, nerves fire a rhythmic cleaning wave.",
+   "It sweeps [p H two|pH 2] acid and bacteria down [twenty feet|20 ft] of intestine.",
+   "Trapped gas bubbles pop and echo through your hollow belly.",
+   "So is that growl real hunger, or your gut taking out trash?"
+  ]
+ },
+ "e131": {
+  "slug": "appendix-burst-loop",
+  "title": "Why Your Appendix Actually Bursts",
+  "lines": [
+   "One tiny plug strangles your appendix before infection even starts.",
+   "Trapped fluid slams a [two millimeter|2mm] exit, ballooning the red tube.",
+   "Inside, bacteria multiply, pumping gas against the stretching wall.",
+   "Pressure kinks outer vessels, clamping blue and red blood flow shut.",
+   "Your appendix is actually a bunker storing backup good gut bacteria.",
+   "Starved of oxygen, it turns dark purple within [twenty four hours|24 hrs].",
+   "A sudden tear blasts bacteria straight into your belly.",
+   "Would you keep this bunker, or remove it before one plug strikes?"
+  ]
+ },
+ "e132": {
+  "slug": "blocked-nose-cycle",
+  "title": "Why Half Your Nose Stays Blocked",
+  "lines": [
+   "Your nose slams one nostril shut without a drop of mucus.",
+   "Inside, spongy turbinate tissue floods with pulsing blood like an airbag.",
+   "Every three hours, your brain deliberately inflates one nasal side.",
+   "Fast air blasts one nostril while slow, swirling air lingers next door.",
+   "That erectile tissue gives you two different speeds of smell at once.",
+   "Slow air traps faint chemical scents that fast airflow blows past.",
+   "Blood then drains and swaps sides—so which nostril is breathing right now?"
+  ]
+ },
+ "e133": {
+  "slug": "painkiller-blind-flood",
+  "title": "How a Painkiller Finds Your Pain",
+  "lines": [
+   "Your throbbing knee flares red, yet this capsule drops completely blind.",
+   "Stomach acid dissolves it in [twenty minutes|20 min], freeing blue particles.",
+   "In [sixty seconds|60s], your heart floods head, chest, and toes.",
+   "At your injured knee, damaged cells pump yellow prostaglandin alarms.",
+   "It never steers; healthy tissue simply lacks those pain signals.",
+   "Blue molecules snap onto enzyme receptors, jamming that chemical alarm.",
+   "As those alarms fade, the red nerve spike up your spine finally quiets down.",
+   "Your knee calms, so would you swallow a blind flood again?"
+  ]
+ },
+ "e134": {
+  "slug": "pins-and-needles",
+  "title": "Why Your Sleeping Arm Goes Numb",
+  "lines": [
+   "Pinching your arm fires electric needles without blood causing one shock.",
+   "Bone crushes your glowing nerve flat, stalling every signal.",
+   "Pressure lifts, blood rushes in, and sparks blast your fingertips.",
+   "The shock isn't blood—starved fibers lose their [minus seventy millivolt|-70mV] voltage.",
+   "Inside the myelin sheath, [seventy meter per second|70 m/s] touch fibers outrun pain.",
+   "Mismatched reboots fire chaotic static straight to your brain.",
+   "Saturday night palsy tears that sheath, leaving your wrist limp for weeks.",
+   "So would you shake a pinched nerve, or let it reboot?"
+  ]
+ },
+ "e135": {
+  "slug": "heart-attack-trigger",
+  "title": "What Actually Triggers a Heart Attack",
+  "lines": [
+   "Inside your chest, a soft bulge rips before your artery clogs.",
+   "Platelets swarm that microscopic tear like a fresh skin cut.",
+   "They lock into a dark red clot and seal flow shut.",
+   "Over [seventy percent|70%] of attacks strike arteries under [fifty percent|50%] blocked.",
+   "Starved of oxygen, downstream heart muscle turns purple and stops pumping.",
+   "Distress sparks shoot up your spine and cross-fire into your left arm.",
+   "So would you trust a clean scan, or fear that tiny bulge?"
+  ]
+ },
+ "e136": {
+  "slug": "ear-ringing-phantom",
+  "title": "Why Your Ears Ring After Music",
+  "lines": [
+   "Shockwaves slam your eardrum, snapping ear sensors silent without a sound.",
+   "Three tiny bones hammer [one hundred decibel|100 dB] waves into your spiral cochlea.",
+   "Inside the fluid, [sixteen thousand|16,000] hair cells whip violently and snap dark.",
+   "That crushed patch goes completely silent, starving your auditory nerve.",
+   "The ringing isn't in your ear—your brain's hearing center flares bright red.",
+   "Panicking at the missing [four thousand hertz|4,000 Hz] gap, it hallucinates a phantom tone.",
+   "So would you silence the concert now, or let your brain fake the noise?"
+  ]
+ },
+ "e137": {
+  "slug": "gut-hit-lungs",
+  "title": "Why a Gut Hit Locks Your Lungs",
+  "lines": [
+   "One blow below your ribs freezes your breathing muscle mid-gasp.",
+   "A shockwave slams behind your stomach into the celiac plexus.",
+   "That yellow nerve hub short-circuits, firing sparks upward into your diaphragm.",
+   "Your dome muscle freezes flat instead of dropping [two centimeters|2 cm].",
+   "No air escapes—this spasm simply kills your chest vacuum.",
+   "With an open windpipe, [C O two|CO2] spikes while oxygen drops.",
+   "After [ten seconds|10s], the cramp snaps loose and air rushes in.",
+   "Would you force a breath, or wait out that blow?"
+  ]
+ },
+ "e138": {
+  "slug": "brain-sleep-shrink",
+  "title": "Why Your Brain Shrinks Every Night",
+  "lines": [
+   "Falling asleep shrinks your brain cells until fluid floods every gap.",
+   "Cerebrospinal fluid surges past neurons, sweeping dark proteins into vessels.",
+   "Your brain burns [twenty percent|20%] of your energy, creating constant waste.",
+   "Unlike your body, brain tissue has zero lymph pipes to drain it.",
+   "Deep sleep widens those channels by [sixty percent|60%] to flush them.",
+   "Stay awake, and swollen cells clamp every fluid gate shut.",
+   "Toxic clumps pile up and dim your firing synapses.",
+   "Skip sleep, and your brain marinates in trash—still pulling late nights?"
+  ]
+ },
+ "e139": {
+  "slug": "cold-nose-drip",
+  "title": "Why Your Nose Leaks in Freezing Air",
+  "lines": [
+   "Hot blood floods your nose before icy air shreds your lungs.",
+   "Swollen nasal ridges spin that freezing gust through tight tunnels.",
+   "Glowing vessels pump heat outward, turning icy blue air orange.",
+   "Glands flood the chamber with clear fluid to humidify every breath.",
+   "You aren't sick—your brain is running an emergency flash-heater.",
+   "In [half a second|0.5s], air hits [ninety-eight point six degrees|98.6°F].",
+   "Warmed air enters your lungs while exhaled vapor condenses into drips.",
+   "So would you blow it dry, or let your heater run?"
+  ]
+ },
+ "e140": {
+  "slug": "daily-vision-blackout",
+  "title": "Why Your Brain Blinds You Daily",
+  "lines": [
+   "Every rapid eye flick makes your brain mute your vision.",
+   "Without that cutoff, sideways movement smears your cortex in blur.",
+   "A neural gate slams shut for [fifty milliseconds|50ms] mid-jump.",
+   "Your eyeballs fire three rapid jumps every waking second.",
+   "Your brain intentionally blinds you so dizzying blur never triggers nausea.",
+   "Then it stamps the next sharp image backward over the gap.",
+   "Those gaps stack into about forty minutes of erased vision daily.",
+   "Would you trade that blackout to see every sickening smear?"
+  ]
+ },
+ "e141": {
+  "slug": "saliva-before-vomiting",
+  "title": "Why Your Mouth Floods Before Vomiting",
+  "lines": [
+   "Your mouth drowns in fluid without a single bite of food.",
+   "Below your ribs, green stomach acid surges up your esophagus.",
+   "Your brainstem fires a yellow nerve spark into jaw glands.",
+   "Blue salivary glands squeeze hard, spraying fluid over your teeth.",
+   "You aren't hungry—your body is building an alkaline shield.",
+   "At [p H one point five|pH 1.5], acid strips tooth enamel.",
+   "Bicarbonate saliva coats every tooth and dilutes the burn.",
+   "So would you swallow this warning flood, or spit it out?"
+  ]
  }
 }

@@ -1,0 +1,596 @@
+{
+  "episode": "e133",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 39.465,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your throbbing knee flares red, yet this capsule drops completely blind.",
+      "spoken": "Your throbbing knee flares red, yet this capsule drops completely blind.",
+      "s": 0,
+      "e": 5.225,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.348
+        },
+        {
+          "word": "throbbing",
+          "spoken": "throbbing",
+          "s": 0.348,
+          "e": 1.132
+        },
+        {
+          "word": "knee",
+          "spoken": "knee",
+          "s": 1.132,
+          "e": 1.48
+        },
+        {
+          "word": "flares",
+          "spoken": "flares",
+          "s": 1.48,
+          "e": 2.003
+        },
+        {
+          "word": "red,",
+          "spoken": "red,",
+          "s": 2.003,
+          "e": 2.264
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.264,
+          "e": 2.525
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 2.525,
+          "e": 2.874
+        },
+        {
+          "word": "capsule",
+          "spoken": "capsule",
+          "s": 2.874,
+          "e": 3.483
+        },
+        {
+          "word": "drops",
+          "spoken": "drops",
+          "s": 3.483,
+          "e": 3.919
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 3.919,
+          "e": 4.79
+        },
+        {
+          "word": "blind.",
+          "spoken": "blind.",
+          "s": 4.79,
+          "e": 5.225
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Stomach acid dissolves it in [twenty minutes|20 min], freeing blue particles.",
+      "spoken": "Stomach acid dissolves it in twenty minutes, freeing blue particles.",
+      "s": 5.27,
+      "e": 9.945,
+      "words": [
+        {
+          "word": "Stomach",
+          "spoken": "Stomach",
+          "s": 5.27,
+          "e": 5.825
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 5.825,
+          "e": 6.142
+        },
+        {
+          "word": "dissolves",
+          "spoken": "dissolves",
+          "s": 6.142,
+          "e": 6.855
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 6.855,
+          "e": 7.013
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 7.013,
+          "e": 7.172
+        },
+        {
+          "word": "20 min",
+          "spoken": "twenty minutes",
+          "s": 7.172,
+          "e": 8.202
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 8.202,
+          "e": 8.36
+        },
+        {
+          "word": "freeing",
+          "spoken": "freeing",
+          "s": 8.36,
+          "e": 8.915
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 8.915,
+          "e": 9.232
+        },
+        {
+          "word": "particles.",
+          "spoken": "particles.",
+          "s": 9.232,
+          "e": 9.945
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "In [sixty seconds|60s], your heart floods head, chest, and toes.",
+      "spoken": "In sixty seconds, your heart floods head, chest, and toes.",
+      "s": 9.99,
+      "e": 14.215,
+      "words": [
+        {
+          "word": "In",
+          "spoken": "In",
+          "s": 9.99,
+          "e": 10.17
+        },
+        {
+          "word": "60s",
+          "spoken": "sixty seconds",
+          "s": 10.17,
+          "e": 11.249
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 11.249,
+          "e": 11.428
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 11.428,
+          "e": 11.788
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 11.788,
+          "e": 12.237
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 12.237,
+          "e": 12.777
+        },
+        {
+          "word": "head,",
+          "spoken": "head,",
+          "s": 12.777,
+          "e": 13.136
+        },
+        {
+          "word": "chest,",
+          "spoken": "chest,",
+          "s": 13.136,
+          "e": 13.586
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 13.586,
+          "e": 13.855
+        },
+        {
+          "word": "toes.",
+          "spoken": "toes.",
+          "s": 13.855,
+          "e": 14.215
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "At your injured knee, damaged cells pump yellow prostaglandin alarms.",
+      "spoken": "At your injured knee, damaged cells pump yellow prostaglandin alarms.",
+      "s": 14.26,
+      "e": 19.56,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 14.26,
+          "e": 14.443
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 14.443,
+          "e": 14.808
+        },
+        {
+          "word": "injured",
+          "spoken": "injured",
+          "s": 14.808,
+          "e": 15.448
+        },
+        {
+          "word": "knee,",
+          "spoken": "knee,",
+          "s": 15.448,
+          "e": 15.813
+        },
+        {
+          "word": "damaged",
+          "spoken": "damaged",
+          "s": 15.813,
+          "e": 16.453
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 16.453,
+          "e": 16.91
+        },
+        {
+          "word": "pump",
+          "spoken": "pump",
+          "s": 16.91,
+          "e": 17.276
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 17.276,
+          "e": 17.824
+        },
+        {
+          "word": "prostaglandin",
+          "spoken": "prostaglandin",
+          "s": 17.824,
+          "e": 19.012
+        },
+        {
+          "word": "alarms.",
+          "spoken": "alarms.",
+          "s": 19.012,
+          "e": 19.56
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "It never steers; healthy tissue simply lacks those pain signals.",
+      "spoken": "It never steers; healthy tissue simply lacks those pain signals.",
+      "s": 19.605,
+      "e": 24.33,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 19.605,
+          "e": 19.783
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 19.783,
+          "e": 20.229
+        },
+        {
+          "word": "steers;",
+          "spoken": "steers;",
+          "s": 20.229,
+          "e": 20.764
+        },
+        {
+          "word": "healthy",
+          "spoken": "healthy",
+          "s": 20.764,
+          "e": 21.388
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 21.388,
+          "e": 21.923
+        },
+        {
+          "word": "simply",
+          "spoken": "simply",
+          "s": 21.923,
+          "e": 22.458
+        },
+        {
+          "word": "lacks",
+          "spoken": "lacks",
+          "s": 22.458,
+          "e": 22.904
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 22.904,
+          "e": 23.349
+        },
+        {
+          "word": "pain",
+          "spoken": "pain",
+          "s": 23.349,
+          "e": 23.706
+        },
+        {
+          "word": "signals.",
+          "spoken": "signals.",
+          "s": 23.706,
+          "e": 24.33
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Blue molecules snap onto enzyme receptors, jamming that chemical alarm.",
+      "spoken": "Blue molecules snap onto enzyme receptors, jamming that chemical alarm.",
+      "s": 24.375,
+      "e": 29.825,
+      "words": [
+        {
+          "word": "Blue",
+          "spoken": "Blue",
+          "s": 24.375,
+          "e": 24.738
+        },
+        {
+          "word": "molecules",
+          "spoken": "molecules",
+          "s": 24.738,
+          "e": 25.556
+        },
+        {
+          "word": "snap",
+          "spoken": "snap",
+          "s": 25.556,
+          "e": 25.919
+        },
+        {
+          "word": "onto",
+          "spoken": "onto",
+          "s": 25.919,
+          "e": 26.282
+        },
+        {
+          "word": "enzyme",
+          "spoken": "enzyme",
+          "s": 26.282,
+          "e": 26.828
+        },
+        {
+          "word": "receptors,",
+          "spoken": "receptors,",
+          "s": 26.828,
+          "e": 27.645
+        },
+        {
+          "word": "jamming",
+          "spoken": "jamming",
+          "s": 27.645,
+          "e": 28.281
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 28.281,
+          "e": 28.644
+        },
+        {
+          "word": "chemical",
+          "spoken": "chemical",
+          "s": 28.644,
+          "e": 29.371
+        },
+        {
+          "word": "alarm.",
+          "spoken": "alarm.",
+          "s": 29.371,
+          "e": 29.825
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "As those alarms fade, the red nerve spike up your spine finally quiets down.",
+      "spoken": "As those alarms fade, the red nerve spike up your spine finally quiets down.",
+      "s": 29.87,
+      "e": 35.595,
+      "words": [
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 29.87,
+          "e": 30.058
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 30.058,
+          "e": 30.527
+        },
+        {
+          "word": "alarms",
+          "spoken": "alarms",
+          "s": 30.527,
+          "e": 31.09
+        },
+        {
+          "word": "fade,",
+          "spoken": "fade,",
+          "s": 31.09,
+          "e": 31.465
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 31.465,
+          "e": 31.747
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 31.747,
+          "e": 32.029
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 32.029,
+          "e": 32.498
+        },
+        {
+          "word": "spike",
+          "spoken": "spike",
+          "s": 32.498,
+          "e": 32.967
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 32.967,
+          "e": 33.155
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 33.155,
+          "e": 33.53
+        },
+        {
+          "word": "spine",
+          "spoken": "spine",
+          "s": 33.53,
+          "e": 34
+        },
+        {
+          "word": "finally",
+          "spoken": "finally",
+          "s": 34,
+          "e": 34.656
+        },
+        {
+          "word": "quiets",
+          "spoken": "quiets",
+          "s": 34.656,
+          "e": 35.22
+        },
+        {
+          "word": "down.",
+          "spoken": "down.",
+          "s": 35.22,
+          "e": 35.595
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Your knee calms, so would you swallow a blind flood again?",
+      "spoken": "Your knee calms, so would you swallow a blind flood again?",
+      "s": 35.64,
+      "e": 39.465,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 35.64,
+          "e": 35.966
+        },
+        {
+          "word": "knee",
+          "spoken": "knee",
+          "s": 35.966,
+          "e": 36.291
+        },
+        {
+          "word": "calms,",
+          "spoken": "calms,",
+          "s": 36.291,
+          "e": 36.698
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 36.698,
+          "e": 36.861
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 36.861,
+          "e": 37.268
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 37.268,
+          "e": 37.512
+        },
+        {
+          "word": "swallow",
+          "spoken": "swallow",
+          "s": 37.512,
+          "e": 38.081
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 38.081,
+          "e": 38.244
+        },
+        {
+          "word": "blind",
+          "spoken": "blind",
+          "s": 38.244,
+          "e": 38.651
+        },
+        {
+          "word": "flood",
+          "spoken": "flood",
+          "s": 38.651,
+          "e": 39.058
+        },
+        {
+          "word": "again?",
+          "spoken": "again?",
+          "s": 39.058,
+          "e": 39.465
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "episode": "e131",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.115,
+  "lines": [
+    {
+      "index": 0,
+      "text": "One tiny plug strangles your appendix before infection even starts.",
+      "spoken": "One tiny plug strangles your appendix before infection even starts.",
+      "s": 0,
+      "e": 5.05,
+      "words": [
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 0,
+          "e": 0.266
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 0.266,
+          "e": 0.62
+        },
+        {
+          "word": "plug",
+          "spoken": "plug",
+          "s": 0.62,
+          "e": 0.975
+        },
+        {
+          "word": "strangles",
+          "spoken": "strangles",
+          "s": 0.975,
+          "e": 1.772
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.772,
+          "e": 2.126
+        },
+        {
+          "word": "appendix",
+          "spoken": "appendix",
+          "s": 2.126,
+          "e": 2.835
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 2.835,
+          "e": 3.367
+        },
+        {
+          "word": "infection",
+          "spoken": "infection",
+          "s": 3.367,
+          "e": 4.164
+        },
+        {
+          "word": "even",
+          "spoken": "even",
+          "s": 4.164,
+          "e": 4.518
+        },
+        {
+          "word": "starts.",
+          "spoken": "starts.",
+          "s": 4.518,
+          "e": 5.05
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Trapped fluid slams a [two millimeter|2mm] exit, ballooning the red tube.",
+      "spoken": "Trapped fluid slams a two millimeter exit, ballooning the red tube.",
+      "s": 5.095,
+      "e": 9.82,
+      "words": [
+        {
+          "word": "Trapped",
+          "spoken": "Trapped",
+          "s": 5.095,
+          "e": 5.686
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 5.686,
+          "e": 6.107
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 6.107,
+          "e": 6.529
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 6.529,
+          "e": 6.698
+        },
+        {
+          "word": "2mm",
+          "spoken": "two millimeter",
+          "s": 6.698,
+          "e": 7.795
+        },
+        {
+          "word": "exit,",
+          "spoken": "exit,",
+          "s": 7.795,
+          "e": 8.133
+        },
+        {
+          "word": "ballooning",
+          "spoken": "ballooning",
+          "s": 8.133,
+          "e": 8.976
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 8.976,
+          "e": 9.229
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 9.229,
+          "e": 9.483
+        },
+        {
+          "word": "tube.",
+          "spoken": "tube.",
+          "s": 9.483,
+          "e": 9.82
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Inside, bacteria multiply, pumping gas against the stretching wall.",
+      "spoken": "Inside, bacteria multiply, pumping gas against the stretching wall.",
+      "s": 9.865,
+      "e": 15.015,
+      "words": [
+        {
+          "word": "Inside,",
+          "spoken": "Inside,",
+          "s": 9.865,
+          "e": 10.417
+        },
+        {
+          "word": "bacteria",
+          "spoken": "bacteria",
+          "s": 10.417,
+          "e": 11.152
+        },
+        {
+          "word": "multiply,",
+          "spoken": "multiply,",
+          "s": 11.152,
+          "e": 11.888
+        },
+        {
+          "word": "pumping",
+          "spoken": "pumping",
+          "s": 11.888,
+          "e": 12.532
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 12.532,
+          "e": 12.808
+        },
+        {
+          "word": "against",
+          "spoken": "against",
+          "s": 12.808,
+          "e": 13.452
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 13.452,
+          "e": 13.728
+        },
+        {
+          "word": "stretching",
+          "spoken": "stretching",
+          "s": 13.728,
+          "e": 14.647
+        },
+        {
+          "word": "wall.",
+          "spoken": "wall.",
+          "s": 14.647,
+          "e": 15.015
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Pressure kinks outer vessels, clamping blue and red blood flow shut.",
+      "spoken": "Pressure kinks outer vessels, clamping blue and red blood flow shut.",
+      "s": 15.06,
+      "e": 19.785,
+      "words": [
+        {
+          "word": "Pressure",
+          "spoken": "Pressure",
+          "s": 15.06,
+          "e": 15.735
+        },
+        {
+          "word": "kinks",
+          "spoken": "kinks",
+          "s": 15.735,
+          "e": 16.157
+        },
+        {
+          "word": "outer",
+          "spoken": "outer",
+          "s": 16.157,
+          "e": 16.579
+        },
+        {
+          "word": "vessels,",
+          "spoken": "vessels,",
+          "s": 16.579,
+          "e": 17.169
+        },
+        {
+          "word": "clamping",
+          "spoken": "clamping",
+          "s": 17.169,
+          "e": 17.844
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 17.844,
+          "e": 18.182
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 18.182,
+          "e": 18.435
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 18.435,
+          "e": 18.688
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 18.688,
+          "e": 19.11
+        },
+        {
+          "word": "flow",
+          "spoken": "flow",
+          "s": 19.11,
+          "e": 19.447
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 19.447,
+          "e": 19.785
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your appendix is actually a bunker storing backup good gut bacteria.",
+      "spoken": "Your appendix is actually a bunker storing backup good gut bacteria.",
+      "s": 19.83,
+      "e": 24.88,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 19.83,
+          "e": 20.178
+        },
+        {
+          "word": "appendix",
+          "spoken": "appendix",
+          "s": 20.178,
+          "e": 20.875
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 20.875,
+          "e": 21.049
+        },
+        {
+          "word": "actually",
+          "spoken": "actually",
+          "s": 21.049,
+          "e": 21.746
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 21.746,
+          "e": 21.92
+        },
+        {
+          "word": "bunker",
+          "spoken": "bunker",
+          "s": 21.92,
+          "e": 22.442
+        },
+        {
+          "word": "storing",
+          "spoken": "storing",
+          "s": 22.442,
+          "e": 23.052
+        },
+        {
+          "word": "backup",
+          "spoken": "backup",
+          "s": 23.052,
+          "e": 23.574
+        },
+        {
+          "word": "good",
+          "spoken": "good",
+          "s": 23.574,
+          "e": 23.922
+        },
+        {
+          "word": "gut",
+          "spoken": "gut",
+          "s": 23.922,
+          "e": 24.183
+        },
+        {
+          "word": "bacteria.",
+          "spoken": "bacteria.",
+          "s": 24.183,
+          "e": 24.88
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Starved of oxygen, it turns dark purple within [twenty four hours|24 hrs].",
+      "spoken": "Starved of oxygen, it turns dark purple within twenty four hours.",
+      "s": 24.925,
+      "e": 29.9,
+      "words": [
+        {
+          "word": "Starved",
+          "spoken": "Starved",
+          "s": 24.925,
+          "e": 25.558
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 25.558,
+          "e": 25.739
+        },
+        {
+          "word": "oxygen,",
+          "spoken": "oxygen,",
+          "s": 25.739,
+          "e": 26.282
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 26.282,
+          "e": 26.463
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 26.463,
+          "e": 26.915
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 26.915,
+          "e": 27.277
+        },
+        {
+          "word": "purple",
+          "spoken": "purple",
+          "s": 27.277,
+          "e": 27.82
+        },
+        {
+          "word": "within",
+          "spoken": "within",
+          "s": 27.82,
+          "e": 28.362
+        },
+        {
+          "word": "24 hrs",
+          "spoken": "twenty four hours",
+          "s": 28.362,
+          "e": 29.719
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 29.719,
+          "e": 29.9
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "A sudden tear blasts bacteria straight into your belly.",
+      "spoken": "A sudden tear blasts bacteria straight into your belly.",
+      "s": 29.945,
+      "e": 33.695,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 29.945,
+          "e": 30.105
+        },
+        {
+          "word": "sudden",
+          "spoken": "sudden",
+          "s": 30.105,
+          "e": 30.583
+        },
+        {
+          "word": "tear",
+          "spoken": "tear",
+          "s": 30.583,
+          "e": 30.902
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 30.902,
+          "e": 31.381
+        },
+        {
+          "word": "bacteria",
+          "spoken": "bacteria",
+          "s": 31.381,
+          "e": 32.019
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 32.019,
+          "e": 32.658
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 32.658,
+          "e": 32.977
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 32.977,
+          "e": 33.296
+        },
+        {
+          "word": "belly.",
+          "spoken": "belly.",
+          "s": 33.296,
+          "e": 33.695
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you keep this bunker, or remove it before one plug strikes?",
+      "spoken": "Would you keep this bunker, or remove it before one plug strikes?",
+      "s": 33.74,
+      "e": 38.115,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 33.74,
+          "e": 34.161
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 34.161,
+          "e": 34.413
+        },
+        {
+          "word": "keep",
+          "spoken": "keep",
+          "s": 34.413,
+          "e": 34.75
+        },
+        {
+          "word": "this",
+          "spoken": "this",
+          "s": 34.75,
+          "e": 35.086
+        },
+        {
+          "word": "bunker,",
+          "spoken": "bunker,",
+          "s": 35.086,
+          "e": 35.591
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.591,
+          "e": 35.759
+        },
+        {
+          "word": "remove",
+          "spoken": "remove",
+          "s": 35.759,
+          "e": 36.264
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 36.264,
+          "e": 36.432
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 36.432,
+          "e": 36.937
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 36.937,
+          "e": 37.19
+        },
+        {
+          "word": "plug",
+          "spoken": "plug",
+          "s": 37.19,
+          "e": 37.526
+        },
+        {
+          "word": "strikes?",
+          "spoken": "strikes?",
+          "s": 37.526,
+          "e": 38.115
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 // Final vertical 1080x1920 @ 60fps MP4 renderer via Remotion + project-local Chrome/FFmpeg.
-import { existsSync, mkdirSync, readFileSync, rmSync, copyFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, copyFileSync, renameSync } from "node:fs";
+import { spawnSync, execFileSync } from "node:child_process";
 import { join } from "node:path";
 import { bundle } from "@remotion/bundler";
 import { selectComposition, renderMedia } from "@remotion/renderer";
 import {
-  TECH_SHORTS_DIR, TEMP_DIR, OUTPUTS_DIR, findChromeForRemotion,
+  TECH_SHORTS_DIR, TEMP_DIR, OUTPUTS_DIR, findChromeForRemotion, getLocalFfmpeg, getRemotionGpuOptions,
   resolveInsideRoot, assertSafeWritePath, assertSafeDeletePath,
 } from "./paths.mjs";
 
@@ -40,10 +41,12 @@ export async function renderEpisodeVideo(ep) {
       onProgress: () => {},
     });
 
+    const gpuOpts = getRemotionGpuOptions();
     const composition = await selectComposition({
       serveUrl,
       id: compId,
       browserExecutable,
+      ...gpuOpts,
       inputProps: timing ? { episode: ep, script: entry, timing } : undefined,
     });
 
@@ -54,7 +57,8 @@ export async function renderEpisodeVideo(ep) {
       codec: "h264",
       outputLocation: outMp4,
       browserExecutable,
-      concurrency: 2,
+      ...gpuOpts,
+      concurrency: 3,
       timeoutInMilliseconds: 60_000,
       inputProps: timing ? { episode: ep, script: entry, timing } : undefined,
       overwrite: true,
@@ -66,6 +70,22 @@ export async function renderEpisodeVideo(ep) {
         }
       },
     });
+
+    const mixWav = resolveInsideRoot(join(TECH_SHORTS_DIR, "public", "audio", `${ep}-mix.wav`), { requireSubdir: "tech-shorts" });
+    if (existsSync(mixWav)) {
+      const ffmpeg = getLocalFfmpeg();
+      const probe = spawnSync(ffmpeg, ["-i", outMp4], { encoding: "utf8", windowsHide: true });
+      if (!/Stream #.*Audio:/i.test(probe.stderr || "")) {
+        console.warn(`render (${ep}): no audio stream detected in MP4, muxing ${mixWav}...`);
+        const muxTmp = assertSafeWritePath(join(TEMP_DIR, `${compId}-mux.mp4`), { requireSubdir: "temp" });
+        execFileSync(
+          ffmpeg,
+          ["-y", "-i", outMp4, "-i", mixWav, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", muxTmp],
+          { stdio: "pipe", windowsHide: true }
+        );
+        renameSync(muxTmp, outMp4);
+      }
+    }
 
     const mirrorDir = resolveInsideRoot(join(OUTPUTS_DIR, "videos"), { requireSubdir: "outputs" });
     mkdirSync(mirrorDir, { recursive: true });

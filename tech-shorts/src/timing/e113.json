@@ -1,0 +1,563 @@
+{
+  "episode": "e113",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.92,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your skin traps blood liquid, yet vacuum boils your spit at [thirty-seven degrees|37°C].",
+      "spoken": "Your skin traps blood liquid, yet vacuum boils your spit at thirty-seven degrees.",
+      "s": 0,
+      "e": 5.8,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.341
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 0.341,
+          "e": 0.682
+        },
+        {
+          "word": "traps",
+          "spoken": "traps",
+          "s": 0.682,
+          "e": 1.109
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 1.109,
+          "e": 1.535
+        },
+        {
+          "word": "liquid,",
+          "spoken": "liquid,",
+          "s": 1.535,
+          "e": 2.047
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 2.047,
+          "e": 2.303
+        },
+        {
+          "word": "vacuum",
+          "spoken": "vacuum",
+          "s": 2.303,
+          "e": 2.815
+        },
+        {
+          "word": "boils",
+          "spoken": "boils",
+          "s": 2.815,
+          "e": 3.241
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.241,
+          "e": 3.582
+        },
+        {
+          "word": "spit",
+          "spoken": "spit",
+          "s": 3.582,
+          "e": 3.924
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 3.924,
+          "e": 4.094
+        },
+        {
+          "word": "37°C",
+          "spoken": "thirty-seven degrees",
+          "s": 4.094,
+          "e": 5.629
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 5.629,
+          "e": 5.8
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Zero air pressure flashes tongue saliva and eye tears into steam.",
+      "spoken": "Zero air pressure flashes tongue saliva and eye tears into steam.",
+      "s": 5.845,
+      "e": 10.87,
+      "words": [
+        {
+          "word": "Zero",
+          "spoken": "Zero",
+          "s": 5.845,
+          "e": 6.217
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 6.217,
+          "e": 6.496
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 6.496,
+          "e": 7.241
+        },
+        {
+          "word": "flashes",
+          "spoken": "flashes",
+          "s": 7.241,
+          "e": 7.892
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 7.892,
+          "e": 8.451
+        },
+        {
+          "word": "saliva",
+          "spoken": "saliva",
+          "s": 8.451,
+          "e": 9.009
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.009,
+          "e": 9.288
+        },
+        {
+          "word": "eye",
+          "spoken": "eye",
+          "s": 9.288,
+          "e": 9.567
+        },
+        {
+          "word": "tears",
+          "spoken": "tears",
+          "s": 9.567,
+          "e": 10.033
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 10.033,
+          "e": 10.405
+        },
+        {
+          "word": "steam.",
+          "spoken": "steam.",
+          "s": 10.405,
+          "e": 10.87
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Meanwhile, elastic skin and arteries squeeze inward like tight rubber bands.",
+      "spoken": "Meanwhile, elastic skin and arteries squeeze inward like tight rubber bands.",
+      "s": 10.915,
+      "e": 16.215,
+      "words": [
+        {
+          "word": "Meanwhile,",
+          "spoken": "Meanwhile,",
+          "s": 10.915,
+          "e": 11.66
+        },
+        {
+          "word": "elastic",
+          "spoken": "elastic",
+          "s": 11.66,
+          "e": 12.24
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 12.24,
+          "e": 12.571
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 12.571,
+          "e": 12.82
+        },
+        {
+          "word": "arteries",
+          "spoken": "arteries",
+          "s": 12.82,
+          "e": 13.482
+        },
+        {
+          "word": "squeeze",
+          "spoken": "squeeze",
+          "s": 13.482,
+          "e": 14.062
+        },
+        {
+          "word": "inward",
+          "spoken": "inward",
+          "s": 14.062,
+          "e": 14.559
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 14.559,
+          "e": 14.89
+        },
+        {
+          "word": "tight",
+          "spoken": "tight",
+          "s": 14.89,
+          "e": 15.304
+        },
+        {
+          "word": "rubber",
+          "spoken": "rubber",
+          "s": 15.304,
+          "e": 15.801
+        },
+        {
+          "word": "bands.",
+          "spoken": "bands.",
+          "s": 15.801,
+          "e": 16.215
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your [one-twenty|120] millimeter arterial pressure blocks bubbles, keeping blood completely liquid.",
+      "spoken": "Your one-twenty millimeter arterial pressure blocks bubbles, keeping blood completely liquid.",
+      "s": 16.26,
+      "e": 22.56,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 16.26,
+          "e": 16.575
+        },
+        {
+          "word": "120",
+          "spoken": "one-twenty",
+          "s": 16.575,
+          "e": 17.284
+        },
+        {
+          "word": "millimeter",
+          "spoken": "millimeter",
+          "s": 17.284,
+          "e": 18.071
+        },
+        {
+          "word": "arterial",
+          "spoken": "arterial",
+          "s": 18.071,
+          "e": 18.701
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 18.701,
+          "e": 19.331
+        },
+        {
+          "word": "blocks",
+          "spoken": "blocks",
+          "s": 19.331,
+          "e": 19.804
+        },
+        {
+          "word": "bubbles,",
+          "spoken": "bubbles,",
+          "s": 19.804,
+          "e": 20.355
+        },
+        {
+          "word": "keeping",
+          "spoken": "keeping",
+          "s": 20.355,
+          "e": 20.906
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 20.906,
+          "e": 21.3
+        },
+        {
+          "word": "completely",
+          "spoken": "completely",
+          "s": 21.3,
+          "e": 22.088
+        },
+        {
+          "word": "liquid.",
+          "spoken": "liquid.",
+          "s": 22.088,
+          "e": 22.56
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Instead, your lungs reverse direction and strip oxygen straight from your blood.",
+      "spoken": "Instead, your lungs reverse direction and strip oxygen straight from your blood.",
+      "s": 22.605,
+      "e": 27.955,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 22.605,
+          "e": 23.164
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.164,
+          "e": 23.483
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 23.483,
+          "e": 23.883
+        },
+        {
+          "word": "reverse",
+          "spoken": "reverse",
+          "s": 23.883,
+          "e": 24.442
+        },
+        {
+          "word": "direction",
+          "spoken": "direction",
+          "s": 24.442,
+          "e": 25.16
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 25.16,
+          "e": 25.4
+        },
+        {
+          "word": "strip",
+          "spoken": "strip",
+          "s": 25.4,
+          "e": 25.799
+        },
+        {
+          "word": "oxygen",
+          "spoken": "oxygen",
+          "s": 25.799,
+          "e": 26.278
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 26.278,
+          "e": 26.917
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 26.917,
+          "e": 27.236
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 27.236,
+          "e": 27.556
+        },
+        {
+          "word": "blood.",
+          "spoken": "blood.",
+          "s": 27.556,
+          "e": 27.955
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Deoxygenated blood hits your brain, knocking you unconscious in [fifteen seconds|15s].",
+      "spoken": "Deoxygenated blood hits your brain, knocking you unconscious in fifteen seconds.",
+      "s": 28,
+      "e": 33.95,
+      "words": [
+        {
+          "word": "Deoxygenated",
+          "spoken": "Deoxygenated",
+          "s": 28,
+          "e": 29.02
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 29.02,
+          "e": 29.445
+        },
+        {
+          "word": "hits",
+          "spoken": "hits",
+          "s": 29.445,
+          "e": 29.785
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 29.785,
+          "e": 30.125
+        },
+        {
+          "word": "brain,",
+          "spoken": "brain,",
+          "s": 30.125,
+          "e": 30.55
+        },
+        {
+          "word": "knocking",
+          "spoken": "knocking",
+          "s": 30.55,
+          "e": 31.23
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 31.23,
+          "e": 31.485
+        },
+        {
+          "word": "unconscious",
+          "spoken": "unconscious",
+          "s": 31.485,
+          "e": 32.42
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 32.42,
+          "e": 32.59
+        },
+        {
+          "word": "15s",
+          "spoken": "fifteen seconds",
+          "s": 32.59,
+          "e": 33.78
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 33.78,
+          "e": 33.95
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "With your skin holding pressure, would you hold your breath or exhale first?",
+      "spoken": "With your skin holding pressure, would you hold your breath or exhale first?",
+      "s": 33.995,
+      "e": 38.92,
+      "words": [
+        {
+          "word": "With",
+          "spoken": "With",
+          "s": 33.995,
+          "e": 34.313
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.313,
+          "e": 34.63
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 34.63,
+          "e": 34.948
+        },
+        {
+          "word": "holding",
+          "spoken": "holding",
+          "s": 34.948,
+          "e": 35.504
+        },
+        {
+          "word": "pressure,",
+          "spoken": "pressure,",
+          "s": 35.504,
+          "e": 36.14
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 36.14,
+          "e": 36.537
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 36.537,
+          "e": 36.775
+        },
+        {
+          "word": "hold",
+          "spoken": "hold",
+          "s": 36.775,
+          "e": 37.093
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 37.093,
+          "e": 37.411
+        },
+        {
+          "word": "breath",
+          "spoken": "breath",
+          "s": 37.411,
+          "e": 37.887
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 37.887,
+          "e": 38.046
+        },
+        {
+          "word": "exhale",
+          "spoken": "exhale",
+          "s": 38.046,
+          "e": 38.523
+        },
+        {
+          "word": "first?",
+          "spoken": "first?",
+          "s": 38.523,
+          "e": 38.92
+        }
+      ]
+    }
+  ]
+}

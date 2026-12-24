@@ -1,0 +1,554 @@
+{
+  "episode": "e130",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.885,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Your hollow gut rumbles violently without a single bite of food.",
+      "spoken": "Your hollow gut rumbles violently without a single bite of food.",
+      "s": 0,
+      "e": 4.825,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 0,
+          "e": 0.357
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 0.357,
+          "e": 0.894
+        },
+        {
+          "word": "gut",
+          "spoken": "gut",
+          "s": 0.894,
+          "e": 1.162
+        },
+        {
+          "word": "rumbles",
+          "spoken": "rumbles",
+          "s": 1.162,
+          "e": 1.787
+        },
+        {
+          "word": "violently",
+          "spoken": "violently",
+          "s": 1.787,
+          "e": 2.591
+        },
+        {
+          "word": "without",
+          "spoken": "without",
+          "s": 2.591,
+          "e": 3.217
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 3.217,
+          "e": 3.395
+        },
+        {
+          "word": "single",
+          "spoken": "single",
+          "s": 3.395,
+          "e": 3.931
+        },
+        {
+          "word": "bite",
+          "spoken": "bite",
+          "s": 3.931,
+          "e": 4.289
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 4.289,
+          "e": 4.468
+        },
+        {
+          "word": "food.",
+          "spoken": "food.",
+          "s": 4.468,
+          "e": 4.825
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Packed food muffles muscle waves like a padded cushion.",
+      "spoken": "Packed food muffles muscle waves like a padded cushion.",
+      "s": 4.87,
+      "e": 8.845,
+      "words": [
+        {
+          "word": "Packed",
+          "spoken": "Packed",
+          "s": 4.87,
+          "e": 5.377
+        },
+        {
+          "word": "food",
+          "spoken": "food",
+          "s": 5.377,
+          "e": 5.716
+        },
+        {
+          "word": "muffles",
+          "spoken": "muffles",
+          "s": 5.716,
+          "e": 6.308
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 6.308,
+          "e": 6.815
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 6.815,
+          "e": 7.238
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 7.238,
+          "e": 7.576
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.576,
+          "e": 7.746
+        },
+        {
+          "word": "padded",
+          "spoken": "padded",
+          "s": 7.746,
+          "e": 8.253
+        },
+        {
+          "word": "cushion.",
+          "spoken": "cushion.",
+          "s": 8.253,
+          "e": 8.845
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "An empty stomach turns identical squeezes into a vibrating drum.",
+      "spoken": "An empty stomach turns identical squeezes into a vibrating drum.",
+      "s": 8.89,
+      "e": 13.99,
+      "words": [
+        {
+          "word": "An",
+          "spoken": "An",
+          "s": 8.89,
+          "e": 9.075
+        },
+        {
+          "word": "empty",
+          "spoken": "empty",
+          "s": 9.075,
+          "e": 9.539
+        },
+        {
+          "word": "stomach",
+          "spoken": "stomach",
+          "s": 9.539,
+          "e": 10.188
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 10.188,
+          "e": 10.652
+        },
+        {
+          "word": "identical",
+          "spoken": "identical",
+          "s": 10.652,
+          "e": 11.486
+        },
+        {
+          "word": "squeezes",
+          "spoken": "squeezes",
+          "s": 11.486,
+          "e": 12.228
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 12.228,
+          "e": 12.599
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 12.599,
+          "e": 12.785
+        },
+        {
+          "word": "vibrating",
+          "spoken": "vibrating",
+          "s": 12.785,
+          "e": 13.619
+        },
+        {
+          "word": "drum.",
+          "spoken": "drum.",
+          "s": 13.619,
+          "e": 13.99
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your gut churns nonstop, never waiting for starvation.",
+      "spoken": "Your gut churns nonstop, never waiting for starvation.",
+      "s": 14.035,
+      "e": 18.46,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 14.035,
+          "e": 14.428
+        },
+        {
+          "word": "gut",
+          "spoken": "gut",
+          "s": 14.428,
+          "e": 14.723
+        },
+        {
+          "word": "churns",
+          "spoken": "churns",
+          "s": 14.723,
+          "e": 15.313
+        },
+        {
+          "word": "nonstop,",
+          "spoken": "nonstop,",
+          "s": 15.313,
+          "e": 16.002
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 16.002,
+          "e": 16.493
+        },
+        {
+          "word": "waiting",
+          "spoken": "waiting",
+          "s": 16.493,
+          "e": 17.182
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 17.182,
+          "e": 17.477
+        },
+        {
+          "word": "starvation.",
+          "spoken": "starvation.",
+          "s": 17.477,
+          "e": 18.46
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "After [two hours|2 hrs] empty, nerves fire a rhythmic cleaning wave.",
+      "spoken": "After two hours empty, nerves fire a rhythmic cleaning wave.",
+      "s": 18.505,
+      "e": 23.055,
+      "words": [
+        {
+          "word": "After",
+          "spoken": "After",
+          "s": 18.505,
+          "e": 18.96
+        },
+        {
+          "word": "2 hrs",
+          "spoken": "two hours",
+          "s": 18.96,
+          "e": 19.688
+        },
+        {
+          "word": "empty,",
+          "spoken": "empty,",
+          "s": 19.688,
+          "e": 20.143
+        },
+        {
+          "word": "nerves",
+          "spoken": "nerves",
+          "s": 20.143,
+          "e": 20.689
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 20.689,
+          "e": 21.053
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 21.053,
+          "e": 21.235
+        },
+        {
+          "word": "rhythmic",
+          "spoken": "rhythmic",
+          "s": 21.235,
+          "e": 21.963
+        },
+        {
+          "word": "cleaning",
+          "spoken": "cleaning",
+          "s": 21.963,
+          "e": 22.691
+        },
+        {
+          "word": "wave.",
+          "spoken": "wave.",
+          "s": 22.691,
+          "e": 23.055
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "It sweeps [p H two|pH 2] acid and bacteria down [twenty feet|20 ft] of intestine.",
+      "spoken": "It sweeps p H two acid and bacteria down twenty feet of intestine.",
+      "s": 23.1,
+      "e": 28.325,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 23.1,
+          "e": 23.297
+        },
+        {
+          "word": "sweeps",
+          "spoken": "sweeps",
+          "s": 23.297,
+          "e": 23.889
+        },
+        {
+          "word": "pH 2",
+          "spoken": "p H two",
+          "s": 23.889,
+          "e": 24.382
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 24.382,
+          "e": 24.776
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 24.776,
+          "e": 25.072
+        },
+        {
+          "word": "bacteria",
+          "spoken": "bacteria",
+          "s": 25.072,
+          "e": 25.86
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 25.86,
+          "e": 26.255
+        },
+        {
+          "word": "20 ft",
+          "spoken": "twenty feet",
+          "s": 26.255,
+          "e": 27.241
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 27.241,
+          "e": 27.438
+        },
+        {
+          "word": "intestine.",
+          "spoken": "intestine.",
+          "s": 27.438,
+          "e": 28.325
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Trapped gas bubbles pop and echo through your hollow belly.",
+      "spoken": "Trapped gas bubbles pop and echo through your hollow belly.",
+      "s": 28.37,
+      "e": 32.345,
+      "words": [
+        {
+          "word": "Trapped",
+          "spoken": "Trapped",
+          "s": 28.37,
+          "e": 28.938
+        },
+        {
+          "word": "gas",
+          "spoken": "gas",
+          "s": 28.938,
+          "e": 29.181
+        },
+        {
+          "word": "bubbles",
+          "spoken": "bubbles",
+          "s": 29.181,
+          "e": 29.749
+        },
+        {
+          "word": "pop",
+          "spoken": "pop",
+          "s": 29.749,
+          "e": 29.992
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 29.992,
+          "e": 30.236
+        },
+        {
+          "word": "echo",
+          "spoken": "echo",
+          "s": 30.236,
+          "e": 30.56
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 30.56,
+          "e": 31.128
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 31.128,
+          "e": 31.453
+        },
+        {
+          "word": "hollow",
+          "spoken": "hollow",
+          "s": 31.453,
+          "e": 31.939
+        },
+        {
+          "word": "belly.",
+          "spoken": "belly.",
+          "s": 31.939,
+          "e": 32.345
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "So is that growl real hunger, or your gut taking out trash?",
+      "spoken": "So is that growl real hunger, or your gut taking out trash?",
+      "s": 32.435,
+      "e": 36.885,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 32.435,
+          "e": 32.628
+        },
+        {
+          "word": "is",
+          "spoken": "is",
+          "s": 32.628,
+          "e": 32.822
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 32.822,
+          "e": 33.209
+        },
+        {
+          "word": "growl",
+          "spoken": "growl",
+          "s": 33.209,
+          "e": 33.693
+        },
+        {
+          "word": "real",
+          "spoken": "real",
+          "s": 33.693,
+          "e": 34.08
+        },
+        {
+          "word": "hunger,",
+          "spoken": "hunger,",
+          "s": 34.08,
+          "e": 34.66
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.66,
+          "e": 34.853
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.853,
+          "e": 35.24
+        },
+        {
+          "word": "gut",
+          "spoken": "gut",
+          "s": 35.24,
+          "e": 35.531
+        },
+        {
+          "word": "taking",
+          "spoken": "taking",
+          "s": 35.531,
+          "e": 36.111
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 36.111,
+          "e": 36.401
+        },
+        {
+          "word": "trash?",
+          "spoken": "trash?",
+          "s": 36.401,
+          "e": 36.885
+        }
+      ]
+    }
+  ]
+}

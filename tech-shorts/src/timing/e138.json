@@ -1,0 +1,578 @@
+{
+  "episode": "e138",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.515,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Falling asleep shrinks your brain cells until fluid floods every gap.",
+      "spoken": "Falling asleep shrinks your brain cells until fluid floods every gap.",
+      "s": 0,
+      "e": 4.9,
+      "words": [
+        {
+          "word": "Falling",
+          "spoken": "Falling",
+          "s": 0,
+          "e": 0.591
+        },
+        {
+          "word": "asleep",
+          "spoken": "asleep",
+          "s": 0.591,
+          "e": 1.098
+        },
+        {
+          "word": "shrinks",
+          "spoken": "shrinks",
+          "s": 1.098,
+          "e": 1.69
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.69,
+          "e": 2.028
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 2.028,
+          "e": 2.45
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 2.45,
+          "e": 2.872
+        },
+        {
+          "word": "until",
+          "spoken": "until",
+          "s": 2.872,
+          "e": 3.295
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 3.295,
+          "e": 3.717
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 3.717,
+          "e": 4.224
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 4.224,
+          "e": 4.647
+        },
+        {
+          "word": "gap.",
+          "spoken": "gap.",
+          "s": 4.647,
+          "e": 4.9
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Cerebrospinal fluid surges past neurons, sweeping dark proteins into vessels.",
+      "spoken": "Cerebrospinal fluid surges past neurons, sweeping dark proteins into vessels.",
+      "s": 4.945,
+      "e": 11.07,
+      "words": [
+        {
+          "word": "Cerebrospinal",
+          "spoken": "Cerebrospinal",
+          "s": 4.945,
+          "e": 6.151
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 6.151,
+          "e": 6.615
+        },
+        {
+          "word": "surges",
+          "spoken": "surges",
+          "s": 6.615,
+          "e": 7.172
+        },
+        {
+          "word": "past",
+          "spoken": "past",
+          "s": 7.172,
+          "e": 7.543
+        },
+        {
+          "word": "neurons,",
+          "spoken": "neurons,",
+          "s": 7.543,
+          "e": 8.193
+        },
+        {
+          "word": "sweeping",
+          "spoken": "sweeping",
+          "s": 8.193,
+          "e": 8.936
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 8.936,
+          "e": 9.307
+        },
+        {
+          "word": "proteins",
+          "spoken": "proteins",
+          "s": 9.307,
+          "e": 10.049
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 10.049,
+          "e": 10.42
+        },
+        {
+          "word": "vessels.",
+          "spoken": "vessels.",
+          "s": 10.42,
+          "e": 11.07
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your brain burns [twenty percent|20%] of your energy, creating constant waste.",
+      "spoken": "Your brain burns twenty percent of your energy, creating constant waste.",
+      "s": 11.115,
+      "e": 15.965,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 11.115,
+          "e": 11.438
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 11.438,
+          "e": 11.843
+        },
+        {
+          "word": "burns",
+          "spoken": "burns",
+          "s": 11.843,
+          "e": 12.247
+        },
+        {
+          "word": "20%",
+          "spoken": "twenty percent",
+          "s": 12.247,
+          "e": 13.298
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 13.298,
+          "e": 13.459
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.459,
+          "e": 13.783
+        },
+        {
+          "word": "energy,",
+          "spoken": "energy,",
+          "s": 13.783,
+          "e": 14.268
+        },
+        {
+          "word": "creating",
+          "spoken": "creating",
+          "s": 14.268,
+          "e": 14.914
+        },
+        {
+          "word": "constant",
+          "spoken": "constant",
+          "s": 14.914,
+          "e": 15.561
+        },
+        {
+          "word": "waste.",
+          "spoken": "waste.",
+          "s": 15.561,
+          "e": 15.965
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Unlike your body, brain tissue has zero lymph pipes to drain it.",
+      "spoken": "Unlike your body, brain tissue has zero lymph pipes to drain it.",
+      "s": 16.01,
+      "e": 20.735,
+      "words": [
+        {
+          "word": "Unlike",
+          "spoken": "Unlike",
+          "s": 16.01,
+          "e": 16.566
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 16.566,
+          "e": 16.936
+        },
+        {
+          "word": "body,",
+          "spoken": "body,",
+          "s": 16.936,
+          "e": 17.307
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 17.307,
+          "e": 17.77
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 17.77,
+          "e": 18.326
+        },
+        {
+          "word": "has",
+          "spoken": "has",
+          "s": 18.326,
+          "e": 18.604
+        },
+        {
+          "word": "zero",
+          "spoken": "zero",
+          "s": 18.604,
+          "e": 18.975
+        },
+        {
+          "word": "lymph",
+          "spoken": "lymph",
+          "s": 18.975,
+          "e": 19.438
+        },
+        {
+          "word": "pipes",
+          "spoken": "pipes",
+          "s": 19.438,
+          "e": 19.901
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 19.901,
+          "e": 20.086
+        },
+        {
+          "word": "drain",
+          "spoken": "drain",
+          "s": 20.086,
+          "e": 20.55
+        },
+        {
+          "word": "it.",
+          "spoken": "it.",
+          "s": 20.55,
+          "e": 20.735
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Deep sleep widens those channels by [sixty percent|60%] to flush them.",
+      "spoken": "Deep sleep widens those channels by sixty percent to flush them.",
+      "s": 20.78,
+      "e": 25.38,
+      "words": [
+        {
+          "word": "Deep",
+          "spoken": "Deep",
+          "s": 20.78,
+          "e": 21.127
+        },
+        {
+          "word": "sleep",
+          "spoken": "sleep",
+          "s": 21.127,
+          "e": 21.561
+        },
+        {
+          "word": "widens",
+          "spoken": "widens",
+          "s": 21.561,
+          "e": 22.082
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 22.082,
+          "e": 22.516
+        },
+        {
+          "word": "channels",
+          "spoken": "channels",
+          "s": 22.516,
+          "e": 23.21
+        },
+        {
+          "word": "by",
+          "spoken": "by",
+          "s": 23.21,
+          "e": 23.384
+        },
+        {
+          "word": "60%",
+          "spoken": "sixty percent",
+          "s": 23.384,
+          "e": 24.425
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 24.425,
+          "e": 24.599
+        },
+        {
+          "word": "flush",
+          "spoken": "flush",
+          "s": 24.599,
+          "e": 25.033
+        },
+        {
+          "word": "them.",
+          "spoken": "them.",
+          "s": 25.033,
+          "e": 25.38
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Stay awake, and swollen cells clamp every fluid gate shut.",
+      "spoken": "Stay awake, and swollen cells clamp every fluid gate shut.",
+      "s": 25.425,
+      "e": 29.675,
+      "words": [
+        {
+          "word": "Stay",
+          "spoken": "Stay",
+          "s": 25.425,
+          "e": 25.787
+        },
+        {
+          "word": "awake,",
+          "spoken": "awake,",
+          "s": 25.787,
+          "e": 26.239
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 26.239,
+          "e": 26.51
+        },
+        {
+          "word": "swollen",
+          "spoken": "swollen",
+          "s": 26.51,
+          "e": 27.143
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 27.143,
+          "e": 27.595
+        },
+        {
+          "word": "clamp",
+          "spoken": "clamp",
+          "s": 27.595,
+          "e": 28.047
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 28.047,
+          "e": 28.499
+        },
+        {
+          "word": "fluid",
+          "spoken": "fluid",
+          "s": 28.499,
+          "e": 28.952
+        },
+        {
+          "word": "gate",
+          "spoken": "gate",
+          "s": 28.952,
+          "e": 29.313
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 29.313,
+          "e": 29.675
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Toxic clumps pile up and dim your firing synapses.",
+      "spoken": "Toxic clumps pile up and dim your firing synapses.",
+      "s": 29.72,
+      "e": 33.545,
+      "words": [
+        {
+          "word": "Toxic",
+          "spoken": "Toxic",
+          "s": 29.72,
+          "e": 30.186
+        },
+        {
+          "word": "clumps",
+          "spoken": "clumps",
+          "s": 30.186,
+          "e": 30.746
+        },
+        {
+          "word": "pile",
+          "spoken": "pile",
+          "s": 30.746,
+          "e": 31.119
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 31.119,
+          "e": 31.306
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 31.306,
+          "e": 31.586
+        },
+        {
+          "word": "dim",
+          "spoken": "dim",
+          "s": 31.586,
+          "e": 31.866
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 31.866,
+          "e": 32.239
+        },
+        {
+          "word": "firing",
+          "spoken": "firing",
+          "s": 32.239,
+          "e": 32.799
+        },
+        {
+          "word": "synapses.",
+          "spoken": "synapses.",
+          "s": 32.799,
+          "e": 33.545
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Skip sleep, and your brain marinates in trash—still pulling late nights?",
+      "spoken": "Skip sleep, and your brain marinates in trash—still pulling late nights?",
+      "s": 33.59,
+      "e": 38.515,
+      "words": [
+        {
+          "word": "Skip",
+          "spoken": "Skip",
+          "s": 33.59,
+          "e": 33.924
+        },
+        {
+          "word": "sleep,",
+          "spoken": "sleep,",
+          "s": 33.924,
+          "e": 34.341
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 34.341,
+          "e": 34.592
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 34.592,
+          "e": 34.926
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 34.926,
+          "e": 35.343
+        },
+        {
+          "word": "marinates",
+          "spoken": "marinates",
+          "s": 35.343,
+          "e": 36.094
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 36.094,
+          "e": 36.261
+        },
+        {
+          "word": "trash—still",
+          "spoken": "trash—still",
+          "s": 36.261,
+          "e": 37.096
+        },
+        {
+          "word": "pulling",
+          "spoken": "pulling",
+          "s": 37.096,
+          "e": 37.68
+        },
+        {
+          "word": "late",
+          "spoken": "late",
+          "s": 37.68,
+          "e": 38.014
+        },
+        {
+          "word": "nights?",
+          "spoken": "nights?",
+          "s": 38.014,
+          "e": 38.515
+        }
+      ]
+    }
+  ]
+}

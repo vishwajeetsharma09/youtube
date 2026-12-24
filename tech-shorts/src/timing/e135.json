@@ -1,0 +1,527 @@
+{
+  "episode": "e135",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 32.565,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Inside your chest, a soft bulge rips before your artery clogs.",
+      "spoken": "Inside your chest, a soft bulge rips before your artery clogs.",
+      "s": 0,
+      "e": 4.7,
+      "words": [
+        {
+          "word": "Inside",
+          "spoken": "Inside",
+          "s": 0,
+          "e": 0.553
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.553,
+          "e": 0.922
+        },
+        {
+          "word": "chest,",
+          "spoken": "chest,",
+          "s": 0.922,
+          "e": 1.382
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.382,
+          "e": 1.567
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 1.567,
+          "e": 1.935
+        },
+        {
+          "word": "bulge",
+          "spoken": "bulge",
+          "s": 1.935,
+          "e": 2.396
+        },
+        {
+          "word": "rips",
+          "spoken": "rips",
+          "s": 2.396,
+          "e": 2.765
+        },
+        {
+          "word": "before",
+          "spoken": "before",
+          "s": 2.765,
+          "e": 3.318
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.318,
+          "e": 3.686
+        },
+        {
+          "word": "artery",
+          "spoken": "artery",
+          "s": 3.686,
+          "e": 4.239
+        },
+        {
+          "word": "clogs.",
+          "spoken": "clogs.",
+          "s": 4.239,
+          "e": 4.7
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Platelets swarm that microscopic tear like a fresh skin cut.",
+      "spoken": "Platelets swarm that microscopic tear like a fresh skin cut.",
+      "s": 4.745,
+      "e": 8.895,
+      "words": [
+        {
+          "word": "Platelets",
+          "spoken": "Platelets",
+          "s": 4.745,
+          "e": 5.477
+        },
+        {
+          "word": "swarm",
+          "spoken": "swarm",
+          "s": 5.477,
+          "e": 5.884
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 5.884,
+          "e": 6.21
+        },
+        {
+          "word": "microscopic",
+          "spoken": "microscopic",
+          "s": 6.21,
+          "e": 7.105
+        },
+        {
+          "word": "tear",
+          "spoken": "tear",
+          "s": 7.105,
+          "e": 7.43
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 7.43,
+          "e": 7.756
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.756,
+          "e": 7.919
+        },
+        {
+          "word": "fresh",
+          "spoken": "fresh",
+          "s": 7.919,
+          "e": 8.325
+        },
+        {
+          "word": "skin",
+          "spoken": "skin",
+          "s": 8.325,
+          "e": 8.651
+        },
+        {
+          "word": "cut.",
+          "spoken": "cut.",
+          "s": 8.651,
+          "e": 8.895
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "They lock into a dark red clot and seal flow shut.",
+      "spoken": "They lock into a dark red clot and seal flow shut.",
+      "s": 8.94,
+      "e": 12.64,
+      "words": [
+        {
+          "word": "They",
+          "spoken": "They",
+          "s": 8.94,
+          "e": 9.31
+        },
+        {
+          "word": "lock",
+          "spoken": "lock",
+          "s": 9.31,
+          "e": 9.68
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 9.68,
+          "e": 10.05
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 10.05,
+          "e": 10.235
+        },
+        {
+          "word": "dark",
+          "spoken": "dark",
+          "s": 10.235,
+          "e": 10.605
+        },
+        {
+          "word": "red",
+          "spoken": "red",
+          "s": 10.605,
+          "e": 10.882
+        },
+        {
+          "word": "clot",
+          "spoken": "clot",
+          "s": 10.882,
+          "e": 11.252
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 11.252,
+          "e": 11.53
+        },
+        {
+          "word": "seal",
+          "spoken": "seal",
+          "s": 11.53,
+          "e": 11.9
+        },
+        {
+          "word": "flow",
+          "spoken": "flow",
+          "s": 11.9,
+          "e": 12.27
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 12.27,
+          "e": 12.64
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Over [seventy percent|70%] of attacks strike arteries under [fifty percent|50%] blocked.",
+      "spoken": "Over seventy percent of attacks strike arteries under fifty percent blocked.",
+      "s": 12.685,
+      "e": 17.91,
+      "words": [
+        {
+          "word": "Over",
+          "spoken": "Over",
+          "s": 12.685,
+          "e": 13.007
+        },
+        {
+          "word": "70%",
+          "spoken": "seventy percent",
+          "s": 13.007,
+          "e": 14.132
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 14.132,
+          "e": 14.293
+        },
+        {
+          "word": "attacks",
+          "spoken": "attacks",
+          "s": 14.293,
+          "e": 14.855
+        },
+        {
+          "word": "strike",
+          "spoken": "strike",
+          "s": 14.855,
+          "e": 15.338
+        },
+        {
+          "word": "arteries",
+          "spoken": "arteries",
+          "s": 15.338,
+          "e": 15.981
+        },
+        {
+          "word": "under",
+          "spoken": "under",
+          "s": 15.981,
+          "e": 16.383
+        },
+        {
+          "word": "50%",
+          "spoken": "fifty percent",
+          "s": 16.383,
+          "e": 17.347
+        },
+        {
+          "word": "blocked.",
+          "spoken": "blocked.",
+          "s": 17.347,
+          "e": 17.91
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Starved of oxygen, downstream heart muscle turns purple and stops pumping.",
+      "spoken": "Starved of oxygen, downstream heart muscle turns purple and stops pumping.",
+      "s": 17.955,
+      "e": 23.455,
+      "words": [
+        {
+          "word": "Starved",
+          "spoken": "Starved",
+          "s": 17.955,
+          "e": 18.576
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 18.576,
+          "e": 18.753
+        },
+        {
+          "word": "oxygen,",
+          "spoken": "oxygen,",
+          "s": 18.753,
+          "e": 19.286
+        },
+        {
+          "word": "downstream",
+          "spoken": "downstream",
+          "s": 19.286,
+          "e": 20.173
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 20.173,
+          "e": 20.616
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 20.616,
+          "e": 21.149
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 21.149,
+          "e": 21.592
+        },
+        {
+          "word": "purple",
+          "spoken": "purple",
+          "s": 21.592,
+          "e": 22.124
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 22.124,
+          "e": 22.39
+        },
+        {
+          "word": "stops",
+          "spoken": "stops",
+          "s": 22.39,
+          "e": 22.834
+        },
+        {
+          "word": "pumping.",
+          "spoken": "pumping.",
+          "s": 22.834,
+          "e": 23.455
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Distress sparks shoot up your spine and cross-fire into your left arm.",
+      "spoken": "Distress sparks shoot up your spine and cross-fire into your left arm.",
+      "s": 23.5,
+      "e": 28.2,
+      "words": [
+        {
+          "word": "Distress",
+          "spoken": "Distress",
+          "s": 23.5,
+          "e": 24.16
+        },
+        {
+          "word": "sparks",
+          "spoken": "sparks",
+          "s": 24.16,
+          "e": 24.654
+        },
+        {
+          "word": "shoot",
+          "spoken": "shoot",
+          "s": 24.654,
+          "e": 25.067
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 25.067,
+          "e": 25.232
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 25.232,
+          "e": 25.561
+        },
+        {
+          "word": "spine",
+          "spoken": "spine",
+          "s": 25.561,
+          "e": 25.974
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 25.974,
+          "e": 26.221
+        },
+        {
+          "word": "cross-fire",
+          "spoken": "cross-fire",
+          "s": 26.221,
+          "e": 26.963
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 26.963,
+          "e": 27.293
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 27.293,
+          "e": 27.623
+        },
+        {
+          "word": "left",
+          "spoken": "left",
+          "s": 27.623,
+          "e": 27.953
+        },
+        {
+          "word": "arm.",
+          "spoken": "arm.",
+          "s": 27.953,
+          "e": 28.2
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "So would you trust a clean scan, or fear that tiny bulge?",
+      "spoken": "So would you trust a clean scan, or fear that tiny bulge?",
+      "s": 28.29,
+      "e": 32.565,
+      "words": [
+        {
+          "word": "So",
+          "spoken": "So",
+          "s": 28.29,
+          "e": 28.48
+        },
+        {
+          "word": "would",
+          "spoken": "would",
+          "s": 28.48,
+          "e": 28.955
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 28.955,
+          "e": 29.24
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 29.24,
+          "e": 29.715
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 29.715,
+          "e": 29.905
+        },
+        {
+          "word": "clean",
+          "spoken": "clean",
+          "s": 29.905,
+          "e": 30.38
+        },
+        {
+          "word": "scan,",
+          "spoken": "scan,",
+          "s": 30.38,
+          "e": 30.76
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 30.76,
+          "e": 30.95
+        },
+        {
+          "word": "fear",
+          "spoken": "fear",
+          "s": 30.95,
+          "e": 31.33
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 31.33,
+          "e": 31.71
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 31.71,
+          "e": 32.09
+        },
+        {
+          "word": "bulge?",
+          "spoken": "bulge?",
+          "s": 32.09,
+          "e": 32.565
+        }
+      ]
+    }
+  ]
+}

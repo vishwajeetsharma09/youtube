@@ -1,0 +1,569 @@
+{
+  "episode": "e115",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 34.445,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Every sip you take rushes straight toward your open lungs.",
+      "spoken": "Every sip you take rushes straight toward your open lungs.",
+      "s": 0,
+      "e": 3.8,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 0,
+          "e": 0.396
+        },
+        {
+          "word": "sip",
+          "spoken": "sip",
+          "s": 0.396,
+          "e": 0.633
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 0.633,
+          "e": 0.871
+        },
+        {
+          "word": "take",
+          "spoken": "take",
+          "s": 0.871,
+          "e": 1.188
+        },
+        {
+          "word": "rushes",
+          "spoken": "rushes",
+          "s": 1.188,
+          "e": 1.663
+        },
+        {
+          "word": "straight",
+          "spoken": "straight",
+          "s": 1.663,
+          "e": 2.296
+        },
+        {
+          "word": "toward",
+          "spoken": "toward",
+          "s": 2.296,
+          "e": 2.771
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 2.771,
+          "e": 3.088
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 3.088,
+          "e": 3.404
+        },
+        {
+          "word": "lungs.",
+          "spoken": "lungs.",
+          "s": 3.404,
+          "e": 3.8
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A cartilage trapdoor slams over your windpipe, sealing your vocal cords.",
+      "spoken": "A cartilage trapdoor slams over your windpipe, sealing your vocal cords.",
+      "s": 3.845,
+      "e": 8.97,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 3.845,
+          "e": 4.013
+        },
+        {
+          "word": "cartilage",
+          "spoken": "cartilage",
+          "s": 4.013,
+          "e": 4.769
+        },
+        {
+          "word": "trapdoor",
+          "spoken": "trapdoor",
+          "s": 4.769,
+          "e": 5.441
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 5.441,
+          "e": 5.861
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 5.861,
+          "e": 6.197
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.197,
+          "e": 6.534
+        },
+        {
+          "word": "windpipe,",
+          "spoken": "windpipe,",
+          "s": 6.534,
+          "e": 7.206
+        },
+        {
+          "word": "sealing",
+          "spoken": "sealing",
+          "s": 7.206,
+          "e": 7.794
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 7.794,
+          "e": 8.13
+        },
+        {
+          "word": "vocal",
+          "spoken": "vocal",
+          "s": 8.13,
+          "e": 8.55
+        },
+        {
+          "word": "cords.",
+          "spoken": "cords.",
+          "s": 8.55,
+          "e": 8.97
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Yet that flap never swings down on its own.",
+      "spoken": "Yet that flap never swings down on its own.",
+      "s": 9.015,
+      "e": 12.165,
+      "words": [
+        {
+          "word": "Yet",
+          "spoken": "Yet",
+          "s": 9.015,
+          "e": 9.293
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 9.293,
+          "e": 9.664
+        },
+        {
+          "word": "flap",
+          "spoken": "flap",
+          "s": 9.664,
+          "e": 10.034
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 10.034,
+          "e": 10.497
+        },
+        {
+          "word": "swings",
+          "spoken": "swings",
+          "s": 10.497,
+          "e": 11.053
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 11.053,
+          "e": 11.424
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 11.424,
+          "e": 11.609
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 11.609,
+          "e": 11.887
+        },
+        {
+          "word": "own.",
+          "spoken": "own.",
+          "s": 11.887,
+          "e": 12.165
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Muscles yank your voice box upward while your tongue fires down like a piston.",
+      "spoken": "Muscles yank your voice box upward while your tongue fires down like a piston.",
+      "s": 12.21,
+      "e": 17.51,
+      "words": [
+        {
+          "word": "Muscles",
+          "spoken": "Muscles",
+          "s": 12.21,
+          "e": 12.781
+        },
+        {
+          "word": "yank",
+          "spoken": "yank",
+          "s": 12.781,
+          "e": 13.107
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.107,
+          "e": 13.433
+        },
+        {
+          "word": "voice",
+          "spoken": "voice",
+          "s": 13.433,
+          "e": 13.841
+        },
+        {
+          "word": "box",
+          "spoken": "box",
+          "s": 13.841,
+          "e": 14.085
+        },
+        {
+          "word": "upward",
+          "spoken": "upward",
+          "s": 14.085,
+          "e": 14.575
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 14.575,
+          "e": 14.982
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 14.982,
+          "e": 15.308
+        },
+        {
+          "word": "tongue",
+          "spoken": "tongue",
+          "s": 15.308,
+          "e": 15.798
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 15.798,
+          "e": 16.205
+        },
+        {
+          "word": "down",
+          "spoken": "down",
+          "s": 16.205,
+          "e": 16.532
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 16.532,
+          "e": 16.858
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 16.858,
+          "e": 17.021
+        },
+        {
+          "word": "piston.",
+          "spoken": "piston.",
+          "s": 17.021,
+          "e": 17.51
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "If a [fifty-millisecond|50ms] misfire lets one droplet graze those cords, a spasm clamps your airway shut.",
+      "spoken": "If a fifty-millisecond misfire lets one droplet graze those cords, a spasm clamps your airway shut.",
+      "s": 17.555,
+      "e": 24.53,
+      "words": [
+        {
+          "word": "If",
+          "spoken": "If",
+          "s": 17.555,
+          "e": 17.723
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 17.723,
+          "e": 17.891
+        },
+        {
+          "word": "50ms",
+          "spoken": "fifty-millisecond",
+          "s": 17.891,
+          "e": 19.236
+        },
+        {
+          "word": "misfire",
+          "spoken": "misfire",
+          "s": 19.236,
+          "e": 19.824
+        },
+        {
+          "word": "lets",
+          "spoken": "lets",
+          "s": 19.824,
+          "e": 20.16
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 20.16,
+          "e": 20.412
+        },
+        {
+          "word": "droplet",
+          "spoken": "droplet",
+          "s": 20.412,
+          "e": 21
+        },
+        {
+          "word": "graze",
+          "spoken": "graze",
+          "s": 21,
+          "e": 21.421
+        },
+        {
+          "word": "those",
+          "spoken": "those",
+          "s": 21.421,
+          "e": 21.841
+        },
+        {
+          "word": "cords,",
+          "spoken": "cords,",
+          "s": 21.841,
+          "e": 22.261
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 22.261,
+          "e": 22.429
+        },
+        {
+          "word": "spasm",
+          "spoken": "spasm",
+          "s": 22.429,
+          "e": 22.849
+        },
+        {
+          "word": "clamps",
+          "spoken": "clamps",
+          "s": 22.849,
+          "e": 23.353
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.353,
+          "e": 23.69
+        },
+        {
+          "word": "airway",
+          "spoken": "airway",
+          "s": 23.69,
+          "e": 24.194
+        },
+        {
+          "word": "shut.",
+          "spoken": "shut.",
+          "s": 24.194,
+          "e": 24.53
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "To save your lungs, your throat temporarily suffocates you on one sip.",
+      "spoken": "To save your lungs, your throat temporarily suffocates you on one sip.",
+      "s": 24.575,
+      "e": 29.4,
+      "words": [
+        {
+          "word": "To",
+          "spoken": "To",
+          "s": 24.575,
+          "e": 24.744
+        },
+        {
+          "word": "save",
+          "spoken": "save",
+          "s": 24.744,
+          "e": 25.083
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 25.083,
+          "e": 25.421
+        },
+        {
+          "word": "lungs,",
+          "spoken": "lungs,",
+          "s": 25.421,
+          "e": 25.845
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 25.845,
+          "e": 26.183
+        },
+        {
+          "word": "throat",
+          "spoken": "throat",
+          "s": 26.183,
+          "e": 26.691
+        },
+        {
+          "word": "temporarily",
+          "spoken": "temporarily",
+          "s": 26.691,
+          "e": 27.622
+        },
+        {
+          "word": "suffocates",
+          "spoken": "suffocates",
+          "s": 27.622,
+          "e": 28.469
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 28.469,
+          "e": 28.723
+        },
+        {
+          "word": "on",
+          "spoken": "on",
+          "s": 28.723,
+          "e": 28.892
+        },
+        {
+          "word": "one",
+          "spoken": "one",
+          "s": 28.892,
+          "e": 29.146
+        },
+        {
+          "word": "sip.",
+          "spoken": "sip.",
+          "s": 29.146,
+          "e": 29.4
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Genius fail-safe, or terrible plumbing that makes every drink a risk?",
+      "spoken": "Genius fail-safe, or terrible plumbing that makes every drink a risk?",
+      "s": 29.445,
+      "e": 34.445,
+      "words": [
+        {
+          "word": "Genius",
+          "spoken": "Genius",
+          "s": 29.445,
+          "e": 29.971
+        },
+        {
+          "word": "fail-safe,",
+          "spoken": "fail-safe,",
+          "s": 29.971,
+          "e": 30.673
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 30.673,
+          "e": 30.849
+        },
+        {
+          "word": "terrible",
+          "spoken": "terrible",
+          "s": 30.849,
+          "e": 31.55
+        },
+        {
+          "word": "plumbing",
+          "spoken": "plumbing",
+          "s": 31.55,
+          "e": 32.252
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 32.252,
+          "e": 32.603
+        },
+        {
+          "word": "makes",
+          "spoken": "makes",
+          "s": 32.603,
+          "e": 33.041
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 33.041,
+          "e": 33.48
+        },
+        {
+          "word": "drink",
+          "spoken": "drink",
+          "s": 33.48,
+          "e": 33.919
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 33.919,
+          "e": 34.094
+        },
+        {
+          "word": "risk?",
+          "spoken": "risk?",
+          "s": 34.094,
+          "e": 34.445
+        }
+      ]
+    }
+  ]
+}

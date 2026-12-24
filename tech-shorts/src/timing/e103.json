@@ -1,0 +1,536 @@
+{
+  "episode": "e103",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 38.29,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Metal paddles slam your ribs, firing [three thousand volts|3,000V] to kill your pulse.",
+      "spoken": "Metal paddles slam your ribs, firing three thousand volts to kill your pulse.",
+      "s": 0,
+      "e": 5.575,
+      "words": [
+        {
+          "word": "Metal",
+          "spoken": "Metal",
+          "s": 0,
+          "e": 0.442
+        },
+        {
+          "word": "paddles",
+          "spoken": "paddles",
+          "s": 0.442,
+          "e": 1.062
+        },
+        {
+          "word": "slam",
+          "spoken": "slam",
+          "s": 1.062,
+          "e": 1.416
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.416,
+          "e": 1.77
+        },
+        {
+          "word": "ribs,",
+          "spoken": "ribs,",
+          "s": 1.77,
+          "e": 2.124
+        },
+        {
+          "word": "firing",
+          "spoken": "firing",
+          "s": 2.124,
+          "e": 2.655
+        },
+        {
+          "word": "3,000V",
+          "spoken": "three thousand volts",
+          "s": 2.655,
+          "e": 4.248
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 4.248,
+          "e": 4.425
+        },
+        {
+          "word": "kill",
+          "spoken": "kill",
+          "s": 4.425,
+          "e": 4.779
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 4.779,
+          "e": 5.133
+        },
+        {
+          "word": "pulse.",
+          "spoken": "pulse.",
+          "s": 5.133,
+          "e": 5.575
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Movies lie—shocking a flatline does nothing to dead muscle.",
+      "spoken": "Movies lie—shocking a flatline does nothing to dead muscle.",
+      "s": 5.62,
+      "e": 10.145,
+      "words": [
+        {
+          "word": "Movies",
+          "spoken": "Movies",
+          "s": 5.62,
+          "e": 6.163
+        },
+        {
+          "word": "lie—shocking",
+          "spoken": "lie—shocking",
+          "s": 6.163,
+          "e": 7.159
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.159,
+          "e": 7.34
+        },
+        {
+          "word": "flatline",
+          "spoken": "flatline",
+          "s": 7.34,
+          "e": 8.063
+        },
+        {
+          "word": "does",
+          "spoken": "does",
+          "s": 8.063,
+          "e": 8.425
+        },
+        {
+          "word": "nothing",
+          "spoken": "nothing",
+          "s": 8.425,
+          "e": 9.059
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 9.059,
+          "e": 9.24
+        },
+        {
+          "word": "dead",
+          "spoken": "dead",
+          "s": 9.24,
+          "e": 9.602
+        },
+        {
+          "word": "muscle.",
+          "spoken": "muscle.",
+          "s": 9.602,
+          "e": 10.145
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Instead, chaotic electrical waves make your myocardium violently quiver.",
+      "spoken": "Instead, chaotic electrical waves make your myocardium violently quiver.",
+      "s": 10.19,
+      "e": 15.815,
+      "words": [
+        {
+          "word": "Instead,",
+          "spoken": "Instead,",
+          "s": 10.19,
+          "e": 10.825
+        },
+        {
+          "word": "chaotic",
+          "spoken": "chaotic",
+          "s": 10.825,
+          "e": 11.46
+        },
+        {
+          "word": "electrical",
+          "spoken": "electrical",
+          "s": 11.46,
+          "e": 12.367
+        },
+        {
+          "word": "waves",
+          "spoken": "waves",
+          "s": 12.367,
+          "e": 12.821
+        },
+        {
+          "word": "make",
+          "spoken": "make",
+          "s": 12.821,
+          "e": 13.184
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.184,
+          "e": 13.547
+        },
+        {
+          "word": "myocardium",
+          "spoken": "myocardium",
+          "s": 13.547,
+          "e": 14.454
+        },
+        {
+          "word": "violently",
+          "spoken": "violently",
+          "s": 14.454,
+          "e": 15.271
+        },
+        {
+          "word": "quiver.",
+          "spoken": "quiver.",
+          "s": 15.271,
+          "e": 15.815
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "A [two hundred joule|200J] arc blasts through in [five milliseconds|5 ms].",
+      "spoken": "A two hundred joule arc blasts through in five milliseconds.",
+      "s": 15.86,
+      "e": 19.985,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 15.86,
+          "e": 16.016
+        },
+        {
+          "word": "200J",
+          "spoken": "two hundred joule",
+          "s": 16.016,
+          "e": 17.183
+        },
+        {
+          "word": "arc",
+          "spoken": "arc",
+          "s": 17.183,
+          "e": 17.417
+        },
+        {
+          "word": "blasts",
+          "spoken": "blasts",
+          "s": 17.417,
+          "e": 17.884
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 17.884,
+          "e": 18.428
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 18.428,
+          "e": 18.584
+        },
+        {
+          "word": "5 ms",
+          "spoken": "five milliseconds",
+          "s": 18.584,
+          "e": 19.829
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 19.829,
+          "e": 19.985
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "That jolt depolarizes every cell, stopping your heart completely.",
+      "spoken": "That jolt depolarizes every cell, stopping your heart completely.",
+      "s": 20.03,
+      "e": 24.955,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 20.03,
+          "e": 20.388
+        },
+        {
+          "word": "jolt",
+          "spoken": "jolt",
+          "s": 20.388,
+          "e": 20.746
+        },
+        {
+          "word": "depolarizes",
+          "spoken": "depolarizes",
+          "s": 20.746,
+          "e": 21.731
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 21.731,
+          "e": 22.179
+        },
+        {
+          "word": "cell,",
+          "spoken": "cell,",
+          "s": 22.179,
+          "e": 22.537
+        },
+        {
+          "word": "stopping",
+          "spoken": "stopping",
+          "s": 22.537,
+          "e": 23.254
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 23.254,
+          "e": 23.612
+        },
+        {
+          "word": "heart",
+          "spoken": "heart",
+          "s": 23.612,
+          "e": 24.06
+        },
+        {
+          "word": "completely.",
+          "spoken": "completely.",
+          "s": 24.06,
+          "e": 24.955
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Killing that deadly storm lets your [S A|SA] node reset.",
+      "spoken": "Killing that deadly storm lets your S A node reset.",
+      "s": 25,
+      "e": 28.8,
+      "words": [
+        {
+          "word": "Killing",
+          "spoken": "Killing",
+          "s": 25,
+          "e": 25.649
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 25.649,
+          "e": 26.02
+        },
+        {
+          "word": "deadly",
+          "spoken": "deadly",
+          "s": 26.02,
+          "e": 26.576
+        },
+        {
+          "word": "storm",
+          "spoken": "storm",
+          "s": 26.576,
+          "e": 27.039
+        },
+        {
+          "word": "lets",
+          "spoken": "lets",
+          "s": 27.039,
+          "e": 27.41
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 27.41,
+          "e": 27.78
+        },
+        {
+          "word": "SA",
+          "spoken": "S A",
+          "s": 27.78,
+          "e": 27.966
+        },
+        {
+          "word": "node",
+          "spoken": "node",
+          "s": 27.966,
+          "e": 28.337
+        },
+        {
+          "word": "reset.",
+          "spoken": "reset.",
+          "s": 28.337,
+          "e": 28.8
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Your natural pacemaker fires a clean, steady beat.",
+      "spoken": "Your natural pacemaker fires a clean, steady beat.",
+      "s": 28.845,
+      "e": 32.52,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 28.845,
+          "e": 29.195
+        },
+        {
+          "word": "natural",
+          "spoken": "natural",
+          "s": 29.195,
+          "e": 29.808
+        },
+        {
+          "word": "pacemaker",
+          "spoken": "pacemaker",
+          "s": 29.808,
+          "e": 30.595
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 30.595,
+          "e": 31.033
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 31.033,
+          "e": 31.208
+        },
+        {
+          "word": "clean,",
+          "spoken": "clean,",
+          "s": 31.208,
+          "e": 31.645
+        },
+        {
+          "word": "steady",
+          "spoken": "steady",
+          "s": 31.645,
+          "e": 32.17
+        },
+        {
+          "word": "beat.",
+          "spoken": "beat.",
+          "s": 32.17,
+          "e": 32.52
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you trust chest compressions or a total electrical blackout when paddles drop?",
+      "spoken": "Would you trust chest compressions or a total electrical blackout when paddles drop?",
+      "s": 32.565,
+      "e": 38.29,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 32.565,
+          "e": 32.963
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 32.963,
+          "e": 33.201
+        },
+        {
+          "word": "trust",
+          "spoken": "trust",
+          "s": 33.201,
+          "e": 33.599
+        },
+        {
+          "word": "chest",
+          "spoken": "chest",
+          "s": 33.599,
+          "e": 33.996
+        },
+        {
+          "word": "compressions",
+          "spoken": "compressions",
+          "s": 33.996,
+          "e": 34.95
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 34.95,
+          "e": 35.109
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 35.109,
+          "e": 35.268
+        },
+        {
+          "word": "total",
+          "spoken": "total",
+          "s": 35.268,
+          "e": 35.666
+        },
+        {
+          "word": "electrical",
+          "spoken": "electrical",
+          "s": 35.666,
+          "e": 36.461
+        },
+        {
+          "word": "blackout",
+          "spoken": "blackout",
+          "s": 36.461,
+          "e": 37.097
+        },
+        {
+          "word": "when",
+          "spoken": "when",
+          "s": 37.097,
+          "e": 37.415
+        },
+        {
+          "word": "paddles",
+          "spoken": "paddles",
+          "s": 37.415,
+          "e": 37.972
+        },
+        {
+          "word": "drop?",
+          "spoken": "drop?",
+          "s": 37.972,
+          "e": 38.29
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "episode": "e119",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 39.565,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Pinching your nose turns a harmless reflex into an internal shockwave.",
+      "spoken": "Pinching your nose turns a harmless reflex into an internal shockwave.",
+      "s": 0,
+      "e": 4.975,
+      "words": [
+        {
+          "word": "Pinching",
+          "spoken": "Pinching",
+          "s": 0,
+          "e": 0.663
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 0.663,
+          "e": 0.995
+        },
+        {
+          "word": "nose",
+          "spoken": "nose",
+          "s": 0.995,
+          "e": 1.327
+        },
+        {
+          "word": "turns",
+          "spoken": "turns",
+          "s": 1.327,
+          "e": 1.741
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 1.741,
+          "e": 1.907
+        },
+        {
+          "word": "harmless",
+          "spoken": "harmless",
+          "s": 1.907,
+          "e": 2.57
+        },
+        {
+          "word": "reflex",
+          "spoken": "reflex",
+          "s": 2.57,
+          "e": 3.068
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 3.068,
+          "e": 3.4
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 3.4,
+          "e": 3.565
+        },
+        {
+          "word": "internal",
+          "spoken": "internal",
+          "s": 3.565,
+          "e": 4.229
+        },
+        {
+          "word": "shockwave.",
+          "spoken": "shockwave.",
+          "s": 4.229,
+          "e": 4.975
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Your diaphragm slams upward, launching a [thirty to forty mile per hour|30-40 mph] windpipe blast.",
+      "spoken": "Your diaphragm slams upward, launching a thirty to forty mile per hour windpipe blast.",
+      "s": 5.02,
+      "e": 11.095,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 5.02,
+          "e": 5.357
+        },
+        {
+          "word": "diaphragm",
+          "spoken": "diaphragm",
+          "s": 5.357,
+          "e": 6.117
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 6.117,
+          "e": 6.539
+        },
+        {
+          "word": "upward,",
+          "spoken": "upward,",
+          "s": 6.539,
+          "e": 7.045
+        },
+        {
+          "word": "launching",
+          "spoken": "launching",
+          "s": 7.045,
+          "e": 7.804
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 7.804,
+          "e": 7.973
+        },
+        {
+          "word": "30-40 mph",
+          "spoken": "thirty to forty mile per hour",
+          "s": 7.973,
+          "e": 9.998
+        },
+        {
+          "word": "windpipe",
+          "spoken": "windpipe",
+          "s": 9.998,
+          "e": 10.673
+        },
+        {
+          "word": "blast.",
+          "spoken": "blast.",
+          "s": 10.673,
+          "e": 11.095
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Pinched nostrils and sealed lips rebound that shockwave backward.",
+      "spoken": "Pinched nostrils and sealed lips rebound that shockwave backward.",
+      "s": 11.14,
+      "e": 15.815,
+      "words": [
+        {
+          "word": "Pinched",
+          "spoken": "Pinched",
+          "s": 11.14,
+          "e": 11.724
+        },
+        {
+          "word": "nostrils",
+          "spoken": "nostrils",
+          "s": 11.724,
+          "e": 12.392
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 12.392,
+          "e": 12.643
+        },
+        {
+          "word": "sealed",
+          "spoken": "sealed",
+          "s": 12.643,
+          "e": 13.144
+        },
+        {
+          "word": "lips",
+          "spoken": "lips",
+          "s": 13.144,
+          "e": 13.478
+        },
+        {
+          "word": "rebound",
+          "spoken": "rebound",
+          "s": 13.478,
+          "e": 14.062
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 14.062,
+          "e": 14.396
+        },
+        {
+          "word": "shockwave",
+          "spoken": "shockwave",
+          "s": 14.396,
+          "e": 15.147
+        },
+        {
+          "word": "backward.",
+          "spoken": "backward.",
+          "s": 15.147,
+          "e": 15.815
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "It rockets through Eustachian tubes, bulging paper-thin eardrums outward.",
+      "spoken": "It rockets through Eustachian tubes, bulging paper-thin eardrums outward.",
+      "s": 15.86,
+      "e": 21.01,
+      "words": [
+        {
+          "word": "It",
+          "spoken": "It",
+          "s": 15.86,
+          "e": 16.026
+        },
+        {
+          "word": "rockets",
+          "spoken": "rockets",
+          "s": 16.026,
+          "e": 16.608
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 16.608,
+          "e": 17.189
+        },
+        {
+          "word": "Eustachian",
+          "spoken": "Eustachian",
+          "s": 17.189,
+          "e": 18.02
+        },
+        {
+          "word": "tubes,",
+          "spoken": "tubes,",
+          "s": 18.02,
+          "e": 18.435
+        },
+        {
+          "word": "bulging",
+          "spoken": "bulging",
+          "s": 18.435,
+          "e": 19.016
+        },
+        {
+          "word": "paper-thin",
+          "spoken": "paper-thin",
+          "s": 19.016,
+          "e": 19.764
+        },
+        {
+          "word": "eardrums",
+          "spoken": "eardrums",
+          "s": 19.764,
+          "e": 20.429
+        },
+        {
+          "word": "outward.",
+          "spoken": "outward.",
+          "s": 20.429,
+          "e": 21.01
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Trapping both exits spikes airway pressure [twenty times|20x] higher than sneezing.",
+      "spoken": "Trapping both exits spikes airway pressure twenty times higher than sneezing.",
+      "s": 21.055,
+      "e": 26.255,
+      "words": [
+        {
+          "word": "Trapping",
+          "spoken": "Trapping",
+          "s": 21.055,
+          "e": 21.685
+        },
+        {
+          "word": "both",
+          "spoken": "both",
+          "s": 21.685,
+          "e": 22
+        },
+        {
+          "word": "exits",
+          "spoken": "exits",
+          "s": 22,
+          "e": 22.394
+        },
+        {
+          "word": "spikes",
+          "spoken": "spikes",
+          "s": 22.394,
+          "e": 22.867
+        },
+        {
+          "word": "airway",
+          "spoken": "airway",
+          "s": 22.867,
+          "e": 23.34
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 23.34,
+          "e": 23.97
+        },
+        {
+          "word": "20x",
+          "spoken": "twenty times",
+          "s": 23.97,
+          "e": 24.837
+        },
+        {
+          "word": "higher",
+          "spoken": "higher",
+          "s": 24.837,
+          "e": 25.31
+        },
+        {
+          "word": "than",
+          "spoken": "than",
+          "s": 25.31,
+          "e": 25.625
+        },
+        {
+          "word": "sneezing.",
+          "spoken": "sneezing.",
+          "s": 25.625,
+          "e": 26.255
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "That surge spikes crimson pressure inside tiny eye capillaries.",
+      "spoken": "That surge spikes crimson pressure inside tiny eye capillaries.",
+      "s": 26.3,
+      "e": 31.05,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 26.3,
+          "e": 26.652
+        },
+        {
+          "word": "surge",
+          "spoken": "surge",
+          "s": 26.652,
+          "e": 27.092
+        },
+        {
+          "word": "spikes",
+          "spoken": "spikes",
+          "s": 27.092,
+          "e": 27.619
+        },
+        {
+          "word": "crimson",
+          "spoken": "crimson",
+          "s": 27.619,
+          "e": 28.235
+        },
+        {
+          "word": "pressure",
+          "spoken": "pressure",
+          "s": 28.235,
+          "e": 28.939
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 28.939,
+          "e": 29.467
+        },
+        {
+          "word": "tiny",
+          "spoken": "tiny",
+          "s": 29.467,
+          "e": 29.819
+        },
+        {
+          "word": "eye",
+          "spoken": "eye",
+          "s": 29.819,
+          "e": 30.082
+        },
+        {
+          "word": "capillaries.",
+          "spoken": "capillaries.",
+          "s": 30.082,
+          "e": 31.05
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Your soft throat wall stretches, threatening to tear and leak air.",
+      "spoken": "Your soft throat wall stretches, threatening to tear and leak air.",
+      "s": 31.095,
+      "e": 35.57,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 31.095,
+          "e": 31.426
+        },
+        {
+          "word": "soft",
+          "spoken": "soft",
+          "s": 31.426,
+          "e": 31.758
+        },
+        {
+          "word": "throat",
+          "spoken": "throat",
+          "s": 31.758,
+          "e": 32.255
+        },
+        {
+          "word": "wall",
+          "spoken": "wall",
+          "s": 32.255,
+          "e": 32.587
+        },
+        {
+          "word": "stretches,",
+          "spoken": "stretches,",
+          "s": 32.587,
+          "e": 33.332
+        },
+        {
+          "word": "threatening",
+          "spoken": "threatening",
+          "s": 33.332,
+          "e": 34.244
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 34.244,
+          "e": 34.41
+        },
+        {
+          "word": "tear",
+          "spoken": "tear",
+          "s": 34.41,
+          "e": 34.741
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 34.741,
+          "e": 34.99
+        },
+        {
+          "word": "leak",
+          "spoken": "leak",
+          "s": 34.99,
+          "e": 35.321
+        },
+        {
+          "word": "air.",
+          "spoken": "air.",
+          "s": 35.321,
+          "e": 35.57
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "As your lungs build pressure, will you let go or pinch?",
+      "spoken": "As your lungs build pressure, will you let go or pinch?",
+      "s": 35.615,
+      "e": 39.565,
+      "words": [
+        {
+          "word": "As",
+          "spoken": "As",
+          "s": 35.615,
+          "e": 35.799
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 35.799,
+          "e": 36.166
+        },
+        {
+          "word": "lungs",
+          "spoken": "lungs",
+          "s": 36.166,
+          "e": 36.625
+        },
+        {
+          "word": "build",
+          "spoken": "build",
+          "s": 36.625,
+          "e": 37.085
+        },
+        {
+          "word": "pressure,",
+          "spoken": "pressure,",
+          "s": 37.085,
+          "e": 37.82
+        },
+        {
+          "word": "will",
+          "spoken": "will",
+          "s": 37.82,
+          "e": 38.187
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 38.187,
+          "e": 38.463
+        },
+        {
+          "word": "let",
+          "spoken": "let",
+          "s": 38.463,
+          "e": 38.738
+        },
+        {
+          "word": "go",
+          "spoken": "go",
+          "s": 38.738,
+          "e": 38.922
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 38.922,
+          "e": 39.106
+        },
+        {
+          "word": "pinch?",
+          "spoken": "pinch?",
+          "s": 39.106,
+          "e": 39.565
+        }
+      ]
+    }
+  ]
+}

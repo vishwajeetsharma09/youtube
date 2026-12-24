@@ -1,0 +1,560 @@
+{
+  "episode": "e137",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 36.615,
+  "lines": [
+    {
+      "index": 0,
+      "text": "One blow below your ribs freezes your breathing muscle mid-gasp.",
+      "spoken": "One blow below your ribs freezes your breathing muscle mid-gasp.",
+      "s": 0,
+      "e": 4.625,
+      "words": [
+        {
+          "word": "One",
+          "spoken": "One",
+          "s": 0,
+          "e": 0.262
+        },
+        {
+          "word": "blow",
+          "spoken": "blow",
+          "s": 0.262,
+          "e": 0.611
+        },
+        {
+          "word": "below",
+          "spoken": "below",
+          "s": 0.611,
+          "e": 1.047
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.047,
+          "e": 1.396
+        },
+        {
+          "word": "ribs",
+          "spoken": "ribs",
+          "s": 1.396,
+          "e": 1.745
+        },
+        {
+          "word": "freezes",
+          "spoken": "freezes",
+          "s": 1.745,
+          "e": 2.356
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 2.356,
+          "e": 2.705
+        },
+        {
+          "word": "breathing",
+          "spoken": "breathing",
+          "s": 2.705,
+          "e": 3.491
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 3.491,
+          "e": 4.014
+        },
+        {
+          "word": "mid-gasp.",
+          "spoken": "mid-gasp.",
+          "s": 4.014,
+          "e": 4.625
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "A shockwave slams behind your stomach into the celiac plexus.",
+      "spoken": "A shockwave slams behind your stomach into the celiac plexus.",
+      "s": 4.67,
+      "e": 8.995,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 4.67,
+          "e": 4.836
+        },
+        {
+          "word": "shockwave",
+          "spoken": "shockwave",
+          "s": 4.836,
+          "e": 5.585
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 5.585,
+          "e": 6.001
+        },
+        {
+          "word": "behind",
+          "spoken": "behind",
+          "s": 6.001,
+          "e": 6.5
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 6.5,
+          "e": 6.832
+        },
+        {
+          "word": "stomach",
+          "spoken": "stomach",
+          "s": 6.832,
+          "e": 7.415
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 7.415,
+          "e": 7.747
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 7.747,
+          "e": 7.997
+        },
+        {
+          "word": "celiac",
+          "spoken": "celiac",
+          "s": 7.997,
+          "e": 8.496
+        },
+        {
+          "word": "plexus.",
+          "spoken": "plexus.",
+          "s": 8.496,
+          "e": 8.995
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "That yellow nerve hub short-circuits, firing sparks upward into your diaphragm.",
+      "spoken": "That yellow nerve hub short-circuits, firing sparks upward into your diaphragm.",
+      "s": 9.04,
+      "e": 14.515,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 9.04,
+          "e": 9.372
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 9.372,
+          "e": 9.87
+        },
+        {
+          "word": "nerve",
+          "spoken": "nerve",
+          "s": 9.87,
+          "e": 10.284
+        },
+        {
+          "word": "hub",
+          "spoken": "hub",
+          "s": 10.284,
+          "e": 10.533
+        },
+        {
+          "word": "short-circuits,",
+          "spoken": "short-circuits,",
+          "s": 10.533,
+          "e": 11.612
+        },
+        {
+          "word": "firing",
+          "spoken": "firing",
+          "s": 11.612,
+          "e": 12.109
+        },
+        {
+          "word": "sparks",
+          "spoken": "sparks",
+          "s": 12.109,
+          "e": 12.607
+        },
+        {
+          "word": "upward",
+          "spoken": "upward",
+          "s": 12.607,
+          "e": 13.105
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 13.105,
+          "e": 13.437
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.437,
+          "e": 13.768
+        },
+        {
+          "word": "diaphragm.",
+          "spoken": "diaphragm.",
+          "s": 13.768,
+          "e": 14.515
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your dome muscle freezes flat instead of dropping [two centimeters|2 cm].",
+      "spoken": "Your dome muscle freezes flat instead of dropping two centimeters.",
+      "s": 14.56,
+      "e": 19.435,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 14.56,
+          "e": 14.896
+        },
+        {
+          "word": "dome",
+          "spoken": "dome",
+          "s": 14.896,
+          "e": 15.232
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 15.232,
+          "e": 15.737
+        },
+        {
+          "word": "freezes",
+          "spoken": "freezes",
+          "s": 15.737,
+          "e": 16.325
+        },
+        {
+          "word": "flat",
+          "spoken": "flat",
+          "s": 16.325,
+          "e": 16.661
+        },
+        {
+          "word": "instead",
+          "spoken": "instead",
+          "s": 16.661,
+          "e": 17.25
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 17.25,
+          "e": 17.418
+        },
+        {
+          "word": "dropping",
+          "spoken": "dropping",
+          "s": 17.418,
+          "e": 18.09
+        },
+        {
+          "word": "2 cm",
+          "spoken": "two centimeters",
+          "s": 18.09,
+          "e": 19.267
+        },
+        {
+          "word": ".",
+          "spoken": ".",
+          "s": 19.267,
+          "e": 19.435
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "No air escapes—this spasm simply kills your chest vacuum.",
+      "spoken": "No air escapes—this spasm simply kills your chest vacuum.",
+      "s": 19.48,
+      "e": 24.105,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 19.48,
+          "e": 19.677
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 19.677,
+          "e": 19.972
+        },
+        {
+          "word": "escapes—this",
+          "spoken": "escapes—this",
+          "s": 19.972,
+          "e": 21.054
+        },
+        {
+          "word": "spasm",
+          "spoken": "spasm",
+          "s": 21.054,
+          "e": 21.546
+        },
+        {
+          "word": "simply",
+          "spoken": "simply",
+          "s": 21.546,
+          "e": 22.137
+        },
+        {
+          "word": "kills",
+          "spoken": "kills",
+          "s": 22.137,
+          "e": 22.629
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 22.629,
+          "e": 23.023
+        },
+        {
+          "word": "chest",
+          "spoken": "chest",
+          "s": 23.023,
+          "e": 23.515
+        },
+        {
+          "word": "vacuum.",
+          "spoken": "vacuum.",
+          "s": 23.515,
+          "e": 24.105
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "With an open windpipe, [C O two|CO2] spikes while oxygen drops.",
+      "spoken": "With an open windpipe, C O two spikes while oxygen drops.",
+      "s": 24.15,
+      "e": 28.85,
+      "words": [
+        {
+          "word": "With",
+          "spoken": "With",
+          "s": 24.15,
+          "e": 24.568
+        },
+        {
+          "word": "an",
+          "spoken": "an",
+          "s": 24.568,
+          "e": 24.777
+        },
+        {
+          "word": "open",
+          "spoken": "open",
+          "s": 24.777,
+          "e": 25.194
+        },
+        {
+          "word": "windpipe,",
+          "spoken": "windpipe,",
+          "s": 25.194,
+          "e": 26.03
+        },
+        {
+          "word": "CO2",
+          "spoken": "C O two",
+          "s": 26.03,
+          "e": 26.552
+        },
+        {
+          "word": "spikes",
+          "spoken": "spikes",
+          "s": 26.552,
+          "e": 27.179
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 27.179,
+          "e": 27.701
+        },
+        {
+          "word": "oxygen",
+          "spoken": "oxygen",
+          "s": 27.701,
+          "e": 28.328
+        },
+        {
+          "word": "drops.",
+          "spoken": "drops.",
+          "s": 28.328,
+          "e": 28.85
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "After [ten seconds|10s], the cramp snaps loose and air rushes in.",
+      "spoken": "After ten seconds, the cramp snaps loose and air rushes in.",
+      "s": 28.895,
+      "e": 33.195,
+      "words": [
+        {
+          "word": "After",
+          "spoken": "After",
+          "s": 28.895,
+          "e": 29.334
+        },
+        {
+          "word": "10s",
+          "spoken": "ten seconds",
+          "s": 29.334,
+          "e": 30.211
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 30.211,
+          "e": 30.387
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.387,
+          "e": 30.65
+        },
+        {
+          "word": "cramp",
+          "spoken": "cramp",
+          "s": 30.65,
+          "e": 31.089
+        },
+        {
+          "word": "snaps",
+          "spoken": "snaps",
+          "s": 31.089,
+          "e": 31.528
+        },
+        {
+          "word": "loose",
+          "spoken": "loose",
+          "s": 31.528,
+          "e": 31.966
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 31.966,
+          "e": 32.23
+        },
+        {
+          "word": "air",
+          "spoken": "air",
+          "s": 32.23,
+          "e": 32.493
+        },
+        {
+          "word": "rushes",
+          "spoken": "rushes",
+          "s": 32.493,
+          "e": 33.019
+        },
+        {
+          "word": "in.",
+          "spoken": "in.",
+          "s": 33.019,
+          "e": 33.195
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you force a breath, or wait out that blow?",
+      "spoken": "Would you force a breath, or wait out that blow?",
+      "s": 33.24,
+      "e": 36.615,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 33.24,
+          "e": 33.684
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 33.684,
+          "e": 33.951
+        },
+        {
+          "word": "force",
+          "spoken": "force",
+          "s": 33.951,
+          "e": 34.395
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 34.395,
+          "e": 34.572
+        },
+        {
+          "word": "breath,",
+          "spoken": "breath,",
+          "s": 34.572,
+          "e": 35.105
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.105,
+          "e": 35.283
+        },
+        {
+          "word": "wait",
+          "spoken": "wait",
+          "s": 35.283,
+          "e": 35.638
+        },
+        {
+          "word": "out",
+          "spoken": "out",
+          "s": 35.638,
+          "e": 35.904
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 35.904,
+          "e": 36.26
+        },
+        {
+          "word": "blow?",
+          "spoken": "blow?",
+          "s": 36.26,
+          "e": 36.615
+        }
+      ]
+    }
+  ]
+}

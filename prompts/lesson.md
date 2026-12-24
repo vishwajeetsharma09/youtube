@@ -1,4 +1,4 @@
-This Short failed to reach our **1,00,000+ (1 Lakh) view Hit bar**: it got {{multiple}}x normal views. Compare its views, likes, retention %, comments, subs, hook, and title with our top performers and write ONE concise, testable production rule (max 40 words, single paragraph) to boost views above 1 Lakh and grow subscribers.
+This Short failed to reach our **100,000+ view Hit bar**: it got {{multiple}}x normal views. Compare its views, likes, retention %, comments, subs gained, hook, and title with our top performers and write ONE concise, testable production rule (max 40 words, single paragraph) to boost views and grow subscribers.
 
 Underperformer:
 {{flop}}

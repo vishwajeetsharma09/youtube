@@ -1,0 +1,584 @@
+{
+  "episode": "e126",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 37.99,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Icy liquid chills your mouth while hot blood floods your skull.",
+      "spoken": "Icy liquid chills your mouth while hot blood floods your skull.",
+      "s": 0,
+      "e": 4.3,
+      "words": [
+        {
+          "word": "Icy",
+          "spoken": "Icy",
+          "s": 0,
+          "e": 0.248
+        },
+        {
+          "word": "liquid",
+          "spoken": "liquid",
+          "s": 0.248,
+          "e": 0.744
+        },
+        {
+          "word": "chills",
+          "spoken": "chills",
+          "s": 0.744,
+          "e": 1.24
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.24,
+          "e": 1.571
+        },
+        {
+          "word": "mouth",
+          "spoken": "mouth",
+          "s": 1.571,
+          "e": 1.985
+        },
+        {
+          "word": "while",
+          "spoken": "while",
+          "s": 1.985,
+          "e": 2.398
+        },
+        {
+          "word": "hot",
+          "spoken": "hot",
+          "s": 2.398,
+          "e": 2.646
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 2.646,
+          "e": 3.06
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 3.06,
+          "e": 3.556
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.556,
+          "e": 3.887
+        },
+        {
+          "word": "skull.",
+          "spoken": "skull.",
+          "s": 3.887,
+          "e": 4.3
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "That cold snap fires a yellow spark up your trigeminal nerve.",
+      "spoken": "That cold snap fires a yellow spark up your trigeminal nerve.",
+      "s": 4.345,
+      "e": 8.945,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 4.345,
+          "e": 4.706
+        },
+        {
+          "word": "cold",
+          "spoken": "cold",
+          "s": 4.706,
+          "e": 5.067
+        },
+        {
+          "word": "snap",
+          "spoken": "snap",
+          "s": 5.067,
+          "e": 5.427
+        },
+        {
+          "word": "fires",
+          "spoken": "fires",
+          "s": 5.427,
+          "e": 5.878
+        },
+        {
+          "word": "a",
+          "spoken": "a",
+          "s": 5.878,
+          "e": 6.059
+        },
+        {
+          "word": "yellow",
+          "spoken": "yellow",
+          "s": 6.059,
+          "e": 6.6
+        },
+        {
+          "word": "spark",
+          "spoken": "spark",
+          "s": 6.6,
+          "e": 7.051
+        },
+        {
+          "word": "up",
+          "spoken": "up",
+          "s": 7.051,
+          "e": 7.231
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 7.231,
+          "e": 7.592
+        },
+        {
+          "word": "trigeminal",
+          "spoken": "trigeminal",
+          "s": 7.592,
+          "e": 8.494
+        },
+        {
+          "word": "nerve.",
+          "spoken": "nerve.",
+          "s": 8.494,
+          "e": 8.945
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Your brain panics and slams the anterior cerebral artery wide open.",
+      "spoken": "Your brain panics and slams the anterior cerebral artery wide open.",
+      "s": 8.99,
+      "e": 14.315,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 8.99,
+          "e": 9.37
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 9.37,
+          "e": 9.846
+        },
+        {
+          "word": "panics",
+          "spoken": "panics",
+          "s": 9.846,
+          "e": 10.416
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 10.416,
+          "e": 10.702
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 10.702,
+          "e": 11.177
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 11.177,
+          "e": 11.462
+        },
+        {
+          "word": "anterior",
+          "spoken": "anterior",
+          "s": 11.462,
+          "e": 12.223
+        },
+        {
+          "word": "cerebral",
+          "spoken": "cerebral",
+          "s": 12.223,
+          "e": 12.984
+        },
+        {
+          "word": "artery",
+          "spoken": "artery",
+          "s": 12.984,
+          "e": 13.554
+        },
+        {
+          "word": "wide",
+          "spoken": "wide",
+          "s": 13.554,
+          "e": 13.935
+        },
+        {
+          "word": "open.",
+          "spoken": "open.",
+          "s": 13.935,
+          "e": 14.315
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Warm blood at [thirty-seven degrees|37°C] floods tissue that never froze.",
+      "spoken": "Warm blood at thirty-seven degrees floods tissue that never froze.",
+      "s": 14.36,
+      "e": 18.96,
+      "words": [
+        {
+          "word": "Warm",
+          "spoken": "Warm",
+          "s": 14.36,
+          "e": 14.695
+        },
+        {
+          "word": "blood",
+          "spoken": "blood",
+          "s": 14.695,
+          "e": 15.113
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "s": 15.113,
+          "e": 15.28
+        },
+        {
+          "word": "37°C",
+          "spoken": "thirty-seven degrees",
+          "s": 15.28,
+          "e": 16.785
+        },
+        {
+          "word": "floods",
+          "spoken": "floods",
+          "s": 16.785,
+          "e": 17.287
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 17.287,
+          "e": 17.789
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 17.789,
+          "e": 18.124
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 18.124,
+          "e": 18.542
+        },
+        {
+          "word": "froze.",
+          "spoken": "froze.",
+          "s": 18.542,
+          "e": 18.96
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Brain tissue feels nothing because it holds zero pain receptors.",
+      "spoken": "Brain tissue feels nothing because it holds zero pain receptors.",
+      "s": 19.005,
+      "e": 23.705,
+      "words": [
+        {
+          "word": "Brain",
+          "spoken": "Brain",
+          "s": 19.005,
+          "e": 19.44
+        },
+        {
+          "word": "tissue",
+          "spoken": "tissue",
+          "s": 19.44,
+          "e": 19.962
+        },
+        {
+          "word": "feels",
+          "spoken": "feels",
+          "s": 19.962,
+          "e": 20.398
+        },
+        {
+          "word": "nothing",
+          "spoken": "nothing",
+          "s": 20.398,
+          "e": 21.007
+        },
+        {
+          "word": "because",
+          "spoken": "because",
+          "s": 21.007,
+          "e": 21.616
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 21.616,
+          "e": 21.79
+        },
+        {
+          "word": "holds",
+          "spoken": "holds",
+          "s": 21.79,
+          "e": 22.225
+        },
+        {
+          "word": "zero",
+          "spoken": "zero",
+          "s": 22.225,
+          "e": 22.574
+        },
+        {
+          "word": "pain",
+          "spoken": "pain",
+          "s": 22.574,
+          "e": 22.922
+        },
+        {
+          "word": "receptors.",
+          "spoken": "receptors.",
+          "s": 22.922,
+          "e": 23.705
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "The swollen artery stretches surrounding meninges, sparking sharp forehead pain.",
+      "spoken": "The swollen artery stretches surrounding meninges, sparking sharp forehead pain.",
+      "s": 23.75,
+      "e": 29.325,
+      "words": [
+        {
+          "word": "The",
+          "spoken": "The",
+          "s": 23.75,
+          "e": 23.992
+        },
+        {
+          "word": "swollen",
+          "spoken": "swollen",
+          "s": 23.992,
+          "e": 24.558
+        },
+        {
+          "word": "artery",
+          "spoken": "artery",
+          "s": 24.558,
+          "e": 25.043
+        },
+        {
+          "word": "stretches",
+          "spoken": "stretches",
+          "s": 25.043,
+          "e": 25.77
+        },
+        {
+          "word": "surrounding",
+          "spoken": "surrounding",
+          "s": 25.77,
+          "e": 26.659
+        },
+        {
+          "word": "meninges,",
+          "spoken": "meninges,",
+          "s": 26.659,
+          "e": 27.305
+        },
+        {
+          "word": "sparking",
+          "spoken": "sparking",
+          "s": 27.305,
+          "e": 27.951
+        },
+        {
+          "word": "sharp",
+          "spoken": "sharp",
+          "s": 27.951,
+          "e": 28.355
+        },
+        {
+          "word": "forehead",
+          "spoken": "forehead",
+          "s": 28.355,
+          "e": 29.002
+        },
+        {
+          "word": "pain.",
+          "spoken": "pain.",
+          "s": 29.002,
+          "e": 29.325
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Within [thirty seconds|30s], the vessel constricts and the ache fades.",
+      "spoken": "Within thirty seconds, the vessel constricts and the ache fades.",
+      "s": 29.37,
+      "e": 33.595,
+      "words": [
+        {
+          "word": "Within",
+          "spoken": "Within",
+          "s": 29.37,
+          "e": 29.831
+        },
+        {
+          "word": "30s",
+          "spoken": "thirty seconds",
+          "s": 29.831,
+          "e": 30.83
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 30.83,
+          "e": 30.983
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 30.983,
+          "e": 31.214
+        },
+        {
+          "word": "vessel",
+          "spoken": "vessel",
+          "s": 31.214,
+          "e": 31.675
+        },
+        {
+          "word": "constricts",
+          "spoken": "constricts",
+          "s": 31.675,
+          "e": 32.443
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 32.443,
+          "e": 32.673
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 32.673,
+          "e": 32.904
+        },
+        {
+          "word": "ache",
+          "spoken": "ache",
+          "s": 32.904,
+          "e": 33.211
+        },
+        {
+          "word": "fades.",
+          "spoken": "fades.",
+          "s": 33.211,
+          "e": 33.595
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you brave the artery spike, or slow your next icy sip?",
+      "spoken": "Would you brave the artery spike, or slow your next icy sip?",
+      "s": 33.64,
+      "e": 37.99,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 33.64,
+          "e": 34.103
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 34.103,
+          "e": 34.38
+        },
+        {
+          "word": "brave",
+          "spoken": "brave",
+          "s": 34.38,
+          "e": 34.843
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 34.843,
+          "e": 35.121
+        },
+        {
+          "word": "artery",
+          "spoken": "artery",
+          "s": 35.121,
+          "e": 35.676
+        },
+        {
+          "word": "spike,",
+          "spoken": "spike,",
+          "s": 35.676,
+          "e": 36.139
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 36.139,
+          "e": 36.324
+        },
+        {
+          "word": "slow",
+          "spoken": "slow",
+          "s": 36.324,
+          "e": 36.694
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 36.694,
+          "e": 37.064
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 37.064,
+          "e": 37.435
+        },
+        {
+          "word": "icy",
+          "spoken": "icy",
+          "s": 37.435,
+          "e": 37.712
+        },
+        {
+          "word": "sip?",
+          "spoken": "sip?",
+          "s": 37.712,
+          "e": 37.99
+        }
+      ]
+    }
+  ]
+}

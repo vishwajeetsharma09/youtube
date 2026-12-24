@@ -1,0 +1,560 @@
+{
+  "episode": "e140",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 35.14,
+  "lines": [
+    {
+      "index": 0,
+      "text": "Every rapid eye flick makes your brain mute your vision.",
+      "spoken": "Every rapid eye flick makes your brain mute your vision.",
+      "s": 0,
+      "e": 3.95,
+      "words": [
+        {
+          "word": "Every",
+          "spoken": "Every",
+          "s": 0,
+          "e": 0.429
+        },
+        {
+          "word": "rapid",
+          "spoken": "rapid",
+          "s": 0.429,
+          "e": 0.859
+        },
+        {
+          "word": "eye",
+          "spoken": "eye",
+          "s": 0.859,
+          "e": 1.116
+        },
+        {
+          "word": "flick",
+          "spoken": "flick",
+          "s": 1.116,
+          "e": 1.546
+        },
+        {
+          "word": "makes",
+          "spoken": "makes",
+          "s": 1.546,
+          "e": 1.975
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.975,
+          "e": 2.318
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 2.318,
+          "e": 2.748
+        },
+        {
+          "word": "mute",
+          "spoken": "mute",
+          "s": 2.748,
+          "e": 3.091
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 3.091,
+          "e": 3.435
+        },
+        {
+          "word": "vision.",
+          "spoken": "vision.",
+          "s": 3.435,
+          "e": 3.95
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Without that cutoff, sideways movement smears your cortex in blur.",
+      "spoken": "Without that cutoff, sideways movement smears your cortex in blur.",
+      "s": 3.995,
+      "e": 8.87,
+      "words": [
+        {
+          "word": "Without",
+          "spoken": "Without",
+          "s": 3.995,
+          "e": 4.615
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 4.615,
+          "e": 4.97
+        },
+        {
+          "word": "cutoff,",
+          "spoken": "cutoff,",
+          "s": 4.97,
+          "e": 5.502
+        },
+        {
+          "word": "sideways",
+          "spoken": "sideways",
+          "s": 5.502,
+          "e": 6.211
+        },
+        {
+          "word": "movement",
+          "spoken": "movement",
+          "s": 6.211,
+          "e": 6.92
+        },
+        {
+          "word": "smears",
+          "spoken": "smears",
+          "s": 6.92,
+          "e": 7.452
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 7.452,
+          "e": 7.806
+        },
+        {
+          "word": "cortex",
+          "spoken": "cortex",
+          "s": 7.806,
+          "e": 8.338
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 8.338,
+          "e": 8.515
+        },
+        {
+          "word": "blur.",
+          "spoken": "blur.",
+          "s": 8.515,
+          "e": 8.87
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "A neural gate slams shut for [fifty milliseconds|50ms] mid-jump.",
+      "spoken": "A neural gate slams shut for fifty milliseconds mid-jump.",
+      "s": 8.915,
+      "e": 13.115,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 8.915,
+          "e": 9.09
+        },
+        {
+          "word": "neural",
+          "spoken": "neural",
+          "s": 9.09,
+          "e": 9.615
+        },
+        {
+          "word": "gate",
+          "spoken": "gate",
+          "s": 9.615,
+          "e": 9.965
+        },
+        {
+          "word": "slams",
+          "spoken": "slams",
+          "s": 9.965,
+          "e": 10.402
+        },
+        {
+          "word": "shut",
+          "spoken": "shut",
+          "s": 10.402,
+          "e": 10.752
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "s": 10.752,
+          "e": 11.015
+        },
+        {
+          "word": "50ms",
+          "spoken": "fifty milliseconds",
+          "s": 11.015,
+          "e": 12.502
+        },
+        {
+          "word": "mid-jump.",
+          "spoken": "mid-jump.",
+          "s": 12.502,
+          "e": 13.115
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Your eyeballs fire three rapid jumps every waking second.",
+      "spoken": "Your eyeballs fire three rapid jumps every waking second.",
+      "s": 13.16,
+      "e": 17.635,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 13.16,
+          "e": 13.533
+        },
+        {
+          "word": "eyeballs",
+          "spoken": "eyeballs",
+          "s": 13.533,
+          "e": 14.279
+        },
+        {
+          "word": "fire",
+          "spoken": "fire",
+          "s": 14.279,
+          "e": 14.652
+        },
+        {
+          "word": "three",
+          "spoken": "three",
+          "s": 14.652,
+          "e": 15.118
+        },
+        {
+          "word": "rapid",
+          "spoken": "rapid",
+          "s": 15.118,
+          "e": 15.584
+        },
+        {
+          "word": "jumps",
+          "spoken": "jumps",
+          "s": 15.584,
+          "e": 16.05
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 16.05,
+          "e": 16.516
+        },
+        {
+          "word": "waking",
+          "spoken": "waking",
+          "s": 16.516,
+          "e": 17.076
+        },
+        {
+          "word": "second.",
+          "spoken": "second.",
+          "s": 17.076,
+          "e": 17.635
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Your brain intentionally blinds you so dizzying blur never triggers nausea.",
+      "spoken": "Your brain intentionally blinds you so dizzying blur never triggers nausea.",
+      "s": 17.68,
+      "e": 23.03,
+      "words": [
+        {
+          "word": "Your",
+          "spoken": "Your",
+          "s": 17.68,
+          "e": 18.014
+        },
+        {
+          "word": "brain",
+          "spoken": "brain",
+          "s": 18.014,
+          "e": 18.432
+        },
+        {
+          "word": "intentionally",
+          "spoken": "intentionally",
+          "s": 18.432,
+          "e": 19.519
+        },
+        {
+          "word": "blinds",
+          "spoken": "blinds",
+          "s": 19.519,
+          "e": 20.021
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 20.021,
+          "e": 20.271
+        },
+        {
+          "word": "so",
+          "spoken": "so",
+          "s": 20.271,
+          "e": 20.439
+        },
+        {
+          "word": "dizzying",
+          "spoken": "dizzying",
+          "s": 20.439,
+          "e": 21.107
+        },
+        {
+          "word": "blur",
+          "spoken": "blur",
+          "s": 21.107,
+          "e": 21.442
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 21.442,
+          "e": 21.86
+        },
+        {
+          "word": "triggers",
+          "spoken": "triggers",
+          "s": 21.86,
+          "e": 22.528
+        },
+        {
+          "word": "nausea.",
+          "spoken": "nausea.",
+          "s": 22.528,
+          "e": 23.03
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Then it stamps the next sharp image backward over the gap.",
+      "spoken": "Then it stamps the next sharp image backward over the gap.",
+      "s": 23.075,
+      "e": 26.85,
+      "words": [
+        {
+          "word": "Then",
+          "spoken": "Then",
+          "s": 23.075,
+          "e": 23.396
+        },
+        {
+          "word": "it",
+          "spoken": "it",
+          "s": 23.396,
+          "e": 23.557
+        },
+        {
+          "word": "stamps",
+          "spoken": "stamps",
+          "s": 23.557,
+          "e": 24.039
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 24.039,
+          "e": 24.28
+        },
+        {
+          "word": "next",
+          "spoken": "next",
+          "s": 24.28,
+          "e": 24.601
+        },
+        {
+          "word": "sharp",
+          "spoken": "sharp",
+          "s": 24.601,
+          "e": 25.003
+        },
+        {
+          "word": "image",
+          "spoken": "image",
+          "s": 25.003,
+          "e": 25.404
+        },
+        {
+          "word": "backward",
+          "spoken": "backward",
+          "s": 25.404,
+          "e": 26.047
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "s": 26.047,
+          "e": 26.368
+        },
+        {
+          "word": "the",
+          "spoken": "the",
+          "s": 26.368,
+          "e": 26.609
+        },
+        {
+          "word": "gap.",
+          "spoken": "gap.",
+          "s": 26.609,
+          "e": 26.85
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Those gaps stack into about forty minutes of erased vision daily.",
+      "spoken": "Those gaps stack into about forty minutes of erased vision daily.",
+      "s": 26.895,
+      "e": 31.345,
+      "words": [
+        {
+          "word": "Those",
+          "spoken": "Those",
+          "s": 26.895,
+          "e": 27.307
+        },
+        {
+          "word": "gaps",
+          "spoken": "gaps",
+          "s": 27.307,
+          "e": 27.637
+        },
+        {
+          "word": "stack",
+          "spoken": "stack",
+          "s": 27.637,
+          "e": 28.049
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 28.049,
+          "e": 28.378
+        },
+        {
+          "word": "about",
+          "spoken": "about",
+          "s": 28.378,
+          "e": 28.79
+        },
+        {
+          "word": "forty",
+          "spoken": "forty",
+          "s": 28.79,
+          "e": 29.202
+        },
+        {
+          "word": "minutes",
+          "spoken": "minutes",
+          "s": 29.202,
+          "e": 29.779
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 29.779,
+          "e": 29.944
+        },
+        {
+          "word": "erased",
+          "spoken": "erased",
+          "s": 29.944,
+          "e": 30.439
+        },
+        {
+          "word": "vision",
+          "spoken": "vision",
+          "s": 30.439,
+          "e": 30.933
+        },
+        {
+          "word": "daily.",
+          "spoken": "daily.",
+          "s": 30.933,
+          "e": 31.345
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Would you trade that blackout to see every sickening smear?",
+      "spoken": "Would you trade that blackout to see every sickening smear?",
+      "s": 31.39,
+      "e": 35.14,
+      "words": [
+        {
+          "word": "Would",
+          "spoken": "Would",
+          "s": 31.39,
+          "e": 31.773
+        },
+        {
+          "word": "you",
+          "spoken": "you",
+          "s": 31.773,
+          "e": 32.002
+        },
+        {
+          "word": "trade",
+          "spoken": "trade",
+          "s": 32.002,
+          "e": 32.385
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 32.385,
+          "e": 32.691
+        },
+        {
+          "word": "blackout",
+          "spoken": "blackout",
+          "s": 32.691,
+          "e": 33.303
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "s": 33.303,
+          "e": 33.456
+        },
+        {
+          "word": "see",
+          "spoken": "see",
+          "s": 33.456,
+          "e": 33.686
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 33.686,
+          "e": 34.069
+        },
+        {
+          "word": "sickening",
+          "spoken": "sickening",
+          "s": 34.069,
+          "e": 34.757
+        },
+        {
+          "word": "smear?",
+          "spoken": "smear?",
+          "s": 34.757,
+          "e": 35.14
+        }
+      ]
+    }
+  ]
+}

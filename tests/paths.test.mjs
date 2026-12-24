@@ -64,4 +64,11 @@ test("paths: detects and blocks Windows directory junction escapes", () => {
 test("paths: recognizes approved external executables only", () => {
   assert.equal(isApprovedExternalExecutable(process.execPath), true);
   assert.equal(isApprovedExternalExecutable("C:\\Windows\\System32\\cmd.exe"), false);
+  if (process.platform !== "win32") {
+    assert.equal(isApprovedExternalExecutable("/bin/sh"), false);
+    assert.equal(isApprovedExternalExecutable("/usr/bin/google-chrome"), true);
+    if (process.env.HOME) {
+      assert.equal(isApprovedExternalExecutable(join(process.env.HOME, ".local", "bin", "agy")), true);
+    }
+  }
 });

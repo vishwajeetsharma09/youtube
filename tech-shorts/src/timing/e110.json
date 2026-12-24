@@ -1,0 +1,563 @@
+{
+  "episode": "e110",
+  "voice": "am_michael",
+  "sampleRate": 24000,
+  "duration": 37.795,
+  "lines": [
+    {
+      "index": 0,
+      "text": "A coin cell chars your esophagus in [two|2] hours, yet its shell never cracks.",
+      "spoken": "A coin cell chars your esophagus in two hours, yet its shell never cracks.",
+      "s": 0,
+      "e": 5.375,
+      "words": [
+        {
+          "word": "A",
+          "spoken": "A",
+          "s": 0,
+          "e": 0.179
+        },
+        {
+          "word": "coin",
+          "spoken": "coin",
+          "s": 0.179,
+          "e": 0.537
+        },
+        {
+          "word": "cell",
+          "spoken": "cell",
+          "s": 0.537,
+          "e": 0.896
+        },
+        {
+          "word": "chars",
+          "spoken": "chars",
+          "s": 0.896,
+          "e": 1.344
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 1.344,
+          "e": 1.702
+        },
+        {
+          "word": "esophagus",
+          "spoken": "esophagus",
+          "s": 1.702,
+          "e": 2.508
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 2.508,
+          "e": 2.688
+        },
+        {
+          "word": "2",
+          "spoken": "two",
+          "s": 2.688,
+          "e": 2.956
+        },
+        {
+          "word": "hours,",
+          "spoken": "hours,",
+          "s": 2.956,
+          "e": 3.404
+        },
+        {
+          "word": "yet",
+          "spoken": "yet",
+          "s": 3.404,
+          "e": 3.673
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 3.673,
+          "e": 3.942
+        },
+        {
+          "word": "shell",
+          "spoken": "shell",
+          "s": 3.942,
+          "e": 4.39
+        },
+        {
+          "word": "never",
+          "spoken": "never",
+          "s": 4.39,
+          "e": 4.837
+        },
+        {
+          "word": "cracks.",
+          "spoken": "cracks.",
+          "s": 4.837,
+          "e": 5.375
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "Wedged in wet tissue, saliva bridges its positive and negative faces.",
+      "spoken": "Wedged in wet tissue, saliva bridges its positive and negative faces.",
+      "s": 5.42,
+      "e": 11.045,
+      "words": [
+        {
+          "word": "Wedged",
+          "spoken": "Wedged",
+          "s": 5.42,
+          "e": 6.012
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 6.012,
+          "e": 6.209
+        },
+        {
+          "word": "wet",
+          "spoken": "wet",
+          "s": 6.209,
+          "e": 6.506
+        },
+        {
+          "word": "tissue,",
+          "spoken": "tissue,",
+          "s": 6.506,
+          "e": 7.098
+        },
+        {
+          "word": "saliva",
+          "spoken": "saliva",
+          "s": 7.098,
+          "e": 7.69
+        },
+        {
+          "word": "bridges",
+          "spoken": "bridges",
+          "s": 7.69,
+          "e": 8.381
+        },
+        {
+          "word": "its",
+          "spoken": "its",
+          "s": 8.381,
+          "e": 8.677
+        },
+        {
+          "word": "positive",
+          "spoken": "positive",
+          "s": 8.677,
+          "e": 9.466
+        },
+        {
+          "word": "and",
+          "spoken": "and",
+          "s": 9.466,
+          "e": 9.762
+        },
+        {
+          "word": "negative",
+          "spoken": "negative",
+          "s": 9.762,
+          "e": 10.552
+        },
+        {
+          "word": "faces.",
+          "spoken": "faces.",
+          "s": 10.552,
+          "e": 11.045
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "[Three volts|3V] of current snap through your throat like blue lightning.",
+      "spoken": "Three volts of current snap through your throat like blue lightning.",
+      "s": 11.09,
+      "e": 15.39,
+      "words": [
+        {
+          "word": "3V",
+          "spoken": "Three volts",
+          "s": 11.09,
+          "e": 11.844
+        },
+        {
+          "word": "of",
+          "spoken": "of",
+          "s": 11.844,
+          "e": 11.995
+        },
+        {
+          "word": "current",
+          "spoken": "current",
+          "s": 11.995,
+          "e": 12.523
+        },
+        {
+          "word": "snap",
+          "spoken": "snap",
+          "s": 12.523,
+          "e": 12.825
+        },
+        {
+          "word": "through",
+          "spoken": "through",
+          "s": 12.825,
+          "e": 13.353
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 13.353,
+          "e": 13.655
+        },
+        {
+          "word": "throat",
+          "spoken": "throat",
+          "s": 13.655,
+          "e": 14.108
+        },
+        {
+          "word": "like",
+          "spoken": "like",
+          "s": 14.108,
+          "e": 14.409
+        },
+        {
+          "word": "blue",
+          "spoken": "blue",
+          "s": 14.409,
+          "e": 14.711
+        },
+        {
+          "word": "lightning.",
+          "spoken": "lightning.",
+          "s": 14.711,
+          "e": 15.39
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "That electricity splits water molecules inside your cells into pure hydroxide.",
+      "spoken": "That electricity splits water molecules inside your cells into pure hydroxide.",
+      "s": 15.435,
+      "e": 21.41,
+      "words": [
+        {
+          "word": "That",
+          "spoken": "That",
+          "s": 15.435,
+          "e": 15.792
+        },
+        {
+          "word": "electricity",
+          "spoken": "electricity",
+          "s": 15.792,
+          "e": 16.773
+        },
+        {
+          "word": "splits",
+          "spoken": "splits",
+          "s": 16.773,
+          "e": 17.308
+        },
+        {
+          "word": "water",
+          "spoken": "water",
+          "s": 17.308,
+          "e": 17.754
+        },
+        {
+          "word": "molecules",
+          "spoken": "molecules",
+          "s": 17.754,
+          "e": 18.556
+        },
+        {
+          "word": "inside",
+          "spoken": "inside",
+          "s": 18.556,
+          "e": 19.091
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 19.091,
+          "e": 19.448
+        },
+        {
+          "word": "cells",
+          "spoken": "cells",
+          "s": 19.448,
+          "e": 19.894
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 19.894,
+          "e": 20.251
+        },
+        {
+          "word": "pure",
+          "spoken": "pure",
+          "s": 20.251,
+          "e": 20.607
+        },
+        {
+          "word": "hydroxide.",
+          "spoken": "hydroxide.",
+          "s": 20.607,
+          "e": 21.41
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "No acid leaks; your own body brews caustic drain cleaner lye.",
+      "spoken": "No acid leaks; your own body brews caustic drain cleaner lye.",
+      "s": 21.455,
+      "e": 26.355,
+      "words": [
+        {
+          "word": "No",
+          "spoken": "No",
+          "s": 21.455,
+          "e": 21.655
+        },
+        {
+          "word": "acid",
+          "spoken": "acid",
+          "s": 21.655,
+          "e": 22.055
+        },
+        {
+          "word": "leaks;",
+          "spoken": "leaks;",
+          "s": 22.055,
+          "e": 22.555
+        },
+        {
+          "word": "your",
+          "spoken": "your",
+          "s": 22.555,
+          "e": 22.955
+        },
+        {
+          "word": "own",
+          "spoken": "own",
+          "s": 22.955,
+          "e": 23.255
+        },
+        {
+          "word": "body",
+          "spoken": "body",
+          "s": 23.255,
+          "e": 23.655
+        },
+        {
+          "word": "brews",
+          "spoken": "brews",
+          "s": 23.655,
+          "e": 24.155
+        },
+        {
+          "word": "caustic",
+          "spoken": "caustic",
+          "s": 24.155,
+          "e": 24.855
+        },
+        {
+          "word": "drain",
+          "spoken": "drain",
+          "s": 24.855,
+          "e": 25.355
+        },
+        {
+          "word": "cleaner",
+          "spoken": "cleaner",
+          "s": 25.355,
+          "e": 26.055
+        },
+        {
+          "word": "lye.",
+          "spoken": "lye.",
+          "s": 26.055,
+          "e": 26.355
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "At [p H twelve|pH 12], that alkali liquefies pink muscle into black sludge.",
+      "spoken": "At p H twelve, that alkali liquefies pink muscle into black sludge.",
+      "s": 26.4,
+      "e": 31.925,
+      "words": [
+        {
+          "word": "At",
+          "spoken": "At",
+          "s": 26.4,
+          "e": 26.597
+        },
+        {
+          "word": "pH 12",
+          "spoken": "p H twelve",
+          "s": 26.597,
+          "e": 27.387
+        },
+        {
+          "word": ",",
+          "spoken": ",",
+          "s": 27.387,
+          "e": 27.584
+        },
+        {
+          "word": "that",
+          "spoken": "that",
+          "s": 27.584,
+          "e": 27.979
+        },
+        {
+          "word": "alkali",
+          "spoken": "alkali",
+          "s": 27.979,
+          "e": 28.571
+        },
+        {
+          "word": "liquefies",
+          "spoken": "liquefies",
+          "s": 28.571,
+          "e": 29.458
+        },
+        {
+          "word": "pink",
+          "spoken": "pink",
+          "s": 29.458,
+          "e": 29.853
+        },
+        {
+          "word": "muscle",
+          "spoken": "muscle",
+          "s": 29.853,
+          "e": 30.445
+        },
+        {
+          "word": "into",
+          "spoken": "into",
+          "s": 30.445,
+          "e": 30.84
+        },
+        {
+          "word": "black",
+          "spoken": "black",
+          "s": 30.84,
+          "e": 31.333
+        },
+        {
+          "word": "sludge.",
+          "spoken": "sludge.",
+          "s": 31.333,
+          "e": 31.925
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Should factories coat every coin cell in bitterant, or ban [three-volt|3V] discs from homes?",
+      "spoken": "Should factories coat every coin cell in bitterant, or ban three-volt discs from homes?",
+      "s": 31.97,
+      "e": 37.795,
+      "words": [
+        {
+          "word": "Should",
+          "spoken": "Should",
+          "s": 31.97,
+          "e": 32.462
+        },
+        {
+          "word": "factories",
+          "spoken": "factories",
+          "s": 32.462,
+          "e": 33.201
+        },
+        {
+          "word": "coat",
+          "spoken": "coat",
+          "s": 33.201,
+          "e": 33.529
+        },
+        {
+          "word": "every",
+          "spoken": "every",
+          "s": 33.529,
+          "e": 33.939
+        },
+        {
+          "word": "coin",
+          "spoken": "coin",
+          "s": 33.939,
+          "e": 34.267
+        },
+        {
+          "word": "cell",
+          "spoken": "cell",
+          "s": 34.267,
+          "e": 34.595
+        },
+        {
+          "word": "in",
+          "spoken": "in",
+          "s": 34.595,
+          "e": 34.759
+        },
+        {
+          "word": "bitterant,",
+          "spoken": "bitterant,",
+          "s": 34.759,
+          "e": 35.498
+        },
+        {
+          "word": "or",
+          "spoken": "or",
+          "s": 35.498,
+          "e": 35.662
+        },
+        {
+          "word": "ban",
+          "spoken": "ban",
+          "s": 35.662,
+          "e": 35.908
+        },
+        {
+          "word": "3V",
+          "spoken": "three-volt",
+          "s": 35.908,
+          "e": 36.646
+        },
+        {
+          "word": "discs",
+          "spoken": "discs",
+          "s": 36.646,
+          "e": 37.057
+        },
+        {
+          "word": "from",
+          "spoken": "from",
+          "s": 37.057,
+          "e": 37.385
+        },
+        {
+          "word": "homes?",
+          "spoken": "homes?",
+          "s": 37.385,
+          "e": 37.795
+        }
+      ]
+    }
+  ]
+}
